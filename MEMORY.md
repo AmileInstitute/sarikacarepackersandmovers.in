@@ -1,0 +1,260 @@
+# MEMORY.md: Sarika Care Packers & Movers
+
+**Site:** sarikacarepackersandmovers.in · **Stack:** Next.js · **Benchmark:** https://nehalogistics.com (audited 2026-11-26)
+
+> यह इस project की master pipeline file है। कोई भी पेज बनाने से पहले यह फाइल पढ़ो, और पेज बनने के बाद उसी row का **Status** और नीचे का **Change log** update करो।
+
+---
+
+## 1. Project rules (हर पेज पर लागू)
+
+1. Neha Logistics पर जितने पेज हैं, उन सबका equivalent Sarika Care पर बनेगा (section 5 की table)।
+2. Content **100% unique** होगा। Neha का text copy या paraphrase नहीं होगा। Angle अलग, tone अलग, brand voice अलग, examples और data अलग।
+3. Primary keyword वही target होगा (search intent वही है), पर H1, title formula, H2 structure और FAQ अलग होंगे। Neha का section order mirror नहीं करना।
+4. हर पेज topical authority के हिसाब से: hub → child pages → blog posts आपस में internally linked।
+5. Brand identity (logo `Logo/IMG_2919.PNG`): **red + black on white**, house + "S" ribbon + truck + location pin। Name: "Sarika Care Packers & Movers"। ("Care" शब्द ही brand का hook है।)
+
+## 2. Status legend
+
+⬜ Pending · 🟡 In progress · ✅ Done · ⏸️ On hold
+
+## 3. Progress summary
+
+| Section | Pages | ✅ Done | ⬜ Pending |
+|---|---|---|---|
+| Core pages | 5 | 2 (Home 🟡) | 3 |
+| Services (hub + 9) | 10 | 0 | 10 |
+| Areas (hub + 25 localities) | 26 | 0 | 26 |
+| Intercity (hub + 12 routes) | 13 | 0 | 13 |
+| Blog (index + 1 post) | 2 | 0 | 2 |
+| Legal | 4 | 4 | 0 |
+| **Total (Neha parity)** | **60** | **6** | **54** |
+| Extra gap pages (section 6, optional) | 11 routes, 15+ areas, 12+ blogs | 0 | TBD |
+
+---
+
+## 4. Neha Logistics audit snapshot (2026-11-26)
+
+**Page count:** `sitemap.xml` में 60 URLs हैं, सब `index, follow`। सारे internal links crawl करके check किया: sitemap के बाहर कोई पेज नहीं मिला। Blog पर सिर्फ **1 post** है। `/blog/page/2/` और RSS feed दोनों 404 देते हैं।
+
+| Section | Count | Avg words |
+|---|---|---|
+| Core (home, about, contact, FAQ, HTML sitemap) | 5 | Home ~3,000 · others ~1,600 |
+| Services hub + 9 services | 10 | ~1,650 |
+| Areas hub + 25 locality pages | 26 | Locality ~3,700 (सबसे भारी पेज) |
+| Intercity hub + 12 route pages | 13 | ~1,650 |
+| Blog index + 1 post | 2 | Post ~3,150 |
+| Legal | 4 | ~1,500 |
+
+**Technical / SEO setup जो Neha पर है (Sarika पर भी parity चाहिए):**
+- Static HTML site, dark theme (`#0B0D0C`), fonts Clash Display + Inter, सारी images WebP में।
+- `sitemap.xml` में image entries, `robots.txt` में सारे AI bots allowed (GPTBot, ClaudeBot, PerplexityBot वगैरह), `llms.txt` + `llms-full.txt` मौजूद।
+- Schema हर पेज पर: `MovingCompany` (+ `OfferCatalog`/`Service`), `BreadcrumbList`, `FAQPage` (लगभग हर पेज), locality पेजों पर `Place`/`AdministrativeArea`, hubs पर `CollectionPage` + `ItemList`, blog पर `BlogPosting`।
+- Geo meta: `geo.region IN-MH`, `geo.placename Kalyan`।
+- Title formula: `{Primary KW} | Neha Logistics` या `{Primary KW} | {sub-localities}`।
+
+**Neha का brand angle (यह copy नहीं करना):**
+- Operator / logistics-facts tone: plain, factual, "we do / we don't"।
+- Repeating hooks: "written quote first", Kalyan East base on Malangad Road, "distance from our office", truck no-entry hours, lane के हिसाब से vehicle size, "hour by hour" move timeline, indicative price bands, lorry receipt।
+- **Locality template (13 H2s):** Movers and packers in X → What we shift → Getting a truck in/out → Best hours → Vehicle size → Road distances → Charges → Services → Moving to another city → What to send before → Get a quote → FAQ → Packers and movers near X।
+- **Route template (8 H2s):** House shifting from Mumbai to X → The drive/route → Distance from your area → Charges → Unloading/season/papers → Get a quote → FAQ → Other moves from Mumbai।
+- **Service template (~9–11 H2s):** Problem intro → What it includes → Types/sizes → Charges → Process (hour by hour) → How a move works → Quote → FAQ → Other services।
+
+---
+
+## 5. Page pipeline: master table
+
+Columns: **Primary KW** = title/H1 का main target। **Secondary KW** = meta, H2s और sub-localities से निकले supporting terms। **WC** = Neha का word count। **Sarika URL** = proposed slug (build से पहले final करना)।
+
+### 5.1 Core pages (5)
+
+| # | Neha URL | Primary KW | Secondary / supporting KW | WC | Sarika URL | Status |
+|---|---|---|---|---|---|---|
+| 1 | `/` | packers and movers in mumbai | packers and movers navi mumbai, movers and packers in mumbai, packing and moving services in mumbai, packers and movers charges in mumbai, home shifting near you, how to choose packers and movers, free moving quote | 2,984 | `/` | 🟡 Design + layout done; copy अभी placeholder है |
+| 2 | `/about-us/` | about [brand] packers and movers | packers and movers in kalyan east (Neha's base), how a quote works, what the crew does | 1,598 | `/about-us` | ✅ 2026-11-29 (Roadpali base, care pillars, process, office + map) |
+| 3 | `/contact-us/` | [brand] contact number | packers and movers phone / whatsapp, moving quote, office address, what to send for a quote | 1,562 | `/contact-us` | ✅ 2026-11-29 (phones, quote form, map, FAQ) |
+| 4 | `/faq/` | packers and movers FAQ | packers and movers charges, shifting questions, society rules, mumbai truck hours, damage, insurance, payment | 1,601 | `/faq` | ⬜ |
+| 5 | `/sitemap/` | (HTML sitemap, no KW) | n/a | 310 | `/sitemap` | ⬜ |
+
+### 5.2 Services: hub + 9 (10)
+
+| # | Neha URL | Primary KW | Secondary / supporting KW | WC | Sarika URL | Status |
+|---|---|---|---|---|---|---|
+| 6 | `/services/` | packers and movers services in mumbai | moving services in mumbai, services compared, home move cost, choosing a service | 1,627 | `/services` | ⬜ |
+| 7 | `/home-shifting-services/` | home shifting services in mumbai | house shifting, home shifting charges, 1/2/3 BHK shifting, local 2 BHK move, society / goods lift / walk-up buildings, thane / kalyan / navi mumbai | 1,657 | `/home-shifting-services` | ⬜ |
+| 8 | `/office-relocation-services/` | office relocation services in mumbai | office shifting services in mumbai, office move timeline (4 weeks), weekend office move, IT and file packing, shop / clinic shifting | 1,647 | `/office-relocation-services` | ⬜ |
+| 9 | `/packing-and-unpacking-services/` | packing and unpacking services in mumbai | packing material per item, fragile item packing, heavy item packing, packing only service, moving damage | 1,645 | `/packing-and-unpacking-services` | ⬜ |
+| 10 | `/car-transport-services/` | car transport services from mumbai | car shifting, open carrier vs closed container, car transport papers, handover checks, transit days, re-registration in new state | 1,611 | `/car-transport-services` | ⬜ |
+| 11 | `/bike-transport-services/` | bike transport in mumbai | bike transport charges per bike, bike transport mumbai to pune, bike packing, bike by truck vs train (railway parcel) | 1,658 | `/bike-transport-services` | ⬜ |
+| 12 | `/warehouse-and-storage/` | household storage in mumbai | warehouse and storage, household goods storage thane, storage between two homes, what can be stored, monsoon storage packing | 1,639 | `/warehouse-and-storage` | ⬜ |
+| 13 | `/tempo-service-in-mumbai/` | tempo service in mumbai | tempo on rent, tempo hire rates per trip, mini tempo, pickup, truck on hire (14–19 ft), payload, light / heavy vehicle timings | 1,663 | `/tempo-service-in-mumbai` | ⬜ |
+| 14 | `/part-load-transport/` | part load transport from mumbai | part load meaning, part load charges (weight / volume), shared truck, part load vs dedicated truck transit | 1,606 | `/part-load-transport` | ⬜ |
+| 15 | `/full-truck-load-transport/` | full truck load transport from mumbai | FTL vs part load, truck sizes and capacity, full truck load charges, cost per kg, heavy-vehicle hours, tolls, highways | 1,666 | `/full-truck-load-transport` | ⬜ |
+
+### 5.3 Areas: hub + 25 localities (26)
+
+**हर locality पेज पर common secondary KW:** movers and packers in X, packers and movers charges in X, home shifting in X, packers and movers near X, shifting from X to another city, best time to shift in X।
+
+| # | Neha URL | Zone | Primary KW | Sub-localities / local LSI (Neha meta से) | WC | Sarika URL | Status |
+|---|---|---|---|---|---|---|---|
+| 16 | `/areas-we-serve/` | Hub | packers and movers areas we serve | 25 areas in mumbai / navi mumbai / thane / kalyan, distance by zone, truck rules by zone | 1,577 | `/areas-we-serve` | ⬜ |
+| 17 | `/packers-and-movers-in-andheri/` | Mumbai | packers and movers in andheri | Andheri East & West, Lokhandwala, Versova, Marol, J B Nagar | 3,702 | `/packers-and-movers-in-andheri` | ⬜ |
+| 18 | `/packers-and-movers-in-bandra/` | Mumbai | packers and movers in bandra | Bandra West, Bandra East, BKC | 3,765 | `/packers-and-movers-in-bandra` | ⬜ |
+| 19 | `/packers-and-movers-in-santacruz/` | Mumbai | packers and movers in santacruz | Santacruz West / East, Kalina, Vakola | 3,764 | `/packers-and-movers-in-santacruz` | ⬜ |
+| 20 | `/packers-and-movers-in-jogeshwari/` | Mumbai | packers and movers in jogeshwari | Jogeshwari East & West, Behram Baug, Oshiwara, Meghwadi, Majas | 3,689 | `/packers-and-movers-in-jogeshwari` | ⬜ |
+| 21 | `/packers-and-movers-in-goregaon/` | Mumbai | packers and movers in goregaon | Goregaon East & West, Gokuldham, Dindoshi, Motilal Nagar, Bangur Nagar | 3,727 | `/packers-and-movers-in-goregaon` | ⬜ |
+| 22 | `/packers-and-movers-in-chembur/` | Mumbai | packers and movers in chembur | Tilak Nagar, Chheda Nagar, Diamond Garden, Deonar | 3,761 | `/packers-and-movers-in-chembur` | ⬜ |
+| 23 | `/packers-and-movers-in-bhandup/` | Mumbai | packers and movers in bhandup | Bhandup West & East, LBS Marg towers, hill-side lanes, galas | 3,708 | `/packers-and-movers-in-bhandup` | ⬜ |
+| 24 | `/packers-and-movers-in-wadala/` | Mumbai | packers and movers in wadala | Wadala East & West, Bhakti Park, Antop Hill | 3,698 | `/packers-and-movers-in-wadala` | ⬜ |
+| 25 | `/packers-and-movers-in-byculla/` | Mumbai | packers and movers in byculla | chawls, old buildings, mill-land towers, day & night shifting | 3,751 | `/packers-and-movers-in-byculla` | ⬜ |
+| 26 | `/packers-and-movers-in-csmt/` | Mumbai | packers and movers in csmt | Fort, Ballard Estate, Colaba, office moves, night trucks | 3,737 | `/packers-and-movers-in-csmt` | ⬜ |
+| 27 | `/packers-and-movers-in-airoli/` | Navi Mumbai | packers and movers in airoli | sector flats, creek-side towers, IT park offices | 3,720 | `/packers-and-movers-in-airoli` | ⬜ |
+| 28 | `/packers-and-movers-in-ghansoli/` | Navi Mumbai | packers and movers in ghansoli | gaon rooms, CIDCO colony, Palm Beach Road towers | 3,668 | `/packers-and-movers-in-ghansoli` | ⬜ |
+| 29 | `/packers-and-movers-in-kopar-khairane/` | Navi Mumbai | packers and movers in kopar khairane | row houses, sector flats, shops | 3,685 | `/packers-and-movers-in-kopar-khairane` | ⬜ |
+| 30 | `/packers-and-movers-in-nerul/` | Navi Mumbai | packers and movers in nerul | Nerul East & West, Seawoods, hostel rooms, offices | 3,761 | `/packers-and-movers-in-nerul` | ⬜ |
+| 31 | `/packers-and-movers-in-belapur/` | Navi Mumbai | packers and movers in cbd belapur | Parsik Hill, sectors 11 & 15 offices | 3,777 | `/packers-and-movers-in-belapur` | ⬜ |
+| 32 | `/packers-and-movers-in-kharghar/` | Navi Mumbai | packers and movers in kharghar | sector societies, towers, home & office shifting | 3,750 | `/packers-and-movers-in-kharghar` | ⬜ |
+| 33 | `/packers-and-movers-in-kamothe/` | Navi Mumbai | packers and movers in kamothe | Mansarovar, Khandeshwar, flat & house shifting | 3,695 | `/packers-and-movers-in-kamothe` | ⬜ |
+| 34 | `/packers-and-movers-in-panvel/` | Navi Mumbai | packers and movers in panvel | Old Panvel, New Panvel, Karanjade, Panvel to Pune / Goa | 3,718 | `/packers-and-movers-in-panvel` | ⬜ |
+| 35 | `/packers-and-movers-in-ulwe/` | Navi Mumbai | packers and movers in ulwe | Bamandongri, Kharkopar, new tower move-ins, Atal Setu / Vashi route | 3,734 | `/packers-and-movers-in-ulwe` | ⬜ |
+| 36 | `/packers-and-movers-in-thane/` | Thane | packers and movers in thane | Ghodbunder Road, Pokhran Road, Naupada, Wagle Estate | 3,746 | `/packers-and-movers-in-thane` | ⬜ |
+| 37 | `/packers-and-movers-in-kalyan/` | Kalyan belt | packers and movers in kalyan | local movers in kalyan, Malangad Road base, home shifting & tempo | 3,684 | `/packers-and-movers-in-kalyan` | ⬜ |
+| 38 | `/packers-and-movers-in-kalyan-west/` | Kalyan belt | packers and movers in kalyan west | Khadakpada, Adharwadi, Gandhare, station side | 3,701 | `/packers-and-movers-in-kalyan-west` | ⬜ |
+| 39 | `/packers-and-movers-in-kalyan-east/` | Kalyan belt | packers and movers in kalyan east | Kolsewadi, Chakki Naka, Tisgaon, Katemanivali | 3,727 | `/packers-and-movers-in-kalyan-east` | ⬜ |
+| 40 | `/packers-and-movers-in-dombivli/` | Kalyan belt | packers and movers in dombivli | Dombivli East & West, Thakurli, Palava, townships | 3,700 | `/packers-and-movers-in-dombivli` | ⬜ |
+| 41 | `/packers-and-movers-in-badlapur/` | Kalyan belt | packers and movers in badlapur | Badlapur East & West, Katrap, Kulgaon, Belavali | 3,681 | `/packers-and-movers-in-badlapur` | ⬜ |
+
+### 5.4 Intercity: hub + 12 routes (13)
+
+**हर route पेज पर common secondary KW:** house shifting from mumbai to X, mumbai to X shifting charges, mumbai to X distance, mumbai to X transit time, household goods / car / bike to X।
+
+| # | Neha URL | Primary KW | Route-specific LSI (Neha meta / H2 से) | WC | Sarika URL | Status |
+|---|---|---|---|---|---|---|
+| 42 | `/intercity-transport/` | house shifting from mumbai to other cities | intercity packers and movers, 23 cities, dedicated truck vs shared load, long-trip packing, interstate papers, highways | 1,622 | `/intercity-transport` | ⬜ |
+| 43 | `/packers-and-movers-mumbai-to-pune/` | packers and movers mumbai to pune | Expressway, same / next day delivery, Pune society unloading | 1,641 | `/packers-and-movers-mumbai-to-pune` | ⬜ |
+| 44 | `/packers-and-movers-mumbai-to-nashik/` | packers and movers mumbai to nashik | Kasara ghat, NH160, Kumbh Mela year | 1,650 | `/packers-and-movers-mumbai-to-nashik` | ⬜ |
+| 45 | `/packers-and-movers-mumbai-to-alibaug/` | packers and movers mumbai to alibaug | via Pen & Vadkhal, ferry vs truck, bungalows / coastal homes | 1,657 | `/packers-and-movers-mumbai-to-alibaug` | ⬜ |
+| 46 | `/packers-and-movers-mumbai-to-pen/` | packers and movers mumbai to pen | Mumbai-Goa highway, Raigad, short-move cost, villages | 1,643 | `/packers-and-movers-mumbai-to-pen` | ⬜ |
+| 47 | `/packers-and-movers-mumbai-to-mahad/` | packers and movers mumbai to mahad | NH66, Kolad, Mangaon, monsoon floods, festival dates | 1,649 | `/packers-and-movers-mumbai-to-mahad` | ⬜ |
+| 48 | `/packers-and-movers-mumbai-to-goa/` | packers and movers mumbai to goa | Konkan NH66, 2–3 days, Maharashtra to Goa papers | 1,658 | `/packers-and-movers-mumbai-to-goa` | ⬜ |
+| 49 | `/packers-and-movers-mumbai-to-amravati/` | packers and movers mumbai to amravati | Samruddhi Mahamarg, 2–3 days, summer moving | 1,657 | `/packers-and-movers-mumbai-to-amravati` | ⬜ |
+| 50 | `/packers-and-movers-mumbai-to-hyderabad/` | packers and movers mumbai to hyderabad | NH65 via Pune & Solapur, closed truck, Hyderabad truck hours | 1,650 | `/packers-and-movers-mumbai-to-hyderabad` | ⬜ |
+| 51 | `/packers-and-movers-mumbai-to-bangalore/` | packers and movers mumbai to bangalore | NH48 via Kolhapur & Belagavi, 3–4 days, Bangalore truck rules | 1,654 | `/packers-and-movers-mumbai-to-bangalore` | ⬜ |
+| 52 | `/packers-and-movers-mumbai-to-chennai/` | packers and movers mumbai to chennai | NH48 via Bangalore, 4–5 days, monsoon timing, Chennai truck hours | 1,639 | `/packers-and-movers-mumbai-to-chennai` | ⬜ |
+| 53 | `/packers-and-movers-mumbai-to-kanpur/` | packers and movers mumbai to kanpur | via Nashik, Indore & Jhansi, 4–5 days, winter fog, summer heat | 1,621 | `/packers-and-movers-mumbai-to-kanpur` | ⬜ |
+| 54 | `/packers-and-movers-mumbai-to-lucknow/` | packers and movers mumbai to lucknow | via Indore, Sagar & Kanpur, 4–6 days, new expressway, winter fog | 1,635 | `/packers-and-movers-mumbai-to-lucknow` | ⬜ |
+
+### 5.5 Blog (2)
+
+| # | Neha URL | Primary KW | Secondary / supporting KW | WC | Sarika URL | Status |
+|---|---|---|---|---|---|---|
+| 55 | `/blog/` | moving guides mumbai | shifting tips mumbai, thane, navi mumbai | 140 | `/blog` | ⬜ |
+| 56 | `/blog/no-entry-timing-heavy-vehicles-mumbai/` | no entry timing for heavy vehicles in mumbai | heavy vehicle timing thane / kalyan / dombivli / navi mumbai, truck hours for house shifting, toll nakas, 2026 rules | 3,148 | `/blog/no-entry-timing-heavy-vehicles-mumbai` | ⬜ |
+
+### 5.6 Legal (4, no keyword target)
+
+| # | Neha URL | Topic | WC | Sarika URL | Status |
+|---|---|---|---|---|---|
+| 57 | `/privacy-policy/` | Privacy policy (DPDP Act, quote form, WhatsApp) | 1,609 | `/privacy-policy` | ✅ 2026-11-29 (numbers draft, see §7) |
+| 58 | `/terms-and-conditions/` | Booking terms, liability, claims | 1,577 | `/terms-and-conditions` | ✅ 2026-11-29 (numbers draft, see §7) |
+| 59 | `/cancellation-refund-policy/` | Reschedule, cancel, refund windows | 1,492 | `/cancellation-refund-policy` | ✅ 2026-11-29 (numbers draft, see §7) |
+| 60 | `/disclaimer/` | Price / distance / rules disclaimer | 1,494 | `/disclaimer` | ✅ 2026-11-29 (numbers draft, see §7) |
+
+---
+
+## 6. Gap pages: Neha पर नहीं हैं, Sarika पर बनाकर आगे निकल सकते हैं (optional)
+
+**A. Intercity routes:** ये 11 routes Neha के `/intercity-transport/` table में listed हैं, पर इनका अलग पेज Neha पर नहीं है:
+
+| Route | Proposed Sarika URL | Status |
+|---|---|---|
+| Mumbai to Surat | `/packers-and-movers-mumbai-to-surat` | ⬜ |
+| Mumbai to Ahmedabad (Gujarat) | `/packers-and-movers-mumbai-to-ahmedabad` | ⬜ |
+| Mumbai to Indore | `/packers-and-movers-mumbai-to-indore` | ⬜ |
+| Mumbai to Bhopal | `/packers-and-movers-mumbai-to-bhopal` | ⬜ |
+| Mumbai to Nagpur | `/packers-and-movers-mumbai-to-nagpur` | ⬜ |
+| Mumbai to Jabalpur | `/packers-and-movers-mumbai-to-jabalpur` | ⬜ |
+| Mumbai to Rewa | `/packers-and-movers-mumbai-to-rewa` | ⬜ |
+| Mumbai to Prayagraj | `/packers-and-movers-mumbai-to-prayagraj` | ⬜ |
+| Mumbai to Delhi | `/packers-and-movers-mumbai-to-delhi` | ⬜ |
+| Mumbai to Gurgaon | `/packers-and-movers-mumbai-to-gurgaon` | ⬜ |
+| Mumbai to Kolkata | `/packers-and-movers-mumbai-to-kolkata` | ⬜ |
+
+**B. Areas जो Neha cover नहीं करता** (Sarika का actual service area confirm करके ही बनाना): **Kalamboli (Sarika का अपना base, सबसे पहले बनाना: home के Navi Mumbai zone से `/packers-and-movers-in-kalamboli` पहले से linked है)**, Roadpali, Vashi, Sanpada, Powai, Ghatkopar, Mulund, Kurla, Malad, Kandivali, Borivali, Mira Road, Bhayandar, Vasai-Virar, Ulhasnagar, Ambernath, Bhiwandi, Titwala।
+
+**C. Blog cluster ideas (topical authority):** Neha के पास सिर्फ 1 post है, तो यहाँ बड़ा gap है।
+- Packers and movers charges in Mumbai: 1 BHK / 2 BHK / 3 BHK cost guide
+- House shifting checklist (30 / 15 / 7 / 1 दिन पहले)
+- Society NOC and shifting rules in Mumbai housing societies
+- Fake packers and movers से कैसे बचें (scam red flags)
+- Goods-in-transit insurance explained
+- Monsoon shifting tips for Mumbai
+- Shifting with elderly parents, kids, pets and plants (यह "Care" angle से fit बैठता है)
+- Vehicle re-registration when moving out of Maharashtra (BH series)
+- TV, fridge, washing machine and glassware packing guide
+- Packers and movers bill / GST invoice for company reimbursement
+- Lorry receipt (LR) and item list: क्या check करें
+- Local shifting in one day: real timeline
+
+---
+
+## 7. Open questions: content लिखने से पहले Sarika से confirm करना है
+
+- [x] Office address (2026-11-29): Shop No. 4, Ground Floor, Atlaantis Aura, Plot No. 11, Sector 17, Roadpali, Kalamboli, Navi Mumbai 410218। Map pin: https://maps.app.goo.gl/Yrz3KJGLoQ7WZfAR7 । Landmark: Navi Mumbai Police Headquarters। सारी "distance from our office" अब **Roadpali, Kalamboli** से लिखनी हैं।
+  - Letterhead पर spelling "ATLAANTIS AURA" है, Google Maps पर "Atlantis Aura"। Site पर letterhead वाली spelling है, map embed में Google वाली।
+- [x] Phone (2026-11-29): 80803 45301 (office telephone भी यही) और 98333 04133।
+- [ ] WhatsApp number confirm करना: अभी 80803 45301 मान के लगाया है।
+- [ ] Email (अभी site पर कोई email नहीं दिखाया), GST number, कितने साल से काम कर रहे हैं, team size, opening hours (अभी "7 days, 8 am – 9 pm" placeholder है), social profile links
+- [ ] Legal pages के numbers (`src/content/legal.ts` → `policy`): quote validity 15 दिन, damage report 48 घंटे, reschedule notice 48 घंटे, full refund 72 घंटे पहले, 24–72 घंटे में 25% कटौती, refund 7 working days, storage notice 7 दिन, enquiry data 12 महीने। ये defaults हैं, Sarika से confirm करवाने हैं।
+- [ ] Service area: Neha वाले 25 areas ही, या अलग / ज़्यादा?
+- [ ] Real photos (crew, truck, packing), real customer reviews, price bands
+- [ ] Brand tone final: suggested direction section 8 में है
+- [ ] Next.js setup: App Router, hosting (Vercel?), trailing slash on/off
+
+## 8. Sarika differentiation direction (suggested, final नहीं)
+
+| Area | Neha (avoid) | Sarika (suggested) |
+|---|---|---|
+| Voice | Factual operator, logistics data | Warm, "care"-first, family और customer की चिंता को address करने वाला |
+| Hook | "Written quote first", truck hours | Care promise: item की care, family की care, time की care |
+| Proof | Distances from Kalyan office, vehicle sizes | Real move stories, checklists, before/after photos, reviews |
+| Locality pages | 13-H2 logistics template | अलग structure: local life / building types / customer scenarios / care tips / FAQ |
+| Route pages | Highway leg-by-leg | Arrival-city settling guide, packing for long trips, family relocation angle |
+| Design | Dark theme (#0B0D0C) | Logo colours: red + black on white, light theme |
+
+## 9. Technical parity checklist (Next.js)
+
+- [ ] `app/sitemap.ts` with image entries
+- [ ] `robots.ts` that allows AI crawlers
+- [ ] `llms.txt` + `llms-full.txt`
+- [ ] JSON-LD: MovingCompany, Service, FAQPage, BreadcrumbList, Place (localities), BlogPosting, CollectionPage + ItemList (hubs)
+- [ ] Metadata API: title, description, canonical, OG / Twitter, geo meta
+- [ ] WebP / AVIF images via `next/image`, preloaded fonts, Core Web Vitals
+- [ ] HTML sitemap page + breadcrumbs + hub-to-child internal links
+- [ ] Quote form + WhatsApp CTA
+
+---
+
+## 9A. Design system (Home पर बना, हर नया पेज इसी को follow करेगा)
+
+- **Reference:** `design-reference/home-reference-wander.webp`। Aesthetic वही रखना है: inset rounded hero, बड़ा white wordmark, pill buttons, grey panel sections, slate cards, glass effects।
+- **Font:** Outfit (`next/font/google`)। Reference से render करके match किया गया।
+- **Colours** (`src/app/globals.css` → `@theme`):
+  - ink `#141518` (logo black): buttons, headings
+  - panel `#ECECF0`: reference का panel grey
+  - slate `#6E7480`: reference के slate cards, logo के हिसाब से neutral किया
+  - accent `#E1061F` (logo red): **सिर्फ़ छोटे touches** के लिए, जैसे dots, pins, underline और hover। पूरी site red/pink नहीं करनी।
+- **Utilities:** `shell` (wide inset container), `wrap` (content container), `glass`, `glass-dark`, `glass-ink`, `btn` + `btn-ink` / `btn-white` / `btn-glass` / `btn-line`, `eyebrow`, `h-section`, `nav-link`, `link-arrow`, `icon-btn`, `img-zoom`।
+- **Animations:** किसी भी element पर `data-reveal` (`up` / `fade` / `scale` / `left` / `right`) और `--d` delay लगाने से scroll-reveal मिलता है (`RevealObserver`)। Hero में letter-rise है, stats में count-up, footer में marquee। `prefers-reduced-motion` का ध्यान रखा गया है।
+- **Content files:** `src/content/site.ts` (brand, phones, address, map: **असली details**, एक ही जगह से पूरी site में जाती हैं), `src/content/schema.ts` (MovingCompany / Breadcrumb / FAQ JSON-LD helpers), `src/content/company.ts` (About + Contact copy), `src/content/legal.ts` (4 legal pages + policy numbers), `src/content/home.ts` (home copy, routes, services, areas, pricing, FAQ), `src/content/nav.ts` (menu, search index, footer links)।
+- **Inner page components:** `PageHero` (grey inset panel + breadcrumbs), `OfficeCard` (address + phones + Google map), `LegalPage` (TOC + numbered sections), `JsonLd`। Header में ऊपर contact strip (address + दोनों numbers) है, mobile पर call button।
+- **Photos:** अभी Unsplash की free placeholder photos हैं (`photo()` helper)। Launch से पहले Sarika की असली photos लगानी हैं।
+- **Run:** `npm run dev` (preview config `.claude/launch.json` में है), `npm run build`।
+
+## 10. Change log
+
+- **2026-11-29 (4):** Home hero copy और sizes ठीक किए। H1 वही primary KW रखा ("Packers and Movers in Mumbai, Navi Mumbai & Thane"), पर अब 2 lines में (`hero.h1` array), 44px (desktop) और SARIKA wordmark 232px से घटाकर 168px किया, ताकि hierarchy wordmark → H1 → intro साफ़ दिखे; H1 की पहली line wordmark जितनी चौड़ी है और दोनों left edge पर aligned हैं। Intro अब brand + services + Kalamboli के साथ ("Sarika Care handles local and intercity home shifting, office relocation, and car and bike transport from our office in Roadpali, Kalamboli…")। Hero का दूसरा button "Explore Services" की जगह "Call 80803 45301"।
+- **2026-11-29 (3):** Home hero अब पूरी width पर है (दोनों तरफ़ सिर्फ़ 10px gap)। Header और contact strip भी hero जितने wide हैं; scroll करने पर header smooth तरीके से `shell` width (नीचे के boxed sections जितना) तक squeeze होकर floating glass capsule बन जाता है (`.site-header` CSS, `globals.css`; widths `cqw` में हैं ताकि px में animate हों)। Outer header की height fixed है, इसलिए scroll पर layout shift नहीं होता। Hero photo अब: sunset में coastal highway पर closed container truck (Unsplash `1651928977880-ffb2d963b6b4`, free licence; user ने living-room photo को irrelevant बताया था, hero photo हमेशा packers & movers से related होनी चाहिए: truck, cartons, crew)। Mobile पर crop truck पर focus है (`object-[78%_60%]`)। असली Sarika photos आने पर इसे भी बदलना है।
+- **2026-11-29:** Sarika की असली details (letterhead + Google Maps pin) पूरी site पर लगाईं: header (नई contact strip, mobile call button, menu में address), footer (address block + दोनों numbers + directions), home (hero intro में Roadpali, Kalamboli; Navi Mumbai zone में Kalamboli area; "office कहाँ है" FAQ; quote section में email की जगह दोनों phones + office), geo meta `Kalamboli, Navi Mumbai`, MovingCompany JSON-LD में पूरा address, दोनों phones, `hasMap`। Placeholder email हटाया। नए पेज बने: About Us, Contact Us, Privacy Policy, Terms and Conditions, Cancellation and Refund Policy, Disclaimer (सब पर breadcrumb + JSON-LD)। Nav में "Contact" जोड़ा। Build pass। **Pending:** section 7 के open items (WhatsApp, email, hours, socials, legal numbers)।
+- **2026-11-26 (2):** Next.js 16 project setup हुआ। Home page header से footer तक बना: Hero, Why us, Popular routes carousel, Services bento, 1-2-3 steps, Areas (zone tabs), Pricing (toggle), Quote form (WhatsApp पर भेजता है), FAQ, Moving guide, CTA, Footer, और floating WhatsApp button। साथ में glassmorphism, scroll / hover animations, MovingCompany + FAQPage JSON-LD। Build pass है। **अभी बाकी:** home copy को final unique बनाना, असली phone / address / photos / prices, और quote form का backend।
+- **2026-11-26:** nehalogistics.com audit पूरा हुआ। 60 पेज मिले (1 blog post), हर पेज के primary और secondary keywords map किए। यह MEMORY.md बनाई गई। Sarika का अभी कोई पेज नहीं बना है। Logo है: `Logo/IMG_2919.PNG`।
