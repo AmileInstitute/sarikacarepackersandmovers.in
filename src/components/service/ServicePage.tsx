@@ -233,17 +233,33 @@ function Toc({ p }: { p: ServicePageContent }) {
   );
 }
 
-export function ServicePage({ p, lead }: { p: ServicePageContent; lead?: ReactNode }) {
+export function ServicePage({
+  p,
+  lead,
+  trail,
+  jsonLd,
+  beforeRelated,
+}: {
+  p: ServicePageContent;
+  lead?: ReactNode;
+  /** Breadcrumb trail after Home (defaults to Services → page). */
+  trail?: { name: string; href: string }[];
+  /** JSON-LD graph (defaults to the service / hub graph). */
+  jsonLd?: object;
+  /** Extra full-width block between the FAQ and the related services. */
+  beforeRelated?: ReactNode;
+}) {
+  const crumbs = trail ?? trailFor(p);
   const related = p.related
     .map((slug) => services.find((s) => s.slug === slug))
     .filter((s): s is (typeof services)[number] => Boolean(s));
 
   return (
     <>
-      <JsonLd data={serviceJsonLd(p)} />
+      <JsonLd data={jsonLd ?? serviceJsonLd(p)} />
 
       <PageHero
-        trail={trailFor(p)}
+        trail={crumbs}
         eyebrow={p.eyebrow}
         title={p.h1}
         intro={
@@ -312,7 +328,7 @@ export function ServicePage({ p, lead }: { p: ServicePageContent; lead?: ReactNo
           <section id="faq" aria-labelledby="faq-title" className="scroll-mt-28">
             <p className="eyebrow">FAQ</p>
             <h2 id="faq-title" className="h-section mt-3">
-              {p.name} Questions, Answered
+              {p.faqTitle ?? `${p.name} Questions, Answered`}
             </h2>
             <ul className="mt-7 space-y-3">
               {p.faqs.map((f, i) => (
@@ -338,6 +354,8 @@ export function ServicePage({ p, lead }: { p: ServicePageContent; lead?: ReactNo
           </section>
         </div>
       </div>
+
+      {beforeRelated}
 
       {/* Related services */}
       {related.length > 0 && (

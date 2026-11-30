@@ -7,6 +7,7 @@ import { about, contact } from "./company";
 import { faqs, guide, hero, pricing, routes, services, steps, why, areaZones } from "./home";
 import { type Block, type LegalDoc, legalDocs } from "./legal";
 import { absoluteUrl, isLive, livePages, type PageSection, siteUpdated } from "./pages";
+import { areaPages } from "./areas";
 import { servicePages } from "./services";
 import { richToMarkdown } from "./services/rich";
 import type { ServicePageContent } from "./services/types";
@@ -264,6 +265,7 @@ export function buildLlmsFullTxt() {
     aboutText(),
     contactText(),
     ...servicePages.map(serviceText),
+    ...areaPages.map(serviceText),
     ...Object.values(legalDocs).map(legalText),
   ];
   return [

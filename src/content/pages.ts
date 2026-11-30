@@ -9,6 +9,7 @@
  *   trusting `<lastmod>` when it changes without real content changes.
  * - Dates are plain `YYYY-MM-DD` (IST calendar date of the change).
  */
+import { areaPages } from "./areas";
 import { about, contact } from "./company";
 import { lastUpdated, legalDocs } from "./legal";
 import { servicePages } from "./services";
@@ -70,6 +71,16 @@ export const livePages: LivePage[] = [
       // First sentence of the page's "In short" answer.
       summary: richToPlain(p.summary).split(/(?<=\.)\s/)[0],
       section: "service",
+      updated: p.updated,
+    }),
+  ),
+  // Locality pages (content in src/content/areas/).
+  ...areaPages.map(
+    (p): LivePage => ({
+      path: p.slug,
+      title: p.metaTitle.replace(/\s*\|\s*Sarika Care$/, ""),
+      summary: richToPlain(p.summary).split(/(?<=\.)\s/)[0],
+      section: "area",
       updated: p.updated,
     }),
   ),

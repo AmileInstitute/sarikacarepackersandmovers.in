@@ -83,6 +83,8 @@ export type ServicePageContent = {
   summary: Rich;
   sections: ServiceSection[];
   faqs: { q: string; a: Rich }[];
+  /** FAQ H2 (defaults to "{name} Questions, Answered"). */
+  faqTitle?: string;
   /** Other service slugs to cross-link at the bottom. */
   related: string[];
   /** Last real content change, YYYY-MM-DD (mirrors pages.ts). */

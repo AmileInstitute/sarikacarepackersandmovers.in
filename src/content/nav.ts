@@ -79,7 +79,11 @@ export const footerNav = {
   /** Area and route names link to their own page once it is live; until then they show as plain text. */
   areas: {
     more: { label: "All areas", href: AREAS },
-    links: areaZones.flatMap((z) => z.areas.map(([label, href]) => maybe(label, href))).slice(0, 10),
+    // Areas with a live page come first, so the footer always shows real links.
+    links: areaZones
+      .flatMap((z) => z.areas.map(([label, href]) => maybe(label, href)))
+      .sort((a, b) => Number(Boolean(b.href)) - Number(Boolean(a.href)))
+      .slice(0, 10),
   },
   routes: {
     more: { label: "All routes", href: ROUTES },

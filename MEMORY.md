@@ -24,11 +24,12 @@
 |---|---|---|---|
 | Core pages | 5 | 2 (Home 🟡) | 3 |
 | Services (hub + 9) | 10 | 10 | 0 |
-| Areas (hub + 25 localities) | 26 | 0 | 26 |
-| Intercity (hub + 12 routes) | 13 | 0 | 13 |
+| Areas (hub + 25 localities) | 26 | 2 (Byculla, CSMT) | 24 |
+| Intercity (hub + 12 routes) | 13 | ⏸️ on hold | client ने route pages मना किए (2026-11-30) |
 | Blog (index + 1 post) | 2 | 0 | 2 |
 | Legal | 4 | 4 | 0 |
-| **Total (Neha parity)** | **60** | **16** | **44** |
+| **Total (Neha parity)** | **60** | **18** | **29 (+13 on hold)** |
+| Client location pages (§5.3A, Neha से बाहर) | 3 अभी तक | 3 (Masjid Bunder, Sandhurst Road, Chinchpokli) | client और list भेजेगा |
 | Extra gap pages (section 6, optional) | 1 service (International Relocation), 11 routes, 15+ areas, 12+ blogs | 1 (International) | TBD |
 
 ---
@@ -108,8 +109,8 @@ Columns: **Primary KW** = title/H1 का main target। **Secondary KW** = meta
 | 22 | `/packers-and-movers-in-chembur/` | Mumbai | packers and movers in chembur | Tilak Nagar, Chheda Nagar, Diamond Garden, Deonar | 3,761 | `/packers-and-movers-in-chembur` | ⬜ |
 | 23 | `/packers-and-movers-in-bhandup/` | Mumbai | packers and movers in bhandup | Bhandup West & East, LBS Marg towers, hill-side lanes, galas | 3,708 | `/packers-and-movers-in-bhandup` | ⬜ |
 | 24 | `/packers-and-movers-in-wadala/` | Mumbai | packers and movers in wadala | Wadala East & West, Bhakti Park, Antop Hill | 3,698 | `/packers-and-movers-in-wadala` | ⬜ |
-| 25 | `/packers-and-movers-in-byculla/` | Mumbai | packers and movers in byculla | chawls, old buildings, mill-land towers, day & night shifting | 3,751 | `/packers-and-movers-in-byculla` | ⬜ |
-| 26 | `/packers-and-movers-in-csmt/` | Mumbai | packers and movers in csmt | Fort, Ballard Estate, Colaba, office moves, night trucks | 3,737 | `/packers-and-movers-in-csmt` | ⬜ |
+| 25 | `/packers-and-movers-in-byculla/` | Mumbai | packers and movers in byculla | chawls, old buildings, mill-land towers, day & night shifting | 3,751 | `/packers-and-movers-in-byculla` | ✅ 2026-11-30 (§5.3A) |
+| 26 | `/packers-and-movers-in-csmt/` | Mumbai | packers and movers in csmt | Fort, Ballard Estate, Colaba, office moves, night trucks | 3,737 | `/packers-and-movers-in-csmt` | ✅ 2026-11-30 (§5.3A) |
 | 27 | `/packers-and-movers-in-airoli/` | Navi Mumbai | packers and movers in airoli | sector flats, creek-side towers, IT park offices | 3,720 | `/packers-and-movers-in-airoli` | ⬜ |
 | 28 | `/packers-and-movers-in-ghansoli/` | Navi Mumbai | packers and movers in ghansoli | gaon rooms, CIDCO colony, Palm Beach Road towers | 3,668 | `/packers-and-movers-in-ghansoli` | ⬜ |
 | 29 | `/packers-and-movers-in-kopar-khairane/` | Navi Mumbai | packers and movers in kopar khairane | row houses, sector flats, shops | 3,685 | `/packers-and-movers-in-kopar-khairane` | ⬜ |
@@ -126,7 +127,30 @@ Columns: **Primary KW** = title/H1 का main target। **Secondary KW** = meta
 | 40 | `/packers-and-movers-in-dombivli/` | Kalyan belt | packers and movers in dombivli | Dombivli East & West, Thakurli, Palava, townships | 3,700 | `/packers-and-movers-in-dombivli` | ⬜ |
 | 41 | `/packers-and-movers-in-badlapur/` | Kalyan belt | packers and movers in badlapur | Badlapur East & West, Katrap, Kulgaon, Belavali | 3,681 | `/packers-and-movers-in-badlapur` | ⬜ |
 
+### 5.3A Client के location pages (2026-11-30 से)
+
+Client ने (WhatsApp screenshot, 2026-11-30) बताया: **route pages ("Mumbai to X") नहीं चाहिए, सिर्फ़ simple location pages चाहिए।** पहला batch Central line के 5 stations (CSMT → Masjid → Sandhurst Road → Byculla → Chinchpokli) है; client बाकी locations बाद में भेजेगा। हर नया location page इसी तरीके से बनेगा।
+
+**Location page rules (हर नए area page पर):**
+- **Words:** 1,800 – 2,000 "prose" words (FAQ + nearby cards समेत, tables/charts के बाहर)। गिनो: `node --experimental-strip-types --no-warnings --import ./scripts/ts-resolve.mjs scripts/wordcount.ts` (services + areas दोनों गिनता है)।
+- **Uniqueness:** हर area page बाकी area pages से कम से कम 80% unique (5-word shingles से check किया: पहले batch में max 3.5% overlap)। हर page का अपना **angle**, अपना H2 order, अपनी tables/charts; सिर्फ़ नाम बदलकर copy नहीं।
+- **Snippet answers:** "In short" box और हर FAQ answer 40 – 60 words में सीधा जवाब। FAQ 7 – 8, local queries पर (spelling variants भी: "Masjid Bandra", "Chinchpokhli")।
+- **Internal linking:** हर page बाकी सारे area pages को कम से कम 2 बार link करता है (body में 1 contextual link + नीचे "Packers and Movers Near X" card), हर बार **अलग long-tail anchor** ("packers and movers in Byculla for society tower move-ins", कभी bare "Byculla" या "click here" नहीं)। Service pages को भी long-tail anchors से link करो। Route pages का link नहीं।
+- **Data:** price bands `pricing.homes` (home.ts) / service pages वाले ही (indicative), area-specific tables (building types, lane carry, festival calendar, transit + storage वगैरह) और 1 – 2 charts। Distances "≈" के साथ। जो बात confirm नहीं है वो claim मत करो।
+- **Schema:** WebPage + Place (geo, postal code, alternateName) + Service (areaServed) + MovingCompany + BreadcrumbList + FAQPage।
+- **Code:** content `src/content/areas/<slug>.ts` (type `AreaPageContent` = service model + `place` + `nearby`), registry `src/content/areas/index.ts`, route `src/app/packers-and-movers-in-<slug>/page.tsx` (`AreaPage`), component `src/components/area/AreaPage.tsx` (ServicePage को `trail`, `jsonLd`, `beforeRelated` props से reuse करता है)। `pages.ts` और `llms.ts` `areaPages` से अपने-आप भरते हैं। Home के Areas zone (`areaZones`, home.ts) में भी entry जोड़ो, तो menu search, footer और home chips में link आ जाता है।
+
+| # | Location | Primary KW | Angle (हर page अलग) | Secondary KW | URL | Status |
+|---|---|---|---|---|---|---|
+| A1 | Mumbai CST | packers and movers in csmt | Fort heritage / cage-lift buildings, Ballard Estate office moves, night loading, transfer moves | packers and movers in mumbai cst, movers and packers in fort mumbai, ballard estate, office shifting near csmt, near cst station | `/packers-and-movers-in-csmt` | ✅ 2026-11-30 (1,992 words) |
+| A2 | Masjid Bunder (client ने "Masjid Bandra" लिखा) | packers and movers in masjid bunder | market lanes, shop/godown stock, handcart relay, early-morning loading, stock to Navi Mumbai | packers and movers in masjid bandra, shop shifting, godown shifting, near masjid station, mandvi, pydhonie | `/packers-and-movers-in-masjid-bunder` | ✅ 2026-11-30 (1,810 words) |
+| A3 | Sandhurst Road | packers and movers in sandhurst road | redevelopment / transit-flat moves + storage, Dongri old buildings & lofts, Chor Bazaar single items | dongri, bhendi bazaar, umarkhadi, redevelopment shifting, transit flat shifting | `/packers-and-movers-in-sandhurst-road` | ✅ 2026-11-30 (1,812 words) |
+| A4 | Byculla | packers and movers in byculla | chawl → tower moves, society move-in rules, moving elderly parents, Mazgaon heavy furniture | byculla east/west, mazgaon, agripada, society shifting rules, home shifting in byculla | `/packers-and-movers-in-byculla` | ✅ 2026-11-30 (1,850 words) |
+| A5 | Chinchpokli (client ने "Chinchpokhli" लिखा) | packers and movers in chinchpokli | Ganeshotsav / month-by-month moving calendar, monsoon moves, mill chawls, moves to Thane / Navi Mumbai / Kalyan | chinchpokhli, lalbaug, kalachowki, best time to shift, chinchpokli to thane | `/packers-and-movers-in-chinchpokli` | ✅ 2026-11-30 (1,815 words) |
+
 ### 5.4 Intercity: hub + 12 routes (13)
+
+> ⏸️ **On hold (2026-11-30):** client को route pages नहीं चाहिए। ये rows और section 6A के routes तब तक नहीं बनाने जब तक client खुद न कहे। Home पर "Popular routes" carousel, menu का "Routes" item और footer का Routes column अभी भी हैं (सब `/#routes` पर जाते हैं, कोई 404 नहीं); उन्हें हटाना है या नहीं, client से पूछना है।
 
 **हर route पेज पर common secondary KW:** house shifting from mumbai to X, mumbai to X shifting charges, mumbai to X distance, mumbai to X transit time, household goods / car / bike to X।
 
@@ -266,6 +290,7 @@ Columns: **Primary KW** = title/H1 का main target। **Secondary KW** = meta
 
 ## 10. Change log
 
+- **2026-11-30 (7):** Client ने route pages मना किए, सिर्फ़ location pages चाहिए (§5.3A)। पहले 5 location pages बने: **CSMT, Masjid Bunder, Sandhurst Road, Byculla, Chinchpokli** (1,810 – 1,992 prose words each, आपस में ≥ 96% unique, हर page पर 3 – 4 tables + 1 – 2 charts, 7 – 8 FAQs 40 – 60 words में, "Packers and Movers Near X" block)। हर page बाकी 4 को body में + nearby cards में अलग long-tail anchors से link करता है। नया template: `src/content/areas/*`, `src/components/area/AreaPage.tsx`; `ServicePage` में optional `trail` / `jsonLd` / `beforeRelated` props और `faqTitle` field जोड़े (service pages पर कोई फ़र्क नहीं)। Home `areaZones` (Mumbai) में Chinchpokli, Sandhurst Road, Masjid Bunder जोड़े; footer Areas column अब live pages पहले दिखाता है। Sitemap 23 URLs, llms.txt / llms-full.txt में "Areas we serve" section। `scripts/wordcount.ts` अब areas भी गिनता है। Production build पर 5 pages के सारे internal links 200, JSON-LD (WebPage, Place, Service, MovingCompany, BreadcrumbList, FAQPage), 1440 / 375 px check किया। **ध्यान:** home के Areas section (`AreasServed.tsx`) के chips और "All areas we serve" link सारे area URLs पर जाते हैं, जिनमें से ज़्यादातर अभी live नहीं (404); यह पहले से था, fix करना बाकी है।
 - **2026-11-30 (6):** Footer अब home hero जितना wide है (पूरी site पर): `shell` (1440px cap) हटाकर hero वाला ही frame `px-2.5` (10px gutter, कोई max-width नहीं), तो हर screen पर footer panel और hero के किनारे बिल्कुल एक line में हैं। अंदर का content `wrap` (1280px) की जगह fluid `max-w-[1680px]` measure पर। Footer का बड़ा "SARIKA CARE" wordmark client के कहने पर हटा दिया (वापस मत लगाना)। 375 / 1366 / 1800px पर check किया: कोई horizontal scroll नहीं।
 - **2026-11-30 (5):** Header menu, footer और search के सारे links अब working हैं (`src/content/nav.ts`)। Rule: जिस page का link है वो `pages.ts` में live है तो असली URL, वरना fallback: Areas → `/#areas`, Routes → `/#routes`, FAQ → `/#faq` (home sections पर `id` जोड़े)। Footer के Areas / Routes columns में नाम plain text दिखते हैं जब तक उनका page नहीं बनता, नीचे "All areas" / "All routes" link। Blog और HTML Sitemap menu / footer से तब तक hidden हैं जब तक `/blog` और `/sitemap` live नहीं होते। Footer Company में "All Services" और "Get a Free Quote" जोड़े। Page बनते ही (pages.ts में entry) menu, footer और search में असली link अपने-आप आ जाता है। `nav.ts` अब `pages.ts` import करता है, इसलिए **server-only** है: layout `mainNav` + `searchIndex` को Header (client) में props से भेजता है (वरना पूरा page content client bundle में चला जाता)। Service pages पर header में "Services" highlighted रहता है। Production build पर header + footer के सारे 23 link targets 200 और anchors check किए।
 - **2026-11-30 (4):** **सारे service pages बने (11):** `/services` hub + Home Shifting, International Relocation, Car Transport, Bike Transport, Office Relocation, Packing & Unpacking, Warehouse & Storage, Tempo, Part Load, Full Truck Load। हर पेज ~1,400–1,600 words body text (FAQ समेत) + tables + charts (`node --experimental-strip-types --no-warnings --import ./scripts/ts-resolve.mjs scripts/wordcount.ts` से गिनो: "prose" target 1400–1600)। Structure: hero (H1 = primary KW, photo + glass "At a glance"), "In short" answer box (featured snippet / AI answer), sticky "On this page" TOC (mobile पर collapsible), 6–8 numbered H2 sections (हर page का अपना order; panel + ink sections, tables, bar / split charts, cards, hour-by-hour steps, callouts), 7–8 FAQs (H3), related services, CTA। Schema: WebPage + Service (provider = MovingCompany, areaServed) + BreadcrumbList + FAQPage; hub पर CollectionPage + ItemList + OfferCatalog। Metadata: title ≤ 61 chars, description ~150–160 chars (phone के साथ), canonical, OG/Twitter image। **Code:** content `src/content/services/*.ts` (model `types.ts`, registry `index.ts`), template `src/components/service/` (`ServicePage`, `blocks`, `Rich`)। Content strings में `[anchor](/path)` से internal links: target page live नहीं है तो plain text render होता है (कभी 404 link नहीं), और `pages.ts` में जुड़ते ही अपने-आप link बन जाता है, इसलिए area / route / FAQ pages बनते ही service pages की linking खुद बढ़ेगी। `pages.ts` और `llms.ts` अब `servicePages` से खुद भरते हैं (sitemap 18 URLs)। सब static prerender (SSR HTML में पूरा text, tables, charts, JSON-LD)। Production build पर 1440 / 375 px check किया, no broken internal links, lint + build pass। Charts animate on scroll (`.chart-grow`, `globals.css`)। `.claude/launch.json` में `sarika-prod` (next start, port 3010) जोड़ा, क्योंकि दूसरी session का dev server चल रहा हो तो दूसरा `next dev` start नहीं होता। Prices / कुछ claims client से confirm करने हैं: §7 देखो।
