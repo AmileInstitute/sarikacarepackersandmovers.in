@@ -333,6 +333,18 @@ body {
   transform: none;
 }
 
+/* Service-page charts: bars grow from the left once the figure scrolls in.
+   Without JS (no html.js) they simply render at full width. */
+.js .chart[data-reveal] .chart-grow {
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 1.1s var(--ease-out-expo);
+  transition-delay: calc(200ms + var(--i, 0) * 90ms);
+}
+.js .chart[data-reveal].is-in .chart-grow {
+  transform: none;
+}
+
 /* ───────────────────────── Hero ───────────────────────── */
 @keyframes letter-rise {
   from { transform: translate3d(0, 105%, 0) rotate(4deg); opacity: 0; }

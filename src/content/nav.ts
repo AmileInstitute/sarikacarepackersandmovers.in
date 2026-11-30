@@ -31,6 +31,7 @@ export const searchIndex: SearchItem[] = [
     z.areas.map(([name, href]) => ({ label: `Packers and movers in ${name}`, href, group: "Area" as const })),
   ),
   ...routes.map((r) => ({ label: `Mumbai to ${r.city}`, href: r.slug, group: "Route" as const })),
+  { label: "All services", href: "/services", group: "Page" },
   { label: "All intercity routes", href: "/intercity-transport", group: "Page" },
   { label: "Areas we serve", href: "/areas-we-serve", group: "Page" },
   { label: "FAQ", href: "/faq", group: "Page" },

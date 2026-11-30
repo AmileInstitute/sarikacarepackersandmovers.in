@@ -7,6 +7,9 @@ import { about, contact } from "./company";
 import { faqs, guide, hero, pricing, routes, services, steps, why, areaZones } from "./home";
 import { type Block, type LegalDoc, legalDocs } from "./legal";
 import { absoluteUrl, isLive, livePages, type PageSection, siteUpdated } from "./pages";
+import { servicePages } from "./services";
+import { richToMarkdown } from "./services/rich";
+import type { ServicePageContent } from "./services/types";
 import { site } from "./site";
 
 const link = (label: string, path: string) => (isLive(path) ? `[${label}](${absoluteUrl(path)})` : label);
@@ -208,6 +211,46 @@ function contactText() {
   ];
 }
 
+function serviceText(p: ServicePageContent) {
+  const md = (t: string) => richToMarkdown(t, isLive, absoluteUrl);
+  const paras = (items?: string[]) => (items ?? []).flatMap((t) => [md(t), ""]);
+  return [
+    ...pageHeader(p.h1, p.slug),
+    md(p.intro),
+    "",
+    ...p.glance.map((g) => `- ${g.label}: ${g.value}`),
+    "",
+    `In short: ${md(p.summary)}`,
+    "",
+    ...p.sections.flatMap((s) => [
+      `## ${s.title}`,
+      "",
+      ...paras(s.body),
+      ...(s.subsections ?? []).flatMap((sub) => [`### ${sub.title}`, "", ...paras(sub.body)]),
+      ...(s.list ? [...s.list.items.map((i) => `- ${md(i)}`), ""] : []),
+      ...(s.cards ? [...s.cards.map((c) => `- **${c.title}${c.meta ? ` (${c.meta})` : ""}:** ${md(c.text)}`), ""] : []),
+      ...(s.steps ? [...s.steps.map((st, i) => `${i + 1}. **${st.time ? `${st.time}, ` : ""}${st.title}:** ${md(st.text)}`), ""] : []),
+      ...(s.table ? [`${s.table.caption}:`, "", ...table(s.table.columns, s.table.rows.map((r) => r.map(md))), "", ...(s.table.note ? [md(s.table.note), ""] : [])] : []),
+      ...(s.chart
+        ? [
+            `${s.chart.title}:`,
+            "",
+            ...(s.chart.kind === "bars"
+              ? s.chart.bars.map((b) => `- ${b.label}: ${b.display ?? `${b.value}${s.chart?.kind === "bars" ? (s.chart.unit ?? "") : ""}`}`)
+              : s.chart.parts.map((pt) => `- ${pt.label}: ${pt.value}%`)),
+            "",
+            ...(s.chart.note ? [s.chart.note, ""] : []),
+          ]
+        : []),
+      ...(s.callout ? [`**${s.callout.title}** ${md(s.callout.text)}`, ""] : []),
+      ...paras(s.after),
+    ]),
+    "## Frequently asked questions",
+    "",
+    ...qa(p.faqs.map((f) => ({ q: f.q, a: md(f.a) }))),
+  ];
+}
+
 const legalText = (doc: LegalDoc) => [
   ...pageHeader(doc.title, doc.slug),
   doc.intro,
@@ -220,6 +263,7 @@ export function buildLlmsFullTxt() {
     homeText(),
     aboutText(),
     contactText(),
+    ...servicePages.map(serviceText),
     ...Object.values(legalDocs).map(legalText),
   ];
   return [

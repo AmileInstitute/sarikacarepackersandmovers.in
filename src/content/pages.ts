@@ -11,6 +11,8 @@
  */
 import { about, contact } from "./company";
 import { lastUpdated, legalDocs } from "./legal";
+import { servicePages } from "./services";
+import { richToPlain } from "./services/rich";
 import { site } from "./site";
 
 export type PageSection = "core" | "service" | "area" | "route" | "blog" | "legal";
@@ -60,6 +62,17 @@ export const livePages: LivePage[] = [
     section: "core",
     updated: "2026-11-30",
   },
+  // Services hub + one page per service (content in src/content/services/).
+  ...servicePages.map(
+    (p): LivePage => ({
+      path: p.slug,
+      title: p.metaTitle.replace(/\s*\|\s*Sarika Care$/, ""),
+      // First sentence of the page's "In short" answer.
+      summary: richToPlain(p.summary).split(/(?<=\.)\s/)[0],
+      section: "service",
+      updated: p.updated,
+    }),
+  ),
   legal(legalDocs.privacy),
   legal(legalDocs.terms),
   legal(legalDocs.cancellation),

@@ -1,0 +1,19 @@
+// Usage: node --experimental-strip-types --no-warnings --import ./scripts/ts-resolve.mjs scripts/wordcount.ts
+// Counts the visible words on each service page from its content file.
+import { readdirSync } from "node:fs";
+const dir = new URL("../src/content/services/", import.meta.url);
+const strip = (s: string) => s.replace(/\[([^\]]+)\]\([^)\s]+\)|\*\*([^*]+)\*\*/g, (_m, a, b) => a ?? b);
+const words = (s: string) => strip(s).split(/\s+/).filter(Boolean).length;
+const SKIP = ["slug", "id", "src", "related", "updated", "primaryKeyword", "secondaryKeywords", "serviceType", "metaTitle", "description", "icon", "image", "kind", "value", "highlight", "tone", "style", "unit"];
+const VISUAL = ["table", "chart", "glance"];
+const walk = (v: unknown, prose = false): number => {
+  if (typeof v === "string") return words(v);
+  if (Array.isArray(v)) return v.reduce((n, x) => n + walk(x, prose), 0);
+  if (v && typeof v === "object")
+    return Object.entries(v).reduce((n, [k, x]) => (SKIP.includes(k) || (prose && VISUAL.includes(k)) ? n : n + walk(x, prose)), 0);
+  return 0;
+};
+for (const f of readdirSync(dir).filter((f) => f.endsWith(".ts") && !["types.ts", "rich.ts", "index.ts"].includes(f))) {
+  const mod = await import(new URL(f, dir).href);
+  for (const v of Object.values(mod)) if (v && typeof v === "object" && "sections" in (v as object)) console.log(f.padEnd(28), "total", walk(v), " prose", walk(v, true));
+}

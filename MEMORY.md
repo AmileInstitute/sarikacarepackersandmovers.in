@@ -23,13 +23,13 @@
 | Section | Pages | ✅ Done | ⬜ Pending |
 |---|---|---|---|
 | Core pages | 5 | 2 (Home 🟡) | 3 |
-| Services (hub + 9) | 10 | 0 | 10 |
+| Services (hub + 9) | 10 | 10 | 0 |
 | Areas (hub + 25 localities) | 26 | 0 | 26 |
 | Intercity (hub + 12 routes) | 13 | 0 | 13 |
 | Blog (index + 1 post) | 2 | 0 | 2 |
 | Legal | 4 | 4 | 0 |
-| **Total (Neha parity)** | **60** | **6** | **54** |
-| Extra gap pages (section 6, optional) | 1 service (International Relocation), 11 routes, 15+ areas, 12+ blogs | 0 | TBD |
+| **Total (Neha parity)** | **60** | **16** | **44** |
+| Extra gap pages (section 6, optional) | 1 service (International Relocation), 11 routes, 15+ areas, 12+ blogs | 1 (International) | TBD |
 
 ---
 
@@ -80,16 +80,16 @@ Columns: **Primary KW** = title/H1 का main target। **Secondary KW** = meta
 
 | # | Neha URL | Primary KW | Secondary / supporting KW | WC | Sarika URL | Status |
 |---|---|---|---|---|---|---|
-| 6 | `/services/` | packers and movers services in mumbai | moving services in mumbai, services compared, home move cost, choosing a service | 1,627 | `/services` | ⬜ |
-| 7 | `/home-shifting-services/` | home shifting services in mumbai | house shifting, home shifting charges, 1/2/3 BHK shifting, local 2 BHK move, society / goods lift / walk-up buildings, thane / kalyan / navi mumbai | 1,657 | `/home-shifting-services` | ⬜ |
-| 8 | `/office-relocation-services/` | office relocation services in mumbai | office shifting services in mumbai, office move timeline (4 weeks), weekend office move, IT and file packing, shop / clinic shifting | 1,647 | `/office-relocation-services` | ⬜ |
-| 9 | `/packing-and-unpacking-services/` | packing and unpacking services in mumbai | packing material per item, fragile item packing, heavy item packing, packing only service, moving damage | 1,645 | `/packing-and-unpacking-services` | ⬜ |
-| 10 | `/car-transport-services/` | car transport services from mumbai | car shifting, open carrier vs closed container, car transport papers, handover checks, transit days, re-registration in new state | 1,611 | `/car-transport-services` | ⬜ |
-| 11 | `/bike-transport-services/` | bike transport in mumbai | bike transport charges per bike, bike transport mumbai to pune, bike packing, bike by truck vs train (railway parcel) | 1,658 | `/bike-transport-services` | ⬜ |
-| 12 | `/warehouse-and-storage/` | household storage in mumbai | warehouse and storage, household goods storage thane, storage between two homes, what can be stored, monsoon storage packing | 1,639 | `/warehouse-and-storage` | ⬜ |
-| 13 | `/tempo-service-in-mumbai/` | tempo service in mumbai | tempo on rent, tempo hire rates per trip, mini tempo, pickup, truck on hire (14–19 ft), payload, light / heavy vehicle timings | 1,663 | `/tempo-service-in-mumbai` | ⬜ |
-| 14 | `/part-load-transport/` | part load transport from mumbai | part load meaning, part load charges (weight / volume), shared truck, part load vs dedicated truck transit | 1,606 | `/part-load-transport` | ⬜ |
-| 15 | `/full-truck-load-transport/` | full truck load transport from mumbai | FTL vs part load, truck sizes and capacity, full truck load charges, cost per kg, heavy-vehicle hours, tolls, highways | 1,666 | `/full-truck-load-transport` | ⬜ |
+| 6 | `/services/` | packers and movers services in mumbai | moving services in mumbai, services compared, home move cost, choosing a service | 1,627 | `/services` | ✅ 2026-11-30 (hub: services grid, match-your-move table, charges + booking-notice chart, CollectionPage + ItemList + OfferCatalog) |
+| 7 | `/home-shifting-services/` | home shifting services in mumbai | house shifting, home shifting charges, 1/2/3 BHK shifting, local 2 BHK move, society / goods lift / walk-up buildings, thane / kalyan / navi mumbai | 1,657 | `/home-shifting-services` | ✅ 2026-11-30 |
+| 8 | `/office-relocation-services/` | office relocation services in mumbai | office shifting services in mumbai, office move timeline (4 weeks), weekend office move, IT and file packing, shop / clinic shifting | 1,647 | `/office-relocation-services` | ✅ 2026-11-30 |
+| 9 | `/packing-and-unpacking-services/` | packing and unpacking services in mumbai | packing material per item, fragile item packing, heavy item packing, packing only service, moving damage | 1,645 | `/packing-and-unpacking-services` | ✅ 2026-11-30 |
+| 10 | `/car-transport-services/` | car transport services from mumbai | car shifting, open carrier vs closed container, car transport papers, handover checks, transit days, re-registration in new state | 1,611 | `/car-transport-services` | ✅ 2026-11-30 |
+| 11 | `/bike-transport-services/` | bike transport in mumbai | bike transport charges per bike, bike transport mumbai to pune, bike packing, bike by truck vs train (railway parcel) | 1,658 | `/bike-transport-services` | ✅ 2026-11-30 |
+| 12 | `/warehouse-and-storage/` | household storage in mumbai | warehouse and storage, household goods storage thane, storage between two homes, what can be stored, monsoon storage packing | 1,639 | `/warehouse-and-storage` | ✅ 2026-11-30 |
+| 13 | `/tempo-service-in-mumbai/` | tempo service in mumbai | tempo on rent, tempo hire rates per trip, mini tempo, pickup, truck on hire (14–19 ft), payload, light / heavy vehicle timings | 1,663 | `/tempo-service-in-mumbai` | ✅ 2026-11-30 |
+| 14 | `/part-load-transport/` | part load transport from mumbai | part load meaning, part load charges (weight / volume), shared truck, part load vs dedicated truck transit | 1,606 | `/part-load-transport` | ✅ 2026-11-30 |
+| 15 | `/full-truck-load-transport/` | full truck load transport from mumbai | FTL vs part load, truck sizes and capacity, full truck load charges, cost per kg, heavy-vehicle hours, tolls, highways | 1,666 | `/full-truck-load-transport` | ✅ 2026-11-30 |
 
 > **Card titles ≠ page names (2026-11-30):** client की "Our best service" list के हिसाब से site के service cards / menu में row 7 का title **"Domestic Relocation"** है, पर URL और page का primary KW वही `/home-shifting-services` / "home shifting services in mumbai" रहेगा (card text "Home shifting for…" से शुरू होता है)। Client की चारों best services (`best: true` in `src/content/home.ts`): Domestic Relocation, International Relocation, Car Transport, Bike Transport। `services` array का order ही home bento, menu, About list और llms.txt का order है।
 
@@ -186,7 +186,7 @@ Columns: **Primary KW** = title/H1 का main target। **Secondary KW** = meta
 
 | Service | Proposed Sarika URL | Primary KW (suggested) | Status |
 |---|---|---|---|
-| International Relocation (client की best service, 2026-11-30) | `/international-relocation-services` | international packers and movers in mumbai | ⬜ (home card + menu से पहले से linked है) |
+| International Relocation (client की best service, 2026-11-30) | `/international-relocation-services` | international packers and movers in mumbai | ✅ 2026-11-30 (sea/air, customs, door/port अभी client से confirm करना है, §7) |
 
 **B. Areas जो Neha cover नहीं करता** (Sarika का actual service area confirm करके ही बनाना): **Kalamboli (Sarika का अपना base, सबसे पहले बनाना: home के Navi Mumbai zone से `/packers-and-movers-in-kalamboli` पहले से linked है)**, Roadpali, Vashi, Sanpada, Powai, Ghatkopar, Mulund, Kurla, Malad, Kandivali, Borivali, Mira Road, Bhayandar, Vasai-Virar, Ulhasnagar, Ambernath, Bhiwandi, Titwala।
 
@@ -216,6 +216,7 @@ Columns: **Primary KW** = title/H1 का main target। **Secondary KW** = meta
 - [x] International relocation (2026-11-30): हाँ, client की "Our best service" list में है (message में "International relations" लिखा था, site पर "International Relocation")। **अभी confirm करना है:** sea / air दोनों, customs paperwork खुद करते हैं या partner से, किन देशों में ज़्यादा moves, door-to-door या port तक। तब तक card text में सिर्फ़ export-standard packing + shipment arranged from your door लिखा है।
 - [ ] Email (अभी site पर कोई email नहीं दिखाया), GST number, team size, social profile links
 - [ ] Legal pages के numbers (`src/content/legal.ts` → `policy`): quote validity 15 दिन, damage report 48 घंटे, reschedule notice 48 घंटे, full refund 72 घंटे पहले, 24–72 घंटे में 25% कटौती, refund 7 working days, storage notice 7 दिन, enquiry data 12 महीने। ये defaults हैं, Sarika से confirm करवाने हैं।
+- [ ] **Service pages के numbers / claims (2026-11-30, सब indicative लिखे हैं):** हर service page का price table (car / bike route rates, office per workstation, packing-only, storage per month, part load ₹/kg + minimum, FTL per km), transit days, booking notice chart, cost-split charts। Claims जो confirm करने हैं: storage (minimum ~1 हफ़्ता, 1–2 दिन notice पर access, insurance on request, facility visit, pallets/racks), office (confidential files के लिए अलग locked vehicle, Monday support crew), tempo (loader per person, waiting per hour, mini tempo/pickup open body + tarpaulin, own fleet, payment after delivery, GST bill), car (SUV +10–20%, car closed truck में household के साथ, authority letter से handover, WhatsApp पर condition photos), bike (premium bike crating, multiple bikes पर कम rate, ramp वाली pickup), FTL (FASTag, tolls at actual, GST invoice, storage near office), international (sea + air दोनों, video/in-person survey, wooden crating, split air/sea shipment)।
 - [ ] Service area: Neha वाले 25 areas ही, या अलग / ज़्यादा?
 - [ ] Real photos (crew, truck, packing), real customer reviews, price bands
 - [ ] Brand tone final: suggested direction section 8 में है
@@ -241,7 +242,7 @@ Columns: **Primary KW** = title/H1 का main target। **Secondary KW** = meta
 - [ ] JSON-LD: MovingCompany, Service, FAQPage, BreadcrumbList, Place (localities), BlogPosting, CollectionPage + ItemList (hubs)
 - [ ] Metadata API: title, description, canonical, OG / Twitter, geo meta
 - [ ] WebP / AVIF images via `next/image`, preloaded fonts, Core Web Vitals
-- [ ] HTML sitemap page + breadcrumbs + hub-to-child internal links
+- [ ] HTML sitemap page + breadcrumbs + hub-to-child internal links (services hub ↔ 10 service pages done 2026-11-30)
 - [ ] Quote form + WhatsApp CTA
 
 ---
@@ -265,6 +266,7 @@ Columns: **Primary KW** = title/H1 का main target। **Secondary KW** = meta
 
 ## 10. Change log
 
+- **2026-11-30 (4):** **सारे service pages बने (11):** `/services` hub + Home Shifting, International Relocation, Car Transport, Bike Transport, Office Relocation, Packing & Unpacking, Warehouse & Storage, Tempo, Part Load, Full Truck Load। हर पेज ~1,400–1,600 words body text (FAQ समेत) + tables + charts (`node --experimental-strip-types --no-warnings --import ./scripts/ts-resolve.mjs scripts/wordcount.ts` से गिनो: "prose" target 1400–1600)। Structure: hero (H1 = primary KW, photo + glass "At a glance"), "In short" answer box (featured snippet / AI answer), sticky "On this page" TOC (mobile पर collapsible), 6–8 numbered H2 sections (हर page का अपना order; panel + ink sections, tables, bar / split charts, cards, hour-by-hour steps, callouts), 7–8 FAQs (H3), related services, CTA। Schema: WebPage + Service (provider = MovingCompany, areaServed) + BreadcrumbList + FAQPage; hub पर CollectionPage + ItemList + OfferCatalog। Metadata: title ≤ 61 chars, description ~150–160 chars (phone के साथ), canonical, OG/Twitter image। **Code:** content `src/content/services/*.ts` (model `types.ts`, registry `index.ts`), template `src/components/service/` (`ServicePage`, `blocks`, `Rich`)। Content strings में `[anchor](/path)` से internal links: target page live नहीं है तो plain text render होता है (कभी 404 link नहीं), और `pages.ts` में जुड़ते ही अपने-आप link बन जाता है, इसलिए area / route / FAQ pages बनते ही service pages की linking खुद बढ़ेगी। `pages.ts` और `llms.ts` अब `servicePages` से खुद भरते हैं (sitemap 18 URLs)। सब static prerender (SSR HTML में पूरा text, tables, charts, JSON-LD)। Production build पर 1440 / 375 px check किया, no broken internal links, lint + build pass। Charts animate on scroll (`.chart-grow`, `globals.css`)। `.claude/launch.json` में `sarika-prod` (next start, port 3010) जोड़ा, क्योंकि दूसरी session का dev server चल रहा हो तो दूसरा `next dev` start नहीं होता। Prices / कुछ claims client से confirm करने हैं: §7 देखो।
 - **2026-11-30 (3):** Home के "What we do" (services bento) को client की "Our best service" list (WhatsApp) के हिसाब से बदला। Cards के titles अब client के शब्दों में: **Domestic Relocation** (पहले "Home Shifting", URL वही `/home-shifting-services`), **International Relocation** (नई service, `/international-relocation-services`, globe icon, container-ship photo Unsplash `1578575437130-527eed3abbec`), **Car Transport**, **Bike Transport**; इन चारों पर छोटा glass "Best service" pill (red dot)। Card titles बड़े (tall 26px, बाकी 22px) और नीचे gradient गहरा, ताकि title हर photo पर साफ़ पढ़े। पहले slate card पर बड़ा **"15 Years of Experience"** (count-up, `site.experienceYears`, ~148px desktop पर), intro में domestic + international, "10 services · one crew" अब `services.length` से। Layout: row 1 = intro + Domestic + International, row 2 = Car, Bike, Office, Packing, row 3 = Warehouse, Tempo, Part Load, FTL (desktop पर 4 columns, stacked cards)। `services` array का order बदलने से menu, About list, llms.txt, OfferCatalog JSON-LD सब में नया order। **Hero:** पुराना full-photo overlay हटाया; अब dark gradient सिर्फ़ text के पीछे (`.hero-copy::before`), बाकी photo पूरी transparent। Mobile पर vertical (नीचे dark, ऊपर sky साफ़), desktop पर बाएँ से (truck side साफ़)। Desktop 1440, tablet 768, mobile 375 पर check किया; lint + build pass। Section 7 में International relocation का सवाल ✅, बाकी details (sea/air, customs) pending।
 - **2026-11-30 (2):** Client (WhatsApp) से मिली details लगाईं: **24 घंटे available** (`site.hours`, header, FAQ box, CTA, contact intro/FAQ, JSON-LD `openingHoursSpecification` 24/7), **15 साल का experience** (`site.experienceYears`: hero intro + promise card, Why-us stats, About intro + aside, नया home FAQ), Home Shifting card में "domestic relocation" + door delivery। Home पर नया FAQ "रात / Sunday को call कर सकते हैं?"। Hero पर readability scrim (mobile पर नीचे से, desktop पर बाएँ से dark gradient) और body text पूरा white + text-shadow। Why-us के 3 cards में icon की जगह photos (Unsplash free, small icon badge के साथ)। `pages.ts` में Home / About / Contact का `updated` 2026-11-30। **Pending:** client ने "International relations" भी लिखा था (शायद International relocation), पर final message में सिर्फ़ Domestic + Bike + Car है, इसलिए site पर नहीं जोड़ा: confirm करना है।
 - **2026-11-30:** `/sitemap.xml`, `/robots.txt`, `/llms.txt`, `/llms-full.txt` बने (सब build पर static)। Sitemap में सिर्फ़ 7 live पेज हैं (Home, About, Contact, 4 legal), हर एक की असली last-updated date के साथ; बाकी 53 पेज बनते ही `src/content/pages.ts` में जुड़ेंगे। changefreq/priority जानबूझकर नहीं डाले (Google इन्हें ignore करता है)। robots.txt में सब crawlers allowed (SEO + AEO + GEO)। llms.txt में key facts, citation notes और live page links; llms-full.txt में हर live पेज का पूरा text (~5,400 words), दोनों पर `X-Robots-Tag: noindex` ताकि Google results में asli pages से compete न करें। `next.config.ts`: www → bare domain 301 redirect (live पर www भी 200 दे रहा था, duplicate content), `X-Powered-By` हटाया, basic security headers (nosniff, Referrer-Policy, X-Frame-Options, Permissions-Policy)। Build pass, local production server पर headers check किए।
