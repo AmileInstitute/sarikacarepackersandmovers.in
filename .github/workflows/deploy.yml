@@ -1,0 +1,64 @@
+# Builds the site on GitHub (modern Linux) and pushes a ready-to-run server
+# to the `deploy` branch. Hostinger is connected to `deploy`, so it only has
+# to install runtime packages and run `node server.js` — no `next build` there.
+name: Build and deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run build
+
+      - name: Assemble deploy bundle
+        run: |
+          mkdir -p dist/.next
+          cp -r .next/standalone/. dist/
+          rm -rf dist/node_modules
+          cp -r public dist/public
+          cp -r .next/static dist/.next/static
+          node -e "
+            const p = require('./package.json');
+            const out = {
+              name: p.name,
+              version: p.version,
+              private: true,
+              scripts: {
+                build: 'echo Already built by GitHub Actions',
+                start: 'node server.js'
+              },
+              engines: { node: '>=20.9' },
+              dependencies: p.dependencies
+            };
+            require('fs').writeFileSync('dist/package.json', JSON.stringify(out, null, 2) + '\n');
+          "
+
+      - name: Push to deploy branch
+        run: |
+          cd dist
+          git init -q -b deploy
+          git add -A -f
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -q -m "Deploy ${GITHUB_SHA}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" deploy

@@ -1,6 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Hostinger's build servers have an old glibc that can't run Next's native
+  // compiler, so GitHub Actions builds the site and pushes this self-contained
+  // server to the `deploy` branch (see .github/workflows/deploy.yml).
+  output: "standalone",
   cacheComponents: true,
   partialPrefetching: true,
   images: {
