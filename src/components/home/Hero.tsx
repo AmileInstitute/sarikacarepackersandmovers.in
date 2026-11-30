@@ -21,8 +21,13 @@ export function Hero() {
             className="hero-img object-cover object-[78%_60%] md:object-[50%_60%]"
           />
         </div>
-        <div className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgb(0_0_0/0.18)_0%,rgb(0_0_0/0.04)_35%,rgb(0_0_0/0.12)_60%,rgb(0_0_0/0.55)_100%)]" />
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(90%_70%_at_20%_70%,rgb(0_0_0/0.35),transparent_70%)]" />
+        {/*
+          Readability scrim. Mobile: text sits at the bottom, so darken bottom-up.
+          Desktop: text sits on the left, so darken left-to-right and keep the truck visible.
+          Together these keep white body text well above WCAG AA contrast on any photo.
+        */}
+        <div className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgb(10_10_12/0.30)_0%,rgb(10_10_12/0.12)_22%,rgb(10_10_12/0.55)_48%,rgb(10_10_12/0.86)_72%,rgb(10_10_12/0.94)_100%)] md:bg-[linear-gradient(90deg,rgb(10_10_12/0.88)_0%,rgb(10_10_12/0.74)_32%,rgb(10_10_12/0.40)_58%,rgb(10_10_12/0.08)_82%,transparent_100%)]" />
+        <div className="absolute inset-0 -z-10 hidden bg-[linear-gradient(180deg,rgb(10_10_12/0.30)_0%,transparent_22%,transparent_70%,rgb(10_10_12/0.45)_100%)] md:block" />
 
         <div className="flex h-full flex-col justify-end px-6 pb-10 sm:px-10 md:justify-center md:pb-0 lg:pl-[16%]">
           {/* Big wordmark (decorative — the real H1 sits below it) */}
@@ -46,13 +51,13 @@ export function Hero() {
           <div className="mt-5 md:mt-7">
             <h1
               id="hero-title"
-              className="hero-fade text-balance text-[clamp(1.6rem,0.8rem+2.2vw,2.85rem)] font-medium leading-[1.08] tracking-[-0.02em] text-white drop-shadow-[0_4px_24px_rgb(0_0_0/0.25)]"
+              className="hero-fade text-balance text-[clamp(1.6rem,0.8rem+2.2vw,2.85rem)] font-medium leading-[1.08] tracking-[-0.02em] text-white [text-shadow:0_2px_18px_rgb(0_0_0/0.5)]"
               style={{ ["--d" as string]: "750ms" }}
             >
               <span className="sm:block">{hero.h1[0]}</span> <span className="sm:block">{hero.h1[1]}</span>
             </h1>
             <p
-              className="hero-fade mt-4 max-w-[34rem] text-[15px] leading-relaxed text-white/85 md:mt-5 md:text-[16px]"
+              className="hero-fade mt-4 max-w-[34rem] text-[15.5px] leading-relaxed text-white [text-shadow:0_1px_12px_rgb(0_0_0/0.45)] md:mt-5 md:text-[16.5px]"
               style={{ ["--d" as string]: "850ms" }}
             >
               {hero.intro}

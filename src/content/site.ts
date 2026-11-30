@@ -2,8 +2,9 @@
  * Brand + contact details used across the site. Every page, the header, the
  * footer and the JSON-LD read from here, so change a detail once in this file.
  *
- * Source: Sarika Care letterhead + Google Maps pin (shared 2026-11-29).
- * Still to confirm with Sarika Care: email, opening hours, social profiles
+ * Source: Sarika Care letterhead + Google Maps pin (shared 2026-11-29), and the
+ * client's WhatsApp brief (2026-11-30): available 24 hours, 15 years' experience.
+ * Still to confirm with Sarika Care: email, social profiles
  * (see MEMORY.md → "Open questions").
  */
 const phones = [
@@ -53,8 +54,10 @@ export const site = {
       "https://www.google.com/maps?q=Atlantis+Aura,+Plot+11,+Sector+17,+Kalamboli,+Panvel,+Maharashtra+410218&z=17&output=embed",
   },
 
-  // PLACEHOLDER until Sarika Care confirms its working hours.
-  hours: "Bookings 7 days a week, 8 am – 9 pm",
+  /** Confirmed by Sarika Care (2026-11-30): calls and WhatsApp answered round the clock. */
+  hours: "Available 24 hours, 7 days a week",
+  /** Confirmed by Sarika Care (2026-11-30). */
+  experienceYears: 15,
 
   // PLACEHOLDER social profiles
   socials: {

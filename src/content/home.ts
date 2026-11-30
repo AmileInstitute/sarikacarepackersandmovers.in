@@ -30,11 +30,12 @@ export const hero = {
    */
   h1: ["Packers and Movers in Mumbai,", "Navi Mumbai & Thane"],
   intro:
-    "Sarika Care handles local and intercity home shifting, office relocation, and car and bike transport from our office in Roadpali, Kalamboli. One careful crew packs, moves and unloads your goods, and you get a written quote before you book.",
+    `For ${site.experienceYears} years, Sarika Care has handled home shifting, office relocation, and car and bike transport from our office in Roadpali, Kalamboli. One careful crew packs, loads, moves and delivers to your door, and you can reach us 24 hours a day.`,
   promises: [
+    `${site.experienceYears} years of moving experience`,
+    "Available 24 hours, 7 days",
     "Written quote before you book",
     "Packing material included",
-    "Local & intercity moves",
   ],
 };
 
@@ -49,23 +50,29 @@ export const why = {
     {
       icon: "package",
       title: "Care-First Packing",
+      image: photo("1758351507026-71ad3645cb43", 480),
+      alt: "A packed carton sealed with red fragile tape",
       text: "Bubble wrap for glassware, blankets for furniture, and labelled cartons packed room by room.",
     },
     {
       icon: "truck",
       title: "One Crew, Door to Door",
+      image: photo("1769477145932-edd5a9d7567c", 480),
+      alt: "A mover unloading cartons from a truck onto a trolley",
       text: "The team that packs your home also loads, drives and unloads it. Nothing changes hands on the way.",
     },
     {
       icon: "headset",
-      title: "Here 7 Days a Week",
-      text: "Call or WhatsApp any day for a quote, a date change or an update while your goods are on the road.",
+      title: "Here 24 Hours a Day",
+      image: photo("1766066014237-00645c74e9c6", 480),
+      alt: "A support team member on a headset answering a call",
+      text: "Call or WhatsApp at any hour, day or night, for a quote, a date change or an update while your goods are on the road.",
     },
   ],
   stats: [
+    { icon: "calendar", value: site.experienceYears, suffix: " yrs", label: "Of moving experience" },
     { icon: "map", value: 25, suffix: "+", label: "Localities across Mumbai, Navi Mumbai & Thane" },
-    { icon: "route", value: 23, suffix: "", label: "Intercity routes from Mumbai" },
-    { icon: "calendar", value: 7, suffix: " days", label: "Bookings open every week" },
+    { icon: "headset", value: 24, suffix: "/7", label: "On call, day or night" },
   ],
 };
 
@@ -103,7 +110,7 @@ export type Service = {
 };
 
 export const services: Service[] = [
-  { title: "Home Shifting", slug: "/home-shifting-services", icon: "house", text: "Complete shifting for 1 RK to 3 BHK homes, packed, moved and unloaded by one team.", image: photo("1714647211902-bb711d643a17", 1000) },
+  { title: "Home Shifting", slug: "/home-shifting-services", icon: "house", text: "Domestic relocation for 1 RK to 3 BHK homes: packed, loaded, moved and delivered to your door by one team.", image: photo("1714647211902-bb711d643a17", 1000) },
   { title: "Office Relocation", slug: "/office-relocation-services", icon: "building", text: "Offices and shops moved around your working hours, with desk-labelled cartons.", image: photo("1577412647305-991150c7d163", 1000) },
   { title: "Packing & Unpacking", slug: "/packing-and-unpacking-services", icon: "packageOpen", text: "The right material for every item, and unpacking at the new place if you want it.", image: photo("1617909517054-64d4958be1c9", 900) },
   { title: "Car Transport", slug: "/car-transport-services", icon: "car", text: "Open carrier or closed container, with condition checks at pickup and delivery.", image: photo("1761917904658-2a9ecb84a169", 900) },
@@ -213,6 +220,14 @@ export const pricing = {
 /* ───────────────────────── FAQ ───────────────────────── */
 
 export const faqs = [
+  {
+    q: "Can I call Sarika Care at night or on a Sunday?",
+    a: `Yes. We're available 24 hours a day, 7 days a week. Call or WhatsApp ${site.phones[0].short} at any hour for a quote, a booking or an update on goods already on the road.`,
+  },
+  {
+    q: "How long has Sarika Care been moving homes?",
+    a: `${site.experienceYears} years. In that time our crews have packed and moved homes, offices, cars and bikes across Navi Mumbai, Mumbai and Thane, and driven household goods to cities across India.`,
+  },
   {
     q: "How much do packers and movers charge in Mumbai?",
     a: "A local move in the same area usually costs ₹4,000–₹7,000 for a 1 RK, ₹6,000–₹10,000 for a 1 BHK, ₹9,000–₹15,000 for a 2 BHK and ₹14,000–₹22,000 for a 3 BHK. Moves across the region cost a little more. These ranges include packing material, labour and transport, and we confirm your exact price in writing before you book.",

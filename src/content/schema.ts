@@ -25,6 +25,13 @@ export const businessNode = {
   telephone: site.phones.map((p) => p.display),
   address: postalAddress,
   hasMap: site.map.link,
+  // Calls and WhatsApp answered round the clock (confirmed 2026-11-30).
+  openingHoursSpecification: {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    opens: "00:00",
+    closes: "23:59",
+  },
   contactPoint: site.phones.map((p) => ({
     "@type": "ContactPoint",
     telephone: p.display,

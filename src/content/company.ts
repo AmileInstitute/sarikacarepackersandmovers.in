@@ -1,8 +1,8 @@
 /**
  * Copy for the About Us and Contact Us pages, written fresh in the Sarika Care
  * voice. Business details come from site.ts so they stay in one place.
- * Nothing here claims years in business, team size or move counts: add those
- * only once Sarika Care confirms them.
+ * Years of experience (15) and 24-hour availability are confirmed by Sarika
+ * Care (2026-11-30). Team size and move counts are not: add them only once confirmed.
  */
 import { site } from "./site";
 
@@ -15,7 +15,7 @@ export const about = {
   description: `About Sarika Care Packers and Movers: a moving company in Roadpali, Kalamboli, Navi Mumbai, packing and shifting homes, offices and vehicles. Call ${p1.short}.`,
   eyebrow: "About us",
   h1: "About Sarika Care Packers and Movers",
-  intro: `Sarika Care Packers and Movers works out of a ground-floor shop in ${site.address.building}, Sector 17, Roadpali, Kalamboli. From here our crews pack and move homes, offices and vehicles across Navi Mumbai, Mumbai and Thane, and drive household goods to cities across India.`,
+  intro: `For ${site.experienceYears} years, Sarika Care Packers and Movers has packed and moved homes across the Mumbai region. We work out of a ground-floor shop in ${site.address.building}, Sector 17, Roadpali, Kalamboli. From here our crews pack and move homes, offices and vehicles across Navi Mumbai, Mumbai and Thane, and drive household goods to cities across India.`,
 
   name: {
     eyebrow: "The name",
@@ -85,7 +85,7 @@ export const contact = {
   eyebrow: "Contact us",
   h1: "Contact Sarika Care Packers and Movers",
   intro:
-    "Call, WhatsApp or walk into our office in Roadpali, Kalamboli. Tell us where you're moving from and to, and we'll come back with a clear price in writing.",
+    "Call or WhatsApp us 24 hours a day, or walk into our office in Roadpali, Kalamboli. Tell us where you're moving from and to, and we'll come back with a clear price in writing.",
 
   checklist: {
     title: "What to Send for an Accurate Quote",
@@ -102,7 +102,7 @@ export const contact = {
   faqs: [
     {
       q: "What is the Sarika Care Packers and Movers contact number?",
-      a: `Call or WhatsApp ${p1.short}, which is also our office telephone, or call ${p2.short}. Both numbers reach the Sarika Care team at our Roadpali, Kalamboli office.`,
+      a: `Call or WhatsApp ${p1.short}, which is also our office telephone, or call ${p2.short}. Both numbers reach the Sarika Care team at our Roadpali, Kalamboli office, and we answer 24 hours a day, 7 days a week.`,
     },
     {
       q: "Where is your office, and can I visit?",

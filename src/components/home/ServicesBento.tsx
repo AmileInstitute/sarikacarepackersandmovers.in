@@ -61,7 +61,7 @@ export function ServicesBento() {
             </h2>
             <p className="mt-3 max-w-[26rem] text-[14.5px] leading-relaxed text-white/85">
               Homes, offices, vehicles and storage. Everything a move in the Mumbai region needs, handled by one team
-              you can reach any day of the week.
+              you can reach 24 hours a day.
             </p>
           </div>
           <div className="relative flex flex-wrap items-center gap-4">

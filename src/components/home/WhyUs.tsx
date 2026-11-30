@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { why } from "@/content/home";
 import { site } from "@/content/site";
@@ -77,12 +78,17 @@ export function WhyUs() {
                 style={{ ["--d" as string]: `${120 + i * 120}ms` }}
                 className="group relative flex min-h-[150px] gap-5 overflow-hidden rounded-[18px] border border-white/20 bg-slate/90 p-3 pr-6 text-white shadow-[0_18px_40px_-24px_rgb(20_21_24/0.5)] backdrop-blur-md transition-all duration-700 ease-out-expo hover:-translate-x-1.5 hover:bg-slate-2"
               >
-                <span className="grid w-[96px] shrink-0 place-items-center rounded-[13px] bg-panel text-ink transition-transform duration-700 ease-out-expo group-hover:scale-[1.04]">
-                  <Icon
-                    name={f.icon}
-                    className="size-11 transition-transform duration-700 ease-out-expo group-hover:-rotate-6 group-hover:scale-110"
-                    strokeWidth={1.6}
+                <span className="relative w-[104px] shrink-0 overflow-hidden rounded-[13px] bg-panel sm:w-[128px]">
+                  <Image
+                    src={f.image}
+                    alt={f.alt}
+                    fill
+                    sizes="(min-width: 640px) 128px, 104px"
+                    className="object-cover transition-transform duration-700 ease-out-expo group-hover:scale-[1.08]"
                   />
+                  <span className="absolute bottom-2 left-2 grid size-8 place-items-center rounded-full bg-white/90 text-ink shadow-sm backdrop-blur">
+                    <Icon name={f.icon} className="size-4" strokeWidth={1.9} />
+                  </span>
                 </span>
                 <span className="self-center py-3">
                   <span className="block text-lg font-medium">{f.title}</span>

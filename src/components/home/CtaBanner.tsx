@@ -14,7 +14,7 @@ export function CtaBanner({ quoteHref = "#quote" }: { quoteHref?: string }) {
         <div className="absolute inset-0 -z-10 bg-[radial-gradient(70%_90%_at_50%_50%,rgb(0_0_0/0.55),rgb(0_0_0/0.2))]" />
 
         <div className="flex min-h-[420px] flex-col items-center justify-center px-6 py-16 text-center text-white md:min-h-[480px]">
-          <p className="glass-dark rounded-full px-4 py-1.5 text-xs font-medium">Bookings open 7 days a week</p>
+          <p className="glass-dark rounded-full px-4 py-1.5 text-xs font-medium">Available 24 hours, 7 days a week</p>
           <h2
             id="cta-title"
             className="mt-6 max-w-[40rem] text-[clamp(2rem,1.2rem+3vw,3.75rem)] font-medium leading-[1.05] tracking-[-0.02em]"

@@ -72,6 +72,14 @@ export default function AboutPage() {
                 </dd>
               </div>
               <div className="flex items-start justify-between gap-6 py-3">
+                <dt className="text-muted">Experience</dt>
+                <dd className="text-right font-medium text-heading">{site.experienceYears} years</dd>
+              </div>
+              <div className="flex items-start justify-between gap-6 py-3">
+                <dt className="text-muted">Available</dt>
+                <dd className="text-right font-medium text-heading">24 hours, 7 days</dd>
+              </div>
+              <div className="flex items-start justify-between gap-6 py-3">
                 <dt className="text-muted">Local moves</dt>
                 <dd className="text-right font-medium text-heading">Navi Mumbai · Mumbai · Thane</dd>
               </div>
