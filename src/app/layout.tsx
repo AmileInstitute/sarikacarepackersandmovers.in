@@ -4,6 +4,7 @@ import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { WhatsappFab } from "@/components/layout/WhatsappFab";
 import { RevealObserver } from "@/components/ui/RevealObserver";
+import { mainNav, searchIndex } from "@/content/nav";
 import { site } from "@/content/site";
 import "./globals.css";
 
@@ -54,7 +55,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         >
           Skip to content
         </a>
-        <Header />
+        <Header mainNav={mainNav} searchIndex={searchIndex} />
         <main id="main">{children}</main>
         <Footer />
         <WhatsappFab />

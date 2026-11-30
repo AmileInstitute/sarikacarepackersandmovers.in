@@ -4,11 +4,19 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowUpRight, Search } from "lucide-react";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
-import { searchIndex } from "@/content/nav";
+import type { SearchItem } from "@/content/nav";
 
 const popular = ["Home Shifting", "Mumbai to Pune", "Packers and movers in Thane", "Car Transport", "Mumbai to Bangalore"];
 
-export function SearchBox({ className = "", onNavigate }: { className?: string; onNavigate?: () => void }) {
+export function SearchBox({
+  items: searchIndex,
+  className = "",
+  onNavigate,
+}: {
+  items: SearchItem[];
+  className?: string;
+  onNavigate?: () => void;
+}) {
   const router = useRouter();
   const listId = useId();
   const boxRef = useRef<HTMLDivElement>(null);
@@ -20,7 +28,7 @@ export function SearchBox({ className = "", onNavigate }: { className?: string; 
     const q = query.trim().toLowerCase();
     if (!q) return searchIndex.filter((i) => popular.includes(i.label));
     return searchIndex.filter((i) => i.label.toLowerCase().includes(q)).slice(0, 7);
-  }, [query]);
+  }, [query, searchIndex]);
 
   useEffect(() => {
     const onDoc = (e: MouseEvent) => {

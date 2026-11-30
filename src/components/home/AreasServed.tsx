@@ -12,7 +12,7 @@ export function AreasServed() {
   const total = areaZones.reduce((n, z) => n + z.areas.length, 0);
 
   return (
-    <section aria-labelledby="areas-title" className="wrap pb-20 md:pb-28">
+    <section id="areas" aria-labelledby="areas-title" className="wrap pb-20 md:pb-28">
       <div className="grid gap-10 lg:grid-cols-[1fr_1.15fr] lg:gap-16">
         {/* Image with glass stats */}
         <div data-reveal="left" className="img-zoom relative min-h-[420px] overflow-hidden rounded-[22px] lg:min-h-[560px]">

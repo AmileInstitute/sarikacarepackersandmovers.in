@@ -6,7 +6,7 @@ import { WhatsappIcon } from "@/components/ui/icons";
 
 export function Faq() {
   return (
-    <section aria-labelledby="faq-title" className="wrap pb-20 md:pb-28">
+    <section id="faq" aria-labelledby="faq-title" className="wrap pb-20 md:pb-28">
       <div className="grid gap-12 lg:grid-cols-[0.9fr_1.4fr] lg:gap-16">
         <div className="lg:sticky lg:top-28 lg:self-start">
           <p data-reveal className="eyebrow">

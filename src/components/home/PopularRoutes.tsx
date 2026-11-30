@@ -3,7 +3,7 @@ import { RoutesCarousel } from "./RoutesCarousel";
 
 export function PopularRoutes() {
   return (
-    <section aria-labelledby="routes-title" className="shell">
+    <section id="routes" aria-labelledby="routes-title" className="shell">
       <div className="rounded-[22px] bg-panel py-14 md:rounded-[28px] md:py-20">
         <div className="wrap">
           <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end">

@@ -5,12 +5,13 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ArrowRight, ArrowUpRight, ChevronDown, Clock, MapPin, Menu, Phone, X } from "lucide-react";
 import { useEffect, useState } from "react";
-import { mainNav } from "@/content/nav";
-import { site, whatsappLink } from "@/content/site";
+import type { SearchItem } from "@/content/nav";
+import { site, whatsappLink, type NavItem } from "@/content/site";
 import { WhatsappIcon } from "@/components/ui/icons";
 import { SearchBox } from "./SearchBox";
 
-export function Header() {
+/** `mainNav` and `searchIndex` come from the layout (server), since content/nav.ts is server-only. */
+export function Header({ mainNav, searchIndex }: { mainNav: NavItem[]; searchIndex: SearchItem[] }) {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -78,7 +79,7 @@ export function Header() {
         <nav aria-label="Main" className="ml-2 hidden shrink-0 lg:block xl:ml-4">
           <ul className="flex items-center gap-6 xl:gap-7">
             {mainNav.map((item) => {
-              const current = item.href === pathname;
+              const current = item.href === pathname || Boolean(item.children?.some((c) => c.href === pathname));
               return (
                 <li key={item.label} className="group relative">
                   <Link
@@ -122,7 +123,7 @@ export function Header() {
         </nav>
 
         <div className="ml-auto flex min-w-0 flex-1 items-center justify-end gap-3">
-          <SearchBox className="hidden min-w-[200px] max-w-[380px] flex-1 xl:block" />
+          <SearchBox items={searchIndex} className="hidden min-w-[200px] max-w-[380px] flex-1 xl:block" />
           <Link href="/#quote" className="btn btn-ink hidden shrink-0 sm:inline-flex">
             Get a Quote
           </Link>
@@ -153,7 +154,7 @@ export function Header() {
         }`}
       >
         <div className="shell flex min-h-full flex-col gap-6 pb-8 pt-2">
-          <SearchBox onNavigate={() => setMenuOpen(false)} />
+          <SearchBox items={searchIndex} onNavigate={() => setMenuOpen(false)} />
           <ul className="divide-y divide-line">
             {mainNav.map((item, i) => (
               <li

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, MapPin, Phone } from "lucide-react";
-import { footerNav } from "@/content/nav";
+import { footerNav, type MaybeLink } from "@/content/nav";
 import { site, whatsappLink } from "@/content/site";
 import { FacebookIcon, InstagramIcon, WhatsappIcon, XIcon, YoutubeIcon } from "@/components/ui/icons";
 
@@ -22,23 +22,43 @@ const socials = [
   { label: "YouTube", href: site.socials.youtube, Icon: YoutubeIcon },
 ];
 
-function Column({ title, links }: { title: string; links: { label: string; href: string }[] }) {
+function Column({
+  title,
+  links,
+  more,
+}: {
+  title: string;
+  links: MaybeLink[];
+  more?: { label: string; href: string };
+}) {
   return (
     <div>
       <h3 className="text-[13px] font-medium uppercase tracking-[0.12em] text-white/45">{title}</h3>
       <ul className="mt-5 space-y-2.5">
         {links.map((l) => (
-          <li key={l.href + l.label}>
-            <Link
-              href={l.href}
-              className="group inline-flex items-center gap-1 text-[14px] text-white/75 transition-colors duration-300 hover:text-white"
-            >
-              <span className="bg-[linear-gradient(currentColor,currentColor)] bg-[length:0%_1px] bg-left-bottom bg-no-repeat pb-0.5 transition-[background-size] duration-500 ease-out-expo group-hover:bg-[length:100%_1px]">
-                {l.label}
-              </span>
-            </Link>
+          <li key={l.label} className="text-[14px]">
+            {l.href ? (
+              <Link
+                href={l.href}
+                className="group inline-flex items-center gap-1 text-white/75 transition-colors duration-300 hover:text-white"
+              >
+                <span className="bg-[linear-gradient(currentColor,currentColor)] bg-[length:0%_1px] bg-left-bottom bg-no-repeat pb-0.5 transition-[background-size] duration-500 ease-out-expo group-hover:bg-[length:100%_1px]">
+                  {l.label}
+                </span>
+              </Link>
+            ) : (
+              // Page not built yet: plain text, never a dead link.
+              <span className="text-white/55">{l.label}</span>
+            )}
           </li>
         ))}
+        {more && (
+          <li className="pt-1 text-[14px]">
+            <Link href={more.href} className="inline-flex items-center gap-1 font-medium text-white transition-colors hover:text-white/80">
+              {more.label} <ArrowUpRight className="size-3.5 text-accent" />
+            </Link>
+          </li>
+        )}
       </ul>
     </div>
   );
@@ -117,8 +137,8 @@ export function Footer() {
 
             <div className="grid grid-cols-2 gap-10 sm:grid-cols-4">
               <Column title="Services" links={footerNav.services} />
-              <Column title="Areas" links={footerNav.areas} />
-              <Column title="Routes" links={footerNav.routes} />
+              <Column title="Areas" links={footerNav.areas.links} more={footerNav.areas.more} />
+              <Column title="Routes" links={footerNav.routes.links} more={footerNav.routes.more} />
               <Column title="Company" links={footerNav.company} />
             </div>
           </div>
