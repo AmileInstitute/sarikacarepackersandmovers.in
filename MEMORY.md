@@ -30,7 +30,7 @@
 | Legal | 4 | 4 | 0 |
 | **Total (Neha parity)** | **60** | **18** | **29 (+13 on hold)** |
 | Client location pages (§5.3A, Neha से बाहर) | 3 अभी तक | 3 (Masjid Bunder, Sandhurst Road, Chinchpokli) | client और list भेजेगा |
-| Extra gap pages (section 6, optional) | 1 service (International Relocation), 11 routes, 15+ areas, 12+ blogs | 1 (International) | TBD |
+| Extra gap pages (section 6, optional) | 1 service (International Relocation), Gallery, 11 routes, 15+ areas, 12+ blogs | 2 (International, Gallery) | TBD |
 
 ---
 
@@ -212,6 +212,12 @@ Client ने (WhatsApp screenshot, 2026-11-30) बताया: **route pages (
 |---|---|---|---|
 | International Relocation (client की best service, 2026-11-30) | `/international-relocation-services` | international packers and movers in mumbai | ✅ 2026-11-30 (sea/air, customs, door/port अभी client से confirm करना है, §7) |
 
+**A3. Core pages जो Neha पर नहीं हैं:**
+
+| Page | Sarika URL | Primary KW (suggested) | Status |
+|---|---|---|---|
+| Gallery (client ने माँगा, 2026-11-30) | `/gallery` | packers and movers gallery / real packing photos | ✅ 2026-11-30 (2 असली bike-packing photos; client और photos भेजेगा) |
+
 **B. Areas जो Neha cover नहीं करता** (Sarika का actual service area confirm करके ही बनाना): **Kalamboli (Sarika का अपना base, सबसे पहले बनाना: home के Navi Mumbai zone से `/packers-and-movers-in-kalamboli` पहले से linked है)**, Roadpali, Vashi, Sanpada, Powai, Ghatkopar, Mulund, Kurla, Malad, Kandivali, Borivali, Mira Road, Bhayandar, Vasai-Virar, Ulhasnagar, Ambernath, Bhiwandi, Titwala।
 
 **C. Blog cluster ideas (topical authority):** Neha के पास सिर्फ 1 post है, तो यहाँ बड़ा gap है।
@@ -289,6 +295,8 @@ Client ने (WhatsApp screenshot, 2026-11-30) बताया: **route pages (
 - **Run:** `npm run dev` (preview config `.claude/launch.json` में है), `npm run build`। **ध्यान:** इस drive पर dev server कभी-कभी `globals.css` के edits नहीं उठाता (पुरानी CSS serve करता रहता है); CSS बदलकर फर्क न दिखे तो dev server restart करो।
 
 ## 10. Change log
+
+- **2026-11-30 (10):** **Gallery page बना (`/gallery`)**, header menu में "Gallery" (Routes के बाद), footer Company और search में भी। Client की 2 असली photos (दोनों bike packing: wrapped commuter bike, cruiser with foam on fork) लगाईं। Hero: home hero जितना wide, कम height वाला dark "chocolate bar" (`bg-ink` + faint segment grid `.choc-grid`), H1 "Our Packing and Moving Gallery", दाईं तरफ़ photos का छोटा fan + "See the wall"। Body: filter chips (category के हिसाब से, अपने-आप), justified photo wall (हर row एक height, photo का shape नहीं कटता, कितनी भी photos हों), hover पर caption; photo पर click से lightbox (native `<dialog>`, screen के बीच में, page पीछे dim + blur दिखता है, पूरी screen cover नहीं करता; arrows / keyboard ← → / swipe / Esc / बाहर click से बंद)। फिर "Send photos" WhatsApp invite, "Four Layers on Every Bike We Move" (photos में दिख रही packing समझाई), CTA। Schema: ImageGallery + ImageObject + BreadcrumbList; sitemap में image entries; llms.txt / llms-full.txt में page। **नई photo जोड़ना:** `src/content/gallery/` में file रखो, `index.ts` में import + `galleryPhotos` entry, `gallery.updated` bump करो; बाकी सब अपने-आप। 375 / 768 / 1024 / 1366 px पर check किया (no horizontal scroll), lint + build pass।
 
 - **2026-11-30 (9):** Header के ऊपर वाली contact strip (address, hours, दोनों numbers) अब dark है: `bg-ink` (logo black), text `white/65`, numbers white, hover पर white (`Header.tsx`)। Sirf strip बदली, header / बाकी site वही। 1440px पर check किया।
 - **2026-11-30 (8):** पूरी site के broken links fix किए। Production build पर सारे 23 pages + header/footer/search data (RSC payload) + llms.txt / llms-full.txt crawl किए: पहले 37 broken internal links + 4 placeholder social links थे, अब **0 broken links, 0 broken anchors**। Rule वही: जिस page का link है वो `pages.ts` में live न हो तो link नहीं बनता। (1) Home Areas chips (`AreasServed`, client component): page server से `live` paths भेजता है; live area = bold chip with link, बाकी plain chip; नीचे "All areas we serve" की जगह (जब तक `/areas-we-serve` नहीं बनता) "Area not listed? Call 80803 45301"। (2) About page: "Closest to our office" chips और zone lists में भी यही; "See all areas" → `/#areas`। (3) Home route cards: route pages नहीं बनेंगे, इसलिए हर card उस route के लिए WhatsApp quote खोलता है ("…move from Mumbai to Pune"), और "View all routes" → "Get an intercity quote" (`#quote`)। Route page कभी live हुआ तो card अपने-आप उस page पर जाएगा (`PopularRoutes`)। (4) Home FAQ "See all FAQs" → (जब तक `/faq` नहीं) "More questions? Contact us"; Moving guide "/blog" link → (जब तक blog नहीं) "How our home shifting works"। (5) Social icons (home Why-us + footer) बिना URL के नहीं दिखते: `site.socials` अब खाली है, असली profile URL डालते ही icon आ जाएगा। (6) Service pages की copy जो "हर route का अपना page" / "intercity house shifting page" बोलती थी (home shifting, part load, FTL, tempo FAQ, car, international, services hub) बदली: अब part load / FTL / quote form / locality pages को link करती है; car और bike की route tables से route links हटाए। Clicks से test किया: zone tabs, pricing toggle, routes carousel arrows, FAQ accordion, header search (Enter → page), mobile menu (open, Areas → `/#areas` scroll), quote form (WhatsApp message सही बनता है; test में भेजा नहीं)।

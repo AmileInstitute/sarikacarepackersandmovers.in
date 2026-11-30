@@ -484,6 +484,65 @@ body {
   height: auto;
 }
 
+/* ───────────────────────── Gallery ─────────────────────────
+   Wall row height: tiles grow from this to fill each row (GalleryWall.tsx). */
+.gallery-wall {
+  --row-h: 240px;
+}
+@media (min-width: 48rem) {
+  .gallery-wall { --row-h: 320px; }
+}
+@media (min-width: 80rem) {
+  .gallery-wall { --row-h: 400px; }
+}
+
+/* "Chocolate bar" hero: faint segment grid, fading out towards the left */
+.choc-grid {
+  background-image:
+    linear-gradient(rgb(255 255 255 / 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 255 255 / 0.07) 1px, transparent 1px);
+  background-size: 72px 72px;
+  background-position: -1px -1px;
+  -webkit-mask-image: linear-gradient(to left, #000 10%, transparent 75%);
+  mask-image: linear-gradient(to left, #000 10%, transparent 75%);
+}
+
+/* Lightbox: sits in the middle of the screen; the page stays visible, dimmed, around it */
+@keyframes lightbox-in {
+  from { opacity: 0; transform: translate3d(0, 16px, 0) scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes backdrop-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes photo-in {
+  from { opacity: 0; transform: scale(0.985); }
+  to { opacity: 1; transform: none; }
+}
+.lightbox[open] {
+  animation: lightbox-in 0.6s var(--ease-out-expo) both;
+}
+.lightbox::backdrop {
+  background: rgb(14 15 18 / 0.6);
+  -webkit-backdrop-filter: blur(8px) saturate(120%);
+  backdrop-filter: blur(8px) saturate(120%);
+  animation: backdrop-in 0.4s ease both;
+}
+.lightbox-img {
+  animation: photo-in 0.6s var(--ease-out-expo) both;
+}
+/* Photo size in the lightbox: as large as fits the box below, keeping its shape (--r = width / height) */
+.lightbox-photo {
+  width: min(calc(100vw - 52px), calc(50svh * var(--r)));
+}
+@media (min-width: 48rem) {
+  .lightbox-photo { width: min(calc(100vw - 72px), calc(70svh * var(--r))); }
+}
+@media (min-width: 64rem) {
+  .lightbox-photo { width: min(60vw, 860px, calc(72svh * var(--r))); }
+}
+
 /* Corner-bracket frame used by the 1-2-3 steps (reference detail) */
 .bracket {
   position: relative;

@@ -8,6 +8,7 @@ import { faqs, guide, hero, pricing, routes, services, steps, why, areaZones } f
 import { type Block, type LegalDoc, legalDocs } from "./legal";
 import { absoluteUrl, isLive, livePages, type PageSection, siteUpdated } from "./pages";
 import { areaPages } from "./areas";
+import { gallery, galleryPhotos } from "./gallery";
 import { servicePages } from "./services";
 import { richToMarkdown } from "./services/rich";
 import type { ServicePageContent } from "./services/types";
@@ -212,6 +213,23 @@ function contactText() {
   ];
 }
 
+function galleryText() {
+  return [
+    ...pageHeader(gallery.h1, gallery.slug),
+    gallery.intro,
+    "",
+    "## Photos",
+    "",
+    ...galleryPhotos.flatMap((p) => [`### ${p.title}`, "", `${p.caption} (${p.category}. Photo: ${absoluteUrl(p.image.src)})`, ""]),
+    `## ${gallery.layers.title}`,
+    "",
+    gallery.layers.intro,
+    "",
+    ...gallery.layers.steps.map((s, i) => `${i + 1}. **${s.title}:** ${s.text}`),
+    "",
+  ];
+}
+
 function serviceText(p: ServicePageContent) {
   const md = (t: string) => richToMarkdown(t, isLive, absoluteUrl);
   const paras = (items?: string[]) => (items ?? []).flatMap((t) => [md(t), ""]);
@@ -264,6 +282,7 @@ export function buildLlmsFullTxt() {
     homeText(),
     aboutText(),
     contactText(),
+    galleryText(),
     ...servicePages.map(serviceText),
     ...areaPages.map(serviceText),
     ...Object.values(legalDocs).map(legalText),

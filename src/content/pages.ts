@@ -11,6 +11,7 @@
  */
 import { areaPages } from "./areas";
 import { about, contact } from "./company";
+import { gallery, galleryPhotos } from "./gallery";
 import { lastUpdated, legalDocs } from "./legal";
 import { servicePages } from "./services";
 import { richToPlain } from "./services/rich";
@@ -62,6 +63,14 @@ export const livePages: LivePage[] = [
     summary: contact.description,
     section: "core",
     updated: "2026-11-30",
+  },
+  {
+    path: gallery.slug,
+    title: gallery.h1,
+    summary: "Real photos from Sarika Care jobs, starting with motorcycles packed in foam, corrugated sheet and stretch film for transport.",
+    section: "core",
+    updated: gallery.updated,
+    images: galleryPhotos.map((p) => `${site.url}${p.image.src}`),
   },
   // Services hub + one page per service (content in src/content/services/).
   ...servicePages.map(

@@ -47,6 +47,7 @@ export const mainNav: NavItem[] = [
   },
   { label: "Routes", href: ROUTES },
   // The blog shows up in the menu once /blog is live.
+  { label: "Gallery", href: "/gallery" },
   ...(live("/blog") ? [{ label: "Blog", href: "/blog" }] : []),
   { label: "About Us", href: "/about-us" },
   { label: "Contact", href: "/contact-us" },
@@ -65,6 +66,7 @@ export const searchIndex: SearchItem[] = [
   { label: "Areas we serve", href: AREAS, group: "Page" as const },
   { label: "FAQ", href: FAQ, group: "Page" as const },
   { label: "About us", href: "/about-us", group: "Page" as const },
+  { label: "Gallery: photos of our work", href: "/gallery", group: "Page" as const },
   { label: "Contact us", href: "/contact-us", group: "Page" as const },
   { label: "Office address & phone numbers", href: "/contact-us", group: "Page" as const },
   { label: "Get a free quote", href: "/contact-us#quote", group: "Page" as const },
@@ -92,6 +94,7 @@ export const footerNav = {
   company: [
     { label: "About Us", href: "/about-us" },
     { label: "Contact Us", href: "/contact-us" },
+    { label: "Gallery", href: "/gallery" },
     { label: "All Services", href: "/services" },
     { label: "Get a Free Quote", href: "/contact-us#quote" },
     { label: "FAQ", href: FAQ },
