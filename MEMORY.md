@@ -29,7 +29,7 @@
 | Blog (index + 1 post) | 2 | 0 | 2 |
 | Legal | 4 | 4 | 0 |
 | **Total (Neha parity)** | **60** | **6** | **54** |
-| Extra gap pages (section 6, optional) | 11 routes, 15+ areas, 12+ blogs | 0 | TBD |
+| Extra gap pages (section 6, optional) | 1 service (International Relocation), 11 routes, 15+ areas, 12+ blogs | 0 | TBD |
 
 ---
 
@@ -90,6 +90,8 @@ Columns: **Primary KW** = title/H1 का main target। **Secondary KW** = meta
 | 13 | `/tempo-service-in-mumbai/` | tempo service in mumbai | tempo on rent, tempo hire rates per trip, mini tempo, pickup, truck on hire (14–19 ft), payload, light / heavy vehicle timings | 1,663 | `/tempo-service-in-mumbai` | ⬜ |
 | 14 | `/part-load-transport/` | part load transport from mumbai | part load meaning, part load charges (weight / volume), shared truck, part load vs dedicated truck transit | 1,606 | `/part-load-transport` | ⬜ |
 | 15 | `/full-truck-load-transport/` | full truck load transport from mumbai | FTL vs part load, truck sizes and capacity, full truck load charges, cost per kg, heavy-vehicle hours, tolls, highways | 1,666 | `/full-truck-load-transport` | ⬜ |
+
+> **Card titles ≠ page names (2026-11-30):** client की "Our best service" list के हिसाब से site के service cards / menu में row 7 का title **"Domestic Relocation"** है, पर URL और page का primary KW वही `/home-shifting-services` / "home shifting services in mumbai" रहेगा (card text "Home shifting for…" से शुरू होता है)। Client की चारों best services (`best: true` in `src/content/home.ts`): Domestic Relocation, International Relocation, Car Transport, Bike Transport। `services` array का order ही home bento, menu, About list और llms.txt का order है।
 
 ### 5.3 Areas: hub + 25 localities (26)
 
@@ -180,6 +182,12 @@ Columns: **Primary KW** = title/H1 का main target। **Secondary KW** = meta
 | Mumbai to Gurgaon | `/packers-and-movers-mumbai-to-gurgaon` | ⬜ |
 | Mumbai to Kolkata | `/packers-and-movers-mumbai-to-kolkata` | ⬜ |
 
+**A2. Services जो Neha पर नहीं हैं:**
+
+| Service | Proposed Sarika URL | Primary KW (suggested) | Status |
+|---|---|---|---|
+| International Relocation (client की best service, 2026-11-30) | `/international-relocation-services` | international packers and movers in mumbai | ⬜ (home card + menu से पहले से linked है) |
+
 **B. Areas जो Neha cover नहीं करता** (Sarika का actual service area confirm करके ही बनाना): **Kalamboli (Sarika का अपना base, सबसे पहले बनाना: home के Navi Mumbai zone से `/packers-and-movers-in-kalamboli` पहले से linked है)**, Roadpali, Vashi, Sanpada, Powai, Ghatkopar, Mulund, Kurla, Malad, Kandivali, Borivali, Mira Road, Bhayandar, Vasai-Virar, Ulhasnagar, Ambernath, Bhiwandi, Titwala।
 
 **C. Blog cluster ideas (topical authority):** Neha के पास सिर्फ 1 post है, तो यहाँ बड़ा gap है।
@@ -205,7 +213,7 @@ Columns: **Primary KW** = title/H1 का main target। **Secondary KW** = meta
 - [x] Phone (2026-11-29): 80803 45301 (office telephone भी यही) और 98333 04133।
 - [ ] WhatsApp number confirm करना: अभी 80803 45301 मान के लगाया है।
 - [x] Hours (2026-11-30): 24 घंटे, 7 दिन। Experience: 15 साल।
-- [ ] International relocation करते हैं या नहीं (client के message में "International relations" लिखा था)
+- [x] International relocation (2026-11-30): हाँ, client की "Our best service" list में है (message में "International relations" लिखा था, site पर "International Relocation")। **अभी confirm करना है:** sea / air दोनों, customs paperwork खुद करते हैं या partner से, किन देशों में ज़्यादा moves, door-to-door या port तक। तब तक card text में सिर्फ़ export-standard packing + shipment arranged from your door लिखा है।
 - [ ] Email (अभी site पर कोई email नहीं दिखाया), GST number, team size, social profile links
 - [ ] Legal pages के numbers (`src/content/legal.ts` → `policy`): quote validity 15 दिन, damage report 48 घंटे, reschedule notice 48 घंटे, full refund 72 घंटे पहले, 24–72 घंटे में 25% कटौती, refund 7 working days, storage notice 7 दिन, enquiry data 12 महीने। ये defaults हैं, Sarika से confirm करवाने हैं।
 - [ ] Service area: Neha वाले 25 areas ही, या अलग / ज़्यादा?
@@ -252,10 +260,12 @@ Columns: **Primary KW** = title/H1 का main target। **Secondary KW** = meta
 - **Content files:** `src/content/site.ts` (brand, phones, address, map: **असली details**, एक ही जगह से पूरी site में जाती हैं), `src/content/schema.ts` (MovingCompany / Breadcrumb / FAQ JSON-LD helpers), `src/content/company.ts` (About + Contact copy), `src/content/legal.ts` (4 legal pages + policy numbers), `src/content/home.ts` (home copy, routes, services, areas, pricing, FAQ), `src/content/nav.ts` (menu, search index, footer links)।
 - **Inner page components:** `PageHero` (grey inset panel + breadcrumbs), `OfficeCard` (address + phones + Google map), `LegalPage` (TOC + numbered sections), `JsonLd`। Header में ऊपर contact strip (address + दोनों numbers) है, mobile पर call button।
 - **Photos:** अभी Unsplash की free placeholder photos हैं (`photo()` helper)। Launch से पहले Sarika की असली photos लगानी हैं।
-- **Run:** `npm run dev` (preview config `.claude/launch.json` में है), `npm run build`।
+- **Hero scrim:** photo पर पूरा overlay **नहीं** लगाना। Dark gradient `.hero-copy::before` (`globals.css`) से आता है, जो text block से जुड़ा है: mobile पर नीचे से ऊपर (photo का ऊपरी हिस्सा साफ़), md+ पर बाएँ से, और text खत्म होने के 18rem बाद पूरा transparent (truck वाली side साफ़)। Text की लंबाई / screen बदलने पर scrim अपने-आप साथ चलता है। नए hero (inner pages) पर भी यही pattern।
+- **Run:** `npm run dev` (preview config `.claude/launch.json` में है), `npm run build`। **ध्यान:** इस drive पर dev server कभी-कभी `globals.css` के edits नहीं उठाता (पुरानी CSS serve करता रहता है); CSS बदलकर फर्क न दिखे तो dev server restart करो।
 
 ## 10. Change log
 
+- **2026-11-30 (3):** Home के "What we do" (services bento) को client की "Our best service" list (WhatsApp) के हिसाब से बदला। Cards के titles अब client के शब्दों में: **Domestic Relocation** (पहले "Home Shifting", URL वही `/home-shifting-services`), **International Relocation** (नई service, `/international-relocation-services`, globe icon, container-ship photo Unsplash `1578575437130-527eed3abbec`), **Car Transport**, **Bike Transport**; इन चारों पर छोटा glass "Best service" pill (red dot)। Card titles बड़े (tall 26px, बाकी 22px) और नीचे gradient गहरा, ताकि title हर photo पर साफ़ पढ़े। पहले slate card पर बड़ा **"15 Years of Experience"** (count-up, `site.experienceYears`, ~148px desktop पर), intro में domestic + international, "10 services · one crew" अब `services.length` से। Layout: row 1 = intro + Domestic + International, row 2 = Car, Bike, Office, Packing, row 3 = Warehouse, Tempo, Part Load, FTL (desktop पर 4 columns, stacked cards)। `services` array का order बदलने से menu, About list, llms.txt, OfferCatalog JSON-LD सब में नया order। **Hero:** पुराना full-photo overlay हटाया; अब dark gradient सिर्फ़ text के पीछे (`.hero-copy::before`), बाकी photo पूरी transparent। Mobile पर vertical (नीचे dark, ऊपर sky साफ़), desktop पर बाएँ से (truck side साफ़)। Desktop 1440, tablet 768, mobile 375 पर check किया; lint + build pass। Section 7 में International relocation का सवाल ✅, बाकी details (sea/air, customs) pending।
 - **2026-11-30 (2):** Client (WhatsApp) से मिली details लगाईं: **24 घंटे available** (`site.hours`, header, FAQ box, CTA, contact intro/FAQ, JSON-LD `openingHoursSpecification` 24/7), **15 साल का experience** (`site.experienceYears`: hero intro + promise card, Why-us stats, About intro + aside, नया home FAQ), Home Shifting card में "domestic relocation" + door delivery। Home पर नया FAQ "रात / Sunday को call कर सकते हैं?"। Hero पर readability scrim (mobile पर नीचे से, desktop पर बाएँ से dark gradient) और body text पूरा white + text-shadow। Why-us के 3 cards में icon की जगह photos (Unsplash free, small icon badge के साथ)। `pages.ts` में Home / About / Contact का `updated` 2026-11-30। **Pending:** client ने "International relations" भी लिखा था (शायद International relocation), पर final message में सिर्फ़ Domestic + Bike + Car है, इसलिए site पर नहीं जोड़ा: confirm करना है।
 - **2026-11-30:** `/sitemap.xml`, `/robots.txt`, `/llms.txt`, `/llms-full.txt` बने (सब build पर static)। Sitemap में सिर्फ़ 7 live पेज हैं (Home, About, Contact, 4 legal), हर एक की असली last-updated date के साथ; बाकी 53 पेज बनते ही `src/content/pages.ts` में जुड़ेंगे। changefreq/priority जानबूझकर नहीं डाले (Google इन्हें ignore करता है)। robots.txt में सब crawlers allowed (SEO + AEO + GEO)। llms.txt में key facts, citation notes और live page links; llms-full.txt में हर live पेज का पूरा text (~5,400 words), दोनों पर `X-Robots-Tag: noindex` ताकि Google results में asli pages से compete न करें। `next.config.ts`: www → bare domain 301 redirect (live पर www भी 200 दे रहा था, duplicate content), `X-Powered-By` हटाया, basic security headers (nosniff, Referrer-Policy, X-Frame-Options, Permissions-Policy)। Build pass, local production server पर headers check किए।
 - **2026-11-29 (4):** Home hero copy और sizes ठीक किए। H1 वही primary KW रखा ("Packers and Movers in Mumbai, Navi Mumbai & Thane"), पर अब 2 lines में (`hero.h1` array), 44px (desktop) और SARIKA wordmark 232px से घटाकर 168px किया, ताकि hierarchy wordmark → H1 → intro साफ़ दिखे; H1 की पहली line wordmark जितनी चौड़ी है और दोनों left edge पर aligned हैं। Intro अब brand + services + Kalamboli के साथ ("Sarika Care handles local and intercity home shifting, office relocation, and car and bike transport from our office in Roadpali, Kalamboli…")। Hero का दूसरा button "Explore Services" की जगह "Call 80803 45301"।

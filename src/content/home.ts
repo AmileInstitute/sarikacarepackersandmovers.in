@@ -107,14 +107,22 @@ export type Service = {
   icon: string;
   text: string;
   image?: string;
+  /** One of the four services the client lists as "Our best service" (WhatsApp brief, 2026-11-30). */
+  best?: boolean;
 };
 
+/**
+ * Order matters: the home bento shows the first two image services as the tall
+ * cards, the next four as the photo row, and the rest as compact rows. The client's
+ * four "best" services come first, titled exactly as the client wrote them.
+ */
 export const services: Service[] = [
-  { title: "Home Shifting", slug: "/home-shifting-services", icon: "house", text: "Domestic relocation for 1 RK to 3 BHK homes: packed, loaded, moved and delivered to your door by one team.", image: photo("1714647211902-bb711d643a17", 1000) },
-  { title: "Office Relocation", slug: "/office-relocation-services", icon: "building", text: "Offices and shops moved around your working hours, with desk-labelled cartons.", image: photo("1577412647305-991150c7d163", 1000) },
+  { title: "Domestic Relocation", slug: "/home-shifting-services", icon: "house", best: true, text: "Home shifting for 1 RK to 3 BHK, within Mumbai or to another city: packed, loaded, moved and delivered to your door by one team.", image: photo("1714647211902-bb711d643a17", 1000) },
+  { title: "International Relocation", slug: "/international-relocation-services", icon: "globe", best: true, text: "Moving abroad? Your household goods packed to export standard and the shipment arranged from your door.", image: photo("1578575437130-527eed3abbec", 1000) },
+  { title: "Car Transport", slug: "/car-transport-services", icon: "car", best: true, text: "Open carrier or closed container, with condition checks at pickup and delivery.", image: photo("1761917904658-2a9ecb84a169", 900) },
+  { title: "Bike Transport", slug: "/bike-transport-services", icon: "bike", best: true, text: "Bikes and scooters wrapped, stood upright and strapped down on their own.", image: photo("1650206748193-a7a970c833da", 900) },
+  { title: "Office Relocation", slug: "/office-relocation-services", icon: "building", text: "Offices and shops moved around your working hours, with desk-labelled cartons.", image: photo("1577412647305-991150c7d163", 900) },
   { title: "Packing & Unpacking", slug: "/packing-and-unpacking-services", icon: "packageOpen", text: "The right material for every item, and unpacking at the new place if you want it.", image: photo("1617909517054-64d4958be1c9", 900) },
-  { title: "Car Transport", slug: "/car-transport-services", icon: "car", text: "Open carrier or closed container, with condition checks at pickup and delivery.", image: photo("1761917904658-2a9ecb84a169", 900) },
-  { title: "Bike Transport", slug: "/bike-transport-services", icon: "bike", text: "Bikes and scooters wrapped, stood upright and strapped down on their own.", image: photo("1650206748193-a7a970c833da", 900) },
   { title: "Warehouse & Storage", slug: "/warehouse-and-storage", icon: "warehouse", text: "Safe storage for household goods while the new home gets ready.", image: photo("1587293852726-70cdb56c2866", 900) },
   { title: "Tempo & Truck Hire", slug: "/tempo-service-in-mumbai", icon: "truck", text: "Mini tempo to 32 ft container, with a driver, by the trip." },
   { title: "Part Load Transport", slug: "/part-load-transport", icon: "boxes", text: "Share a truck for a few items and pay only for your space." },

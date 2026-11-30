@@ -360,6 +360,53 @@ body {
   animation: hero-zoom 2.6s var(--ease-out-expo) both;
 }
 
+/*
+  Hero readability scrim. It hangs off the copy block (.hero-copy), so it always
+  starts and ends where the text does, whatever the screen size or line wrapping.
+  The hero clips it to its rounded frame.
+  - Mobile: the copy sits at the bottom, so it darkens from the bottom edge up and
+    fades out just above the wordmark. The top of the photo stays clear.
+  - md and up: the copy sits on the left, so it darkens from the left edge and
+    fades to fully transparent 18rem past the copy. The right side stays clear.
+  Stops are eased (not one straight ramp) so there is no visible band edge.
+*/
+.hero-copy {
+  position: relative;
+}
+.hero-copy::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -7rem -100vw -100vh;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    rgb(10 10 12 / 0) 0,
+    rgb(10 10 12 / 0.08) 2rem,
+    rgb(10 10 12 / 0.26) 4rem,
+    rgb(10 10 12 / 0.46) 7rem,
+    rgb(10 10 12 / 0.66) 12rem,
+    rgb(10 10 12 / 0.78) 19rem,
+    rgb(10 10 12 / 0.86) 28rem
+  );
+}
+@media (min-width: 48rem) {
+  .hero-copy::before {
+    inset: -100vh -18rem -100vh -100vw;
+    background: linear-gradient(
+      to left,
+      rgb(10 10 12 / 0) 0,
+      rgb(10 10 12 / 0.05) 4rem,
+      rgb(10 10 12 / 0.17) 8rem,
+      rgb(10 10 12 / 0.34) 12rem,
+      rgb(10 10 12 / 0.5) 16rem,
+      rgb(10 10 12 / 0.6) 20rem,
+      rgb(10 10 12 / 0.72) 32rem,
+      rgb(10 10 12 / 0.8) 46rem
+    );
+  }
+}
+
 @supports (animation-timeline: view()) {
   @keyframes parallax {
     from { transform: translate3d(0, 0, 0); }

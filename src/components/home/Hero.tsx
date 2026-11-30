@@ -21,54 +21,53 @@ export function Hero() {
             className="hero-img object-cover object-[78%_60%] md:object-[50%_60%]"
           />
         </div>
-        {/*
-          Readability scrim. Mobile: text sits at the bottom, so darken bottom-up.
-          Desktop: text sits on the left, so darken left-to-right and keep the truck visible.
-          Together these keep white body text well above WCAG AA contrast on any photo.
-        */}
-        <div className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgb(10_10_12/0.30)_0%,rgb(10_10_12/0.12)_22%,rgb(10_10_12/0.55)_48%,rgb(10_10_12/0.86)_72%,rgb(10_10_12/0.94)_100%)] md:bg-[linear-gradient(90deg,rgb(10_10_12/0.88)_0%,rgb(10_10_12/0.74)_32%,rgb(10_10_12/0.40)_58%,rgb(10_10_12/0.08)_82%,transparent_100%)]" />
-        <div className="absolute inset-0 -z-10 hidden bg-[linear-gradient(180deg,rgb(10_10_12/0.30)_0%,transparent_22%,transparent_70%,rgb(10_10_12/0.45)_100%)] md:block" />
-
         <div className="flex h-full flex-col justify-end px-6 pb-10 sm:px-10 md:justify-center md:pb-0 lg:pl-[16%]">
-          {/* Big wordmark (decorative — the real H1 sits below it) */}
-          <div aria-hidden className="relative w-fit select-none text-white">
-            <p className="-ml-[0.045em] flex overflow-hidden pb-[0.04em] text-[clamp(4rem,12vw,10.5rem)] font-bold leading-[0.84] tracking-[-0.025em] drop-shadow-[0_6px_30px_rgb(0_0_0/0.18)]">
-              {letters.map((l, i) => (
-                <span key={i} className="hero-letter" style={{ ["--i" as string]: i }}>
-                  {l}
-                </span>
-              ))}
-            </p>
-            <span
-              className="hero-fade absolute -right-1 bottom-[0.6em] translate-x-full pl-2 text-[clamp(0.75rem,1.1vw,1rem)] font-semibold uppercase tracking-[0.08em] text-white sm:bottom-[1.1em]"
-              style={{ ["--d" as string]: "900ms" }}
-            >
-              {hero.tag}
-              <span className="ml-0.5 inline-block size-1.5 rounded-full bg-accent align-middle" />
-            </span>
-          </div>
+          {/*
+            .hero-copy carries the readability scrim (globals.css): it darkens only behind
+            this block (from the bottom on mobile, from the left on desktop) and fades to
+            fully transparent past it, so the rest of the photo stays clean.
+          */}
+          <div className="hero-copy w-fit max-w-full">
+            {/* Big wordmark (decorative — the real H1 sits below it) */}
+            <div aria-hidden className="relative w-fit select-none text-white">
+              <p className="-ml-[0.045em] flex overflow-hidden pb-[0.04em] text-[clamp(4rem,12vw,10.5rem)] font-bold leading-[0.84] tracking-[-0.025em] drop-shadow-[0_6px_30px_rgb(0_0_0/0.18)]">
+                {letters.map((l, i) => (
+                  <span key={i} className="hero-letter" style={{ ["--i" as string]: i }}>
+                    {l}
+                  </span>
+                ))}
+              </p>
+              <span
+                className="hero-fade absolute -right-1 bottom-[0.6em] translate-x-full pl-2 text-[clamp(0.75rem,1.1vw,1rem)] font-semibold uppercase tracking-[0.08em] text-white sm:bottom-[1.1em]"
+                style={{ ["--d" as string]: "900ms" }}
+              >
+                {hero.tag}
+                <span className="ml-0.5 inline-block size-1.5 rounded-full bg-accent align-middle" />
+              </span>
+            </div>
 
-          <div className="mt-5 md:mt-7">
-            <h1
-              id="hero-title"
-              className="hero-fade text-balance text-[clamp(1.6rem,0.8rem+2.2vw,2.85rem)] font-medium leading-[1.08] tracking-[-0.02em] text-white [text-shadow:0_2px_18px_rgb(0_0_0/0.5)]"
-              style={{ ["--d" as string]: "750ms" }}
-            >
-              <span className="sm:block">{hero.h1[0]}</span> <span className="sm:block">{hero.h1[1]}</span>
-            </h1>
-            <p
-              className="hero-fade mt-4 max-w-[34rem] text-[15.5px] leading-relaxed text-white [text-shadow:0_1px_12px_rgb(0_0_0/0.45)] md:mt-5 md:text-[16.5px]"
-              style={{ ["--d" as string]: "850ms" }}
-            >
-              {hero.intro}
-            </p>
-            <div className="hero-fade mt-7 flex flex-wrap gap-3" style={{ ["--d" as string]: "1000ms" }}>
-              <Link href="#quote" className="btn btn-white">
-                Get a Free Quote <ArrowRight className="size-4" />
-              </Link>
-              <a href={site.phoneHref} className="btn btn-glass">
-                <Phone className="size-4" /> Call {site.phones[0].short}
-              </a>
+            <div className="mt-5 md:mt-7">
+              <h1
+                id="hero-title"
+                className="hero-fade text-balance text-[clamp(1.6rem,0.8rem+2.2vw,2.85rem)] font-medium leading-[1.08] tracking-[-0.02em] text-white [text-shadow:0_2px_18px_rgb(0_0_0/0.5)]"
+                style={{ ["--d" as string]: "750ms" }}
+              >
+                <span className="sm:block">{hero.h1[0]}</span> <span className="sm:block">{hero.h1[1]}</span>
+              </h1>
+              <p
+                className="hero-fade mt-4 max-w-[34rem] text-[15.5px] leading-relaxed text-white [text-shadow:0_1px_12px_rgb(0_0_0/0.45)] md:mt-5 md:text-[16.5px]"
+                style={{ ["--d" as string]: "850ms" }}
+              >
+                {hero.intro}
+              </p>
+              <div className="hero-fade mt-7 flex flex-wrap gap-3" style={{ ["--d" as string]: "1000ms" }}>
+                <Link href="#quote" className="btn btn-white">
+                  Get a Free Quote <ArrowRight className="size-4" />
+                </Link>
+                <a href={site.phoneHref} className="btn btn-glass">
+                  <Phone className="size-4" /> Call {site.phones[0].short}
+                </a>
+              </div>
             </div>
           </div>
         </div>
