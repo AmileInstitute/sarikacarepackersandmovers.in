@@ -30,13 +30,13 @@ export function Header({ mainNav, searchIndex }: { mainNav: NavItem[]; searchInd
   return (
     <>
     {/* Contact strip: scrolls away, the sticky header below stays */}
-    <div className="hidden border-b border-line/70 bg-white md:block">
-      <div className="flex h-9 items-center justify-between gap-6 px-2.5 text-[12.5px] text-muted">
+    <div className="hidden bg-ink md:block">
+      <div className="flex h-9 items-center justify-between gap-6 px-2.5 text-[12.5px] text-white/65">
         <a
           href={site.map.link}
           target="_blank"
           rel="noopener"
-          className="group flex min-w-0 items-center gap-1.5 transition-colors hover:text-ink"
+          className="group flex min-w-0 items-center gap-1.5 transition-colors hover:text-white"
         >
           <MapPin className="size-3.5 shrink-0 text-accent" />
           <span className="truncate">
@@ -51,8 +51,8 @@ export function Header({ mainNav, searchIndex }: { mainNav: NavItem[]; searchInd
             <Phone className="size-3.5" />
             {site.phones.map((p, i) => (
               <span key={p.href}>
-                {i > 0 && <span className="mr-1.5 text-line">/</span>}
-                <a href={p.href} className="font-medium text-ink-2 transition-colors hover:text-accent">
+                {i > 0 && <span className="mr-1.5 text-white/30">/</span>}
+                <a href={p.href} className="font-medium text-white transition-colors hover:text-white/70">
                   {p.short}
                 </a>
               </span>
