@@ -15,6 +15,11 @@ const marqueeWords = [
   "Intercity Moves",
 ];
 
+// Same edge-to-edge frame as the home hero (10px side gutter, no max-width), so the
+// footer panel reads as wide as the hero on every screen. Content inside stays on a
+// generous fluid measure instead of the narrow 1280px .wrap.
+const inner = "mx-auto w-full max-w-[1680px] px-6 sm:px-10 lg:px-14 xl:px-20";
+
 const socials = [
   { label: "Instagram", href: site.socials.instagram, Icon: InstagramIcon },
   { label: "X", href: site.socials.x, Icon: XIcon },
@@ -74,7 +79,7 @@ export function Footer() {
   ];
 
   return (
-    <footer className="shell pb-4 pt-4" aria-label="Site footer">
+    <footer className="px-2.5 pb-2.5 pt-4" aria-label="Site footer">
       <div className="relative isolate overflow-clip rounded-[22px] bg-ink text-white md:rounded-[28px]">
         <div aria-hidden className="absolute -right-32 -top-32 -z-10 size-[28rem] rounded-full bg-accent/10 blur-3xl" />
         <div aria-hidden className="absolute -bottom-40 -left-20 -z-10 size-[26rem] rounded-full bg-white/5 blur-3xl" />
@@ -97,7 +102,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="wrap py-14 md:py-16">
+        <div className={`${inner} py-14 md:py-20`}>
           <div className="grid gap-12 xl:grid-cols-[1.2fr_2fr]">
             <div>
               <Link href="/" aria-label={`${site.name} home`} className="inline-block">
@@ -166,15 +171,7 @@ export function Footer() {
           </ul>
         </div>
 
-        {/* Big wordmark */}
-        <p
-          aria-hidden
-          className="pointer-events-none select-none whitespace-nowrap px-4 text-center text-[clamp(4rem,15.5vw,14rem)] font-semibold leading-[0.8] tracking-[-0.04em] text-transparent bg-[linear-gradient(180deg,rgb(255_255_255/0.16),rgb(255_255_255/0))] bg-clip-text"
-        >
-          SARIKA CARE
-        </p>
-
-        <div className="wrap flex flex-col items-center justify-between gap-4 border-t border-white/10 py-6 text-[13px] text-white/50 md:flex-row">
+        <div className={`${inner} flex flex-col items-center justify-between gap-4 border-t border-white/10 py-6 text-[13px] text-white/50 md:flex-row`}>
           <p>
             © {year} {site.name}. All rights reserved.
           </p>
