@@ -208,7 +208,7 @@ export const tempoService: ServicePageContent = {
     },
     {
       q: "Can I hire a tempo from Mumbai to Pune?",
-      a: "Yes. A mini tempo to Pune or Nashik usually costs ₹5,000 to ₹7,500 and a 14 ft truck ₹10,000 to ₹14,000, plus tolls. For a full home, see our page on [packers and movers from Mumbai to Pune](/packers-and-movers-mumbai-to-pune).",
+      a: "Yes. A mini tempo to Pune or Nashik usually costs ₹5,000 to ₹7,500 and a 14 ft truck ₹10,000 to ₹14,000, plus tolls. For a full home, our [home shifting services](/home-shifting-services) include packing and a crew at both ends.",
     },
     {
       q: "Is the tempo closed or open?",

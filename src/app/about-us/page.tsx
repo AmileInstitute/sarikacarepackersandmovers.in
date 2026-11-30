@@ -8,6 +8,7 @@ import { Icon } from "@/components/ui/icons";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { about } from "@/content/company";
 import { areaZones, services } from "@/content/home";
+import { isLive } from "@/content/pages";
 import { breadcrumbNode, businessNode, graph, websiteId } from "@/content/schema";
 import { site } from "@/content/site";
 
@@ -201,12 +202,18 @@ export default function AboutPage() {
             <ul className="mt-3 flex flex-wrap gap-2">
               {nearbyAreas.map(([name, href]) => (
                 <li key={href}>
-                  <Link
-                    href={href}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-line px-3.5 py-2 text-[13.5px] text-ink transition-colors hover:border-ink"
-                  >
-                    <MapPin className="size-3.5 text-accent" /> {name}
-                  </Link>
+                  {isLive(href) ? (
+                    <Link
+                      href={href}
+                      className="inline-flex items-center gap-1.5 rounded-full border border-line px-3.5 py-2 text-[13.5px] text-ink transition-colors hover:border-ink"
+                    >
+                      <MapPin className="size-3.5 text-accent" /> {name}
+                    </Link>
+                  ) : (
+                    <span className="inline-flex items-center gap-1.5 rounded-full border border-line px-3.5 py-2 text-[13.5px] text-ink-2">
+                      <MapPin className="size-3.5 text-accent" /> {name}
+                    </span>
+                  )}
                 </li>
               ))}
             </ul>
@@ -270,16 +277,23 @@ export default function AboutPage() {
               <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-[14px]">
                 {z.areas.map(([name, href]) => (
                   <li key={href}>
-                    <Link href={href} className="text-body transition-colors hover:text-ink">
-                      {name}
-                    </Link>
+                    {isLive(href) ? (
+                      <Link
+                        href={href}
+                        className="font-medium text-ink underline decoration-line decoration-[1.5px] underline-offset-[3px] transition-colors hover:text-accent hover:decoration-accent"
+                      >
+                        {name}
+                      </Link>
+                    ) : (
+                      <span className="text-body">{name}</span>
+                    )}
                   </li>
                 ))}
               </ul>
             </div>
           ))}
         </div>
-        <Link data-reveal href="/areas-we-serve" className="link-arrow mt-8 text-sm">
+        <Link data-reveal href={isLive("/areas-we-serve") ? "/areas-we-serve" : "/#areas"} className="link-arrow mt-8 text-sm">
           See all areas we serve <ArrowRight className="size-4" />
         </Link>
       </section>

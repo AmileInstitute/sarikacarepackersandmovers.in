@@ -20,12 +20,13 @@ const marqueeWords = [
 // generous fluid measure instead of the narrow 1280px .wrap.
 const inner = "mx-auto w-full max-w-[1680px] px-6 sm:px-10 lg:px-14 xl:px-20";
 
+// Only profiles with a real URL in site.ts are shown.
 const socials = [
   { label: "Instagram", href: site.socials.instagram, Icon: InstagramIcon },
   { label: "X", href: site.socials.x, Icon: XIcon },
   { label: "Facebook", href: site.socials.facebook, Icon: FacebookIcon },
   { label: "YouTube", href: site.socials.youtube, Icon: YoutubeIcon },
-];
+].filter((s): s is typeof s & { href: string } => Boolean(s.href));
 
 function Column({
   title,
@@ -123,6 +124,7 @@ export function Footer() {
                   ))}
                 </span>
               </address>
+              {socials.length > 0 && (
               <ul className="mt-6 flex gap-2">
                 {socials.map(({ label, href, Icon }) => (
                   <li key={label}>
@@ -138,6 +140,7 @@ export function Footer() {
                   </li>
                 ))}
               </ul>
+              )}
             </div>
 
             <div className="grid grid-cols-2 gap-10 sm:grid-cols-4">

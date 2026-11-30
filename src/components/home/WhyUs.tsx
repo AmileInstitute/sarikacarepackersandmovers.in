@@ -5,12 +5,13 @@ import { site } from "@/content/site";
 import { CountUp } from "@/components/ui/CountUp";
 import { FacebookIcon, Icon, InstagramIcon, XIcon, YoutubeIcon } from "@/components/ui/icons";
 
+// Only profiles with a real URL in site.ts are shown.
 const socials = [
   { label: "Instagram", href: site.socials.instagram, Icon: InstagramIcon },
   { label: "X", href: site.socials.x, Icon: XIcon },
   { label: "Facebook", href: site.socials.facebook, Icon: FacebookIcon },
   { label: "YouTube", href: site.socials.youtube, Icon: YoutubeIcon },
-];
+].filter((s): s is typeof s & { href: string } => Boolean(s.href));
 
 export function WhyUs() {
   return (
@@ -27,6 +28,7 @@ export function WhyUs() {
             {why.intro}
           </p>
 
+          {socials.length > 0 && (
           <ul data-reveal style={{ ["--d" as string]: "240ms" }} className="mt-7 flex items-center gap-2">
             {socials.map(({ label, href, Icon: S }) => (
               <li key={label}>
@@ -42,6 +44,7 @@ export function WhyUs() {
               </li>
             ))}
           </ul>
+          )}
 
           <ul className="mt-12 grid max-w-[34rem] grid-cols-3 gap-4 md:mt-16">
             {why.stats.map((s, i) => (

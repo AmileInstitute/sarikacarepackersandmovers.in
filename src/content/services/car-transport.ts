@@ -76,9 +76,9 @@ export const carTransport: ServicePageContent = {
         columns: ["Route", "Distance", "Hatchback / sedan", "Transit"],
         rows: [
           ["Within Mumbai region", "Up to 60 km", "₹3,000 – ₹6,000", "Same day"],
-          ["[Mumbai to Pune](/packers-and-movers-mumbai-to-pune)", "≈150 km", "₹4,500 – ₹7,500", "1 – 2 days"],
-          ["[Mumbai to Hyderabad](/packers-and-movers-mumbai-to-hyderabad)", "≈710 km", "₹10,000 – ₹15,000", "3 – 5 days"],
-          ["[Mumbai to Bangalore](/packers-and-movers-mumbai-to-bangalore)", "≈985 km", "₹12,000 – ₹18,000", "4 – 6 days"],
+          ["Mumbai to Pune", "≈150 km", "₹4,500 – ₹7,500", "1 – 2 days"],
+          ["Mumbai to Hyderabad", "≈710 km", "₹10,000 – ₹15,000", "3 – 5 days"],
+          ["Mumbai to Bangalore", "≈985 km", "₹12,000 – ₹18,000", "4 – 6 days"],
           ["Mumbai to Delhi", "≈1,400 km", "₹16,000 – ₹24,000", "5 – 7 days"],
         ],
         note: "SUVs cost about 10 – 20% more. A closed container adds roughly 30 – 50%. GST, tolls and transit insurance are extra and shown on your quote.",
@@ -173,7 +173,7 @@ export const carTransport: ServicePageContent = {
         ],
       },
       after: [
-        "For a whole-home move, see how our [intercity house shifting](/intercity-transport) works, or get a [free car transport quote](/contact-us#quote) with your pickup and delivery cities.",
+        "For a whole-home move, see how our [home shifting services](/home-shifting-services) work, or get a [free car transport quote](/contact-us#quote) with your pickup and delivery cities.",
       ],
     },
   ],

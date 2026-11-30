@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, Phone, Plus } from "lucide-react";
 import { faqs } from "@/content/home";
+import { isLive } from "@/content/pages";
 import { site, whatsappLink } from "@/content/site";
 import { WhatsappIcon } from "@/components/ui/icons";
 
@@ -55,9 +56,15 @@ export function Faq() {
               </li>
             ))}
           </ul>
-          <Link href="/faq" data-reveal className="link-arrow mt-8 text-sm">
-            See all FAQs <ArrowRight className="size-4" />
-          </Link>
+          {isLive("/faq") ? (
+            <Link href="/faq" data-reveal className="link-arrow mt-8 text-sm">
+              See all FAQs <ArrowRight className="size-4" />
+            </Link>
+          ) : (
+            <Link href="/contact-us" data-reveal className="link-arrow mt-8 text-sm">
+              More questions? Contact us <ArrowRight className="size-4" />
+            </Link>
+          )}
         </div>
       </div>
     </section>

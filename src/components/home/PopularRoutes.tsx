@@ -1,4 +1,6 @@
 import { routes } from "@/content/home";
+import { isLive } from "@/content/pages";
+import { whatsappLink } from "@/content/site";
 import { RoutesCarousel } from "./RoutesCarousel";
 
 export function PopularRoutes() {
@@ -20,7 +22,19 @@ export function PopularRoutes() {
               door to door.
             </p>
           </div>
-          <RoutesCarousel routes={routes} />
+          <RoutesCarousel
+            routes={routes.map((r) => ({
+              ...r,
+              // Client does not want route pages (2026-11-30). Until a route page is live,
+              // the card opens a WhatsApp quote request for that route.
+              href: isLive(r.slug) ? r.slug : whatsappLink(`Hi Sarika Care, I need a quote for a move from Mumbai to ${r.city}.`),
+            }))}
+            more={
+              isLive("/intercity-transport")
+                ? { href: "/intercity-transport", label: "View all routes" }
+                : { href: "#quote", label: "Get an intercity quote" }
+            }
+          />
         </div>
       </div>
     </section>

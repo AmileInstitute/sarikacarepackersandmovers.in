@@ -164,7 +164,7 @@ export const partLoad: ServicePageContent = {
       toc: "Popular routes",
       body: [
         "Our busiest part load lanes run from Mumbai and Navi Mumbai to Pune, Hyderabad, Bangalore and the north. Being based in Kalamboli, close to the Mumbai-Pune Expressway and the highways leading south and north, helps us connect consignments to trucks without long detours through the city.",
-        "Each major route has its own page with distance, transit and moving tips, such as [packers and movers from Mumbai to Hyderabad](/packers-and-movers-mumbai-to-hyderabad) and [Mumbai to Bangalore shifting](/packers-and-movers-mumbai-to-bangalore). For every city we serve, see our [intercity house shifting](/intercity-transport) page. If your new place is not ready on arrival day, your goods can wait in [household storage](/warehouse-and-storage) until it is.",
+        "Shared trucks leave most often for Pune, Hyderabad, Bangalore, Goa and the north, and we confirm the next departure for your city when you [ask for a part load quote](/contact-us#quote). If the load fills most of a truck, [full truck load transport from Mumbai](/full-truck-load-transport) is usually quicker for the same money. If your new place is not ready on arrival day, your goods can wait in [household storage](/warehouse-and-storage) until it is.",
       ],
     },
   ],

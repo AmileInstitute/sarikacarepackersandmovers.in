@@ -59,13 +59,12 @@ export const site = {
   /** Confirmed by Sarika Care (2026-11-30). */
   experienceYears: 15,
 
-  // PLACEHOLDER social profiles
-  socials: {
-    instagram: "https://instagram.com/",
-    facebook: "https://facebook.com/",
-    x: "https://x.com/",
-    youtube: "https://youtube.com/",
-  },
+  /**
+   * Social profiles. Left empty until Sarika Care shares its real profile URLs
+   * (MEMORY.md §7): an icon only shows for a profile that has a URL, so the site
+   * never links to a bare instagram.com / facebook.com home page.
+   */
+  socials: {} as Partial<Record<"instagram" | "facebook" | "x" | "youtube", string>>,
 } as const;
 
 export const whatsappLink = (text = "Hi Sarika Care, I need a moving quote.") =>

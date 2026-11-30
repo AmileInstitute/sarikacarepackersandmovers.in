@@ -182,7 +182,7 @@ export const homeShifting: ServicePageContent = {
       toc: "Moving to another city",
       body: [
         "When the move leaves Mumbai, the packing gets heavier and the planning gets longer. Cartons are double-taped, furniture corners get extra foam, and the load is strapped for highway braking and ghat roads. You choose between a dedicated truck that carries only your goods and a shared truck where you pay for the space you use.",
-        "We drive most often to Pune, Nashik, Goa, Hyderabad and Bangalore. Each route has its own page with distance, transit time and charges, starting with [packers and movers from Mumbai to Pune](/packers-and-movers-mumbai-to-pune) and [house shifting from Mumbai to Bangalore](/packers-and-movers-mumbai-to-bangalore). The full list sits on our [intercity house shifting](/intercity-transport) page.",
+        "We drive most often to Pune, Nashik, Goa, Hyderabad and Bangalore. A full home goes in a dedicated truck, and a smaller load can share one through our [part load transport from Mumbai](/part-load-transport). For distance, transit time and a price for your own route, [ask for an intercity moving quote](/contact-us#quote).",
       ],
       table: {
         caption: "Dedicated truck or shared truck for an intercity home move",

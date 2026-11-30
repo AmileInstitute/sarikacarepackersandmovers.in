@@ -111,7 +111,7 @@ export const internationalRelocation: ServicePageContent = {
         note: "Rough guide for a full household. Most families ship far less by leaving large furniture and appliances behind. Under about 1,000 cft, LCL is usually the economical choice; around 1,000 cft a 20 ft container starts to make sense.",
       },
       after: [
-        "Appliances deserve a second look. Voltage, plug type and frequency differ in many countries: the USA and Canada run on 110 to 120 volts, for example. A fridge or washing machine bought in India may not suit the new home, and it takes a lot of space in a container. Things you leave behind can go to family in another city through our [intercity house shifting](/intercity-transport), and a car you are not taking can be moved to a relative with our [car transport services](/car-transport-services).",
+        "Appliances deserve a second look. Voltage, plug type and frequency differ in many countries: the USA and Canada run on 110 to 120 volts, for example. A fridge or washing machine bought in India may not suit the new home, and it takes a lot of space in a container. Things you leave behind can go to family in another city through our [part load transport from Mumbai](/part-load-transport), and a car you are not taking can be moved to a relative with our [car transport services](/car-transport-services).",
       ],
     },
     {

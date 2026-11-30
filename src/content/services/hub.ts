@@ -149,7 +149,7 @@ export const servicesHub: ServicePageContent = {
       ],
       cards: [
         { icon: "map", meta: "Within the region", title: "Local moves", text: "Single-layer packing, one loading and one unloading, usually finished in a day. Planning is about society hours, goods lifts and truck timings on city roads." },
-        { icon: "route", meta: "Across India", title: "Intercity moves", text: "Double-taped cartons, extra corner foam, a strapped load built for highway braking, and a lorry receipt. You choose a dedicated truck or a shared part load. Routes are listed on our [intercity house shifting](/intercity-transport) page." },
+        { icon: "route", meta: "Across India", title: "Intercity moves", text: "Double-taped cartons, extra corner foam, a strapped load built for highway braking, and a lorry receipt. You choose a dedicated truck or a shared part load. A small load can go by [part load transport](/part-load-transport)." },
         { icon: "globe", meta: "Overseas", title: "International moves", text: "Export-standard packing, a numbered inventory for customs, and a shipment arranged from your door. Timelines run in weeks. Read how [international packers and movers in Mumbai](/international-relocation-services) work." },
       ],
     },
@@ -181,7 +181,7 @@ export const servicesHub: ServicePageContent = {
       toc: "Areas we cover",
       body: [
         "Our office is in Roadpali, Kalamboli, so Navi Mumbai is the zone we reach fastest: [packers and movers in Kharghar](/packers-and-movers-in-kharghar), Kamothe, Panvel, Ulwe, Nerul and CBD Belapur. Every day our crews also work across Mumbai's western, central and harbour suburbs, and in Thane, Kalyan, Dombivli and Badlapur.",
-        "For moves out of the region, the busiest routes are [Mumbai to Pune](/packers-and-movers-mumbai-to-pune), Nashik, Goa, Hyderabad and Bangalore. The full list of localities is on our [areas we serve](/areas-we-serve) page.",
+        "For moves out of the region, the busiest routes are Mumbai to Pune, Nashik, Goa, Hyderabad and Bangalore. Within the city, our locality pages cover the buildings and timings of each area, such as [packers and movers in Byculla](/packers-and-movers-in-byculla) and [packers and movers in CSMT and Fort](/packers-and-movers-in-csmt); the full list of localities is in the [areas we serve](/#areas) section of our home page.",
       ],
     },
   ],

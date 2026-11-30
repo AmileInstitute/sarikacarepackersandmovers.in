@@ -6,7 +6,9 @@ import { ArrowRight, ArrowUpRight, ChevronLeft, ChevronRight, MapPin } from "luc
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { RouteCard } from "@/content/home";
 
-export function RoutesCarousel({ routes }: { routes: RouteCard[] }) {
+type Card = RouteCard & { href: string };
+
+export function RoutesCarousel({ routes, more }: { routes: Card[]; more: { href: string; label: string } }) {
   const track = useRef<HTMLUListElement>(null);
   const [edge, setEdge] = useState({ start: true, end: false });
   const [progress, setProgress] = useState(0);
@@ -52,7 +54,10 @@ export function RoutesCarousel({ routes }: { routes: RouteCard[] }) {
             className="w-[78%] shrink-0 snap-start sm:w-[calc((100%-24px)/2)] lg:w-[calc((100%-72px)/4)]"
           >
             <Link
-              href={r.slug}
+              href={r.href}
+              {...(r.href.startsWith("http")
+                ? { target: "_blank", rel: "noopener", "aria-label": `Get a WhatsApp quote for a move from Mumbai to ${r.city}` }
+                : {})}
               className="group relative block aspect-[3/4] overflow-hidden rounded-[18px] bg-ink shadow-[0_14px_30px_-20px_rgb(20_21_24/0.6)] transition-all duration-700 ease-out-expo hover:-translate-y-1.5 hover:shadow-[0_30px_50px_-24px_rgb(20_21_24/0.55)]"
             >
               <Image
@@ -94,8 +99,8 @@ export function RoutesCarousel({ routes }: { routes: RouteCard[] }) {
       </ul>
 
       <div className="mt-4 flex items-center gap-6">
-        <Link href="/intercity-transport" className="btn btn-ink h-10 px-5 text-[13px]">
-          View all routes <ArrowRight className="size-4" />
+        <Link href={more.href} className="btn btn-ink h-10 px-5 text-[13px]">
+          {more.label} <ArrowRight className="size-4" />
         </Link>
         <div className="relative hidden h-[3px] flex-1 overflow-hidden rounded-full bg-[#d9d9df] sm:block" aria-hidden>
           <span

@@ -12,6 +12,7 @@ import { Steps } from "@/components/home/Steps";
 import { WhyUs } from "@/components/home/WhyUs";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { areaZones, faqs, services } from "@/content/home";
+import { isLive } from "@/content/pages";
 import { businessNode, faqNode, graph, websiteNode } from "@/content/schema";
 import { site } from "@/content/site";
 
@@ -45,7 +46,10 @@ export default function HomePage() {
       <PopularRoutes />
       <ServicesBento />
       <Steps />
-      <AreasServed />
+      <AreasServed
+        live={areaZones.flatMap((z) => z.areas.map(([, href]) => href)).filter(isLive)}
+        hubHref={isLive("/areas-we-serve") ? "/areas-we-serve" : undefined}
+      />
       <Pricing />
       <QuoteSection />
       <Faq />

@@ -2,12 +2,19 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, MapPin } from "lucide-react";
+import { ArrowRight, ArrowUpRight, MapPin, Phone } from "lucide-react";
 import { useState } from "react";
 import { areaZones, images } from "@/content/home";
+import { site } from "@/content/site";
 
-export function AreasServed() {
+/**
+ * `live` = area page paths that exist (from pages.ts, passed in by the server
+ * page because this is a client component). Areas without a page yet show as
+ * plain chips, so the section never links to a 404.
+ */
+export function AreasServed({ live, hubHref }: { live: string[]; hubHref?: string }) {
   const [active, setActive] = useState(0);
+  const isLive = (href: string) => live.includes(href);
   const zone = areaZones[active];
   const total = areaZones.reduce((n, z) => n + z.areas.length, 0);
 
@@ -91,22 +98,36 @@ export function AreasServed() {
                   className="animate-[fade-up_0.6s_var(--ease-out-expo)_both]"
                   style={{ animationDelay: `${i * 45}ms` }}
                 >
-                  <Link
-                    href={href}
-                    className="group flex items-center gap-1.5 rounded-full border border-line bg-white py-2 pl-3 pr-4 text-[13.5px] text-ink-2 transition-all duration-300 hover:-translate-y-0.5 hover:border-ink hover:bg-ink hover:text-white"
-                  >
-                    <MapPin className="size-3.5 text-accent transition-colors group-hover:text-white" />
-                    {name}
-                    <ArrowUpRight className="size-3.5 -translate-x-1 opacity-0 transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100" />
-                  </Link>
+                  {isLive(href) ? (
+                    <Link
+                      href={href}
+                      title={`Packers and movers in ${name}`}
+                      className="group flex items-center gap-1.5 rounded-full border border-ink/25 bg-white py-2 pl-3 pr-4 text-[13.5px] font-medium text-ink transition-all duration-300 hover:-translate-y-0.5 hover:border-ink hover:bg-ink hover:text-white"
+                    >
+                      <MapPin className="size-3.5 text-accent transition-colors group-hover:text-white" />
+                      {name}
+                      <ArrowUpRight className="size-3.5 text-muted transition-all duration-300 group-hover:rotate-45 group-hover:text-white" />
+                    </Link>
+                  ) : (
+                    <span className="flex items-center gap-1.5 rounded-full border border-line bg-white py-2 pl-3 pr-4 text-[13.5px] text-ink-2">
+                      <MapPin className="size-3.5 text-accent" />
+                      {name}
+                    </span>
+                  )}
                 </li>
               ))}
             </ul>
           </div>
 
-          <Link href="/areas-we-serve" className="link-arrow mt-auto pt-8 text-sm">
-            All areas we serve <ArrowRight className="size-4" />
-          </Link>
+          {hubHref ? (
+            <Link href={hubHref} className="link-arrow mt-auto pt-8 text-sm">
+              All areas we serve <ArrowRight className="size-4" />
+            </Link>
+          ) : (
+            <a href={site.phoneHref} className="link-arrow mt-auto pt-8 text-sm">
+              <Phone className="size-4" /> Area not listed? Call {site.phones[0].short}
+            </a>
+          )}
         </div>
       </div>
     </section>

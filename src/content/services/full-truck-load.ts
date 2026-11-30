@@ -165,7 +165,7 @@ export const fullTruckLoad: ServicePageContent = {
         {
           title: "The main routes out of Mumbai",
           body: [
-            "Pune and Bangalore trucks take the Expressway and then NH48 through Satara, Kolhapur and Belagavi. Goa and the Konkan coast go down NH66. Nashik and the north use the Nashik highway over the Kasara ghat, and Nagpur and Vidarbha loads increasingly run on the Samruddhi Mahamarg. Each route has its own page, including [packers and movers from Mumbai to Goa](/packers-and-movers-mumbai-to-goa) and [Mumbai to Nashik shifting](/packers-and-movers-mumbai-to-nashik).",
+            "Pune and Bangalore trucks take the Expressway and then NH48 through Satara, Kolhapur and Belagavi. Goa and the Konkan coast go down NH66. Nashik and the north use the Nashik highway over the Kasara ghat, and Nagpur and Vidarbha loads increasingly run on the Samruddhi Mahamarg. For a price and transit time on your own route, [ask for a full truck load quote](/contact-us#quote).",
           ],
         },
         {

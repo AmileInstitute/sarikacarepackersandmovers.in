@@ -72,9 +72,9 @@ export const bikeTransport: ServicePageContent = {
         columns: ["Route", "Commuter / scooter", "Transit"],
         rows: [
           ["Within Mumbai region", "₹1,500 – ₹3,000", "Same day"],
-          ["[Bike transport Mumbai to Pune](/packers-and-movers-mumbai-to-pune)", "₹2,500 – ₹4,000", "1 – 2 days"],
-          ["[Mumbai to Hyderabad](/packers-and-movers-mumbai-to-hyderabad)", "₹4,500 – ₹7,000", "3 – 5 days"],
-          ["[Mumbai to Bangalore](/packers-and-movers-mumbai-to-bangalore)", "₹5,000 – ₹8,000", "4 – 6 days"],
+          ["Bike transport Mumbai to Pune", "₹2,500 – ₹4,000", "1 – 2 days"],
+          ["Mumbai to Hyderabad", "₹4,500 – ₹7,000", "3 – 5 days"],
+          ["Mumbai to Bangalore", "₹5,000 – ₹8,000", "4 – 6 days"],
           ["Mumbai to Delhi", "₹6,000 – ₹9,500", "5 – 7 days"],
         ],
         note: "Bikes above 350 cc and premium models cost more because of size and extra packing. GST, tolls and transit insurance are extra and shown on your quote.",

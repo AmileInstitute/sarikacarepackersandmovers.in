@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, Check } from "lucide-react";
 import { guide } from "@/content/home";
+import { isLive } from "@/content/pages";
 
 export function MovingGuide() {
   return (
@@ -45,9 +46,15 @@ export function MovingGuide() {
         ))}
       </div>
 
-      <Link href="/blog" data-reveal className="link-arrow mt-8 text-sm">
-        Read our moving guides <ArrowRight className="size-4" />
-      </Link>
+      {isLive("/blog") ? (
+        <Link href="/blog" data-reveal className="link-arrow mt-8 text-sm">
+          Read our moving guides <ArrowRight className="size-4" />
+        </Link>
+      ) : (
+        <Link href="/home-shifting-services" data-reveal className="link-arrow mt-8 text-sm">
+          How our home shifting works <ArrowRight className="size-4" />
+        </Link>
+      )}
     </section>
   );
 }
