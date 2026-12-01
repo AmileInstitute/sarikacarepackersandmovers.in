@@ -330,6 +330,36 @@ export const masjidBunder: AreaPageContent = {
       anchor: "Plant and aquarium shifting in Mahim",
       text: "Pets, potted plants and fish tanks.",
     },
+    {
+      slug: "/packers-and-movers-in-bandra",
+      anchor: "Bandra hill-road moves by shuttle tempo",
+      text: "Carpentry and hill lanes.",
+    },
+    {
+      slug: "/packers-and-movers-in-khar-road",
+      anchor: "Khar Road shifting with unpacking included",
+      text: "Same-day unpacking.",
+    },
+    {
+      slug: "/packers-and-movers-in-santacruz",
+      anchor: "Scooter and household shifting in Santacruz",
+      text: "Car and bike with the household.",
+    },
+    {
+      slug: "/packers-and-movers-in-vile-parle",
+      anchor: "Affordable packers and movers in Vile Parle",
+      text: "Budget moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-andheri",
+      anchor: "Marol and Chakala home moves",
+      text: "Video surveys and two-day moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-cotton-green",
+      anchor: "Cotton Green quarters handover packers",
+      text: "Staff and port quarters.",
+    },
   ],
   related: ["/office-relocation-services", "/full-truck-load-transport", "/tempo-service-in-mumbai", "/warehouse-and-storage"],
   updated: "2026-12-01",

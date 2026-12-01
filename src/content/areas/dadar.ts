@@ -215,6 +215,56 @@ export const dadar: AreaPageContent = {
       anchor: "Chinchpokli house shifting outside the rainy months",
       text: "The best and worst months to move.",
     },
+    {
+      slug: "/packers-and-movers-in-bandra",
+      anchor: "Pali Hill movers for steep lanes",
+      text: "Carpentry and hill lanes.",
+    },
+    {
+      slug: "/packers-and-movers-in-khar-road",
+      anchor: "Khar Road packers for a ready-to-live home",
+      text: "Same-day unpacking.",
+    },
+    {
+      slug: "/packers-and-movers-in-santacruz",
+      anchor: "Santacruz bike and home shifting together",
+      text: "Car and bike with the household.",
+    },
+    {
+      slug: "/packers-and-movers-in-vile-parle",
+      anchor: "Vile Parle mid-month moving rates",
+      text: "Budget moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-andheri",
+      anchor: "JB Nagar and Sher-e-Punjab shifting",
+      text: "Video surveys and two-day moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-currey-road",
+      anchor: "Currey Road shifting into 40-floor towers",
+      text: "Will it fit? Lift and door sizes.",
+    },
+    {
+      slug: "/packers-and-movers-in-sion",
+      anchor: "Sion Circle and hospital-area moves",
+      text: "Urgent moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-kings-circle",
+      anchor: "Maheshwari Udyan home moves",
+      text: "Home businesses.",
+    },
+    {
+      slug: "/packers-and-movers-in-gtb-nagar",
+      anchor: "Sion Koliwada colony moves by trolley",
+      text: "Short moves without a truck.",
+    },
+    {
+      slug: "/packers-and-movers-in-cotton-green",
+      anchor: "Cotton Green staff quarters shifting",
+      text: "Staff and port quarters.",
+    },
   ],
   related: ["/home-shifting-services", "/tempo-service-in-mumbai", "/packing-and-unpacking-services"],
   updated: "2026-12-01",

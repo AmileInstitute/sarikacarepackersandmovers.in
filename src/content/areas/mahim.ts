@@ -201,6 +201,46 @@ export const mahim: AreaPageContent = {
       anchor: "Monsoon-wise house shifting in Chinchpokli",
       text: "The best and worst months to move.",
     },
+    {
+      slug: "/packers-and-movers-in-bandra",
+      anchor: "Bandra across the causeway, with carpentry",
+      text: "Carpentry and hill lanes.",
+    },
+    {
+      slug: "/packers-and-movers-in-khar-road",
+      anchor: "Khar same-day unpacking and kitchen set-up",
+      text: "Same-day unpacking.",
+    },
+    {
+      slug: "/packers-and-movers-in-santacruz",
+      anchor: "Santacruz movers for a household with vehicles",
+      text: "Car and bike with the household.",
+    },
+    {
+      slug: "/packers-and-movers-in-vile-parle",
+      anchor: "Saving money on a Vile Parle house shift",
+      text: "Budget moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-andheri",
+      anchor: "Andheri video-call moving quotes",
+      text: "Video surveys and two-day moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-sion",
+      anchor: "Sion house shifting within 48 hours",
+      text: "Urgent moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-kings-circle",
+      anchor: "Kings Circle home-business shifting",
+      text: "Home businesses.",
+    },
+    {
+      slug: "/packers-and-movers-in-kurla",
+      anchor: "Kurla West verified packers and movers",
+      text: "Safe, checked moves.",
+    },
   ],
   related: ["/home-shifting-services", "/packing-and-unpacking-services", "/tempo-service-in-mumbai"],
   updated: "2026-12-01",

@@ -196,6 +196,51 @@ export const matunga: AreaPageContent = {
       anchor: "Choosing a moving month in Chinchpokli and Lalbaug",
       text: "The best and worst months to move.",
     },
+    {
+      slug: "/packers-and-movers-in-bandra",
+      anchor: "Bandra study unit and bookshelf refitting",
+      text: "Carpentry and hill lanes.",
+    },
+    {
+      slug: "/packers-and-movers-in-khar-road",
+      anchor: "Khar unpacking for parents moving in",
+      text: "Same-day unpacking.",
+    },
+    {
+      slug: "/packers-and-movers-in-santacruz",
+      anchor: "Kalina and Vakola shifting from Santacruz",
+      text: "Car and bike with the household.",
+    },
+    {
+      slug: "/packers-and-movers-in-vile-parle",
+      anchor: "Vile Parle declutter-first moves",
+      text: "Budget moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-andheri",
+      anchor: "Two-day 3 BHK moves in Andheri",
+      text: "Video surveys and two-day moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-kings-circle",
+      anchor: "Kings Circle movers for sewing machines",
+      text: "Home businesses.",
+    },
+    {
+      slug: "/packers-and-movers-in-sion",
+      anchor: "Urgent shifting help near Sion Hospital",
+      text: "Urgent moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-gtb-nagar",
+      anchor: "Punjabi Colony short-distance moves",
+      text: "Short moves without a truck.",
+    },
+    {
+      slug: "/packers-and-movers-in-kurla",
+      anchor: "Kurla East shifting with numbered cartons",
+      text: "Safe, checked moves.",
+    },
   ],
   related: ["/home-shifting-services", "/packing-and-unpacking-services", "/warehouse-and-storage"],
   updated: "2026-12-01",

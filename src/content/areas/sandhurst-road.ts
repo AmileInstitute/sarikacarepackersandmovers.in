@@ -314,6 +314,36 @@ export const sandhurstRoad: AreaPageContent = {
       anchor: "Mahim Causeway house shifting with animals at home",
       text: "Pets, potted plants and fish tanks.",
     },
+    {
+      slug: "/packers-and-movers-in-bandra",
+      anchor: "Bandra East moves into Kalanagar towers",
+      text: "Carpentry and hill lanes.",
+    },
+    {
+      slug: "/packers-and-movers-in-khar-road",
+      anchor: "Khar East Golibar lane moves",
+      text: "Same-day unpacking.",
+    },
+    {
+      slug: "/packers-and-movers-in-santacruz",
+      anchor: "Santacruz East moves with a two-wheeler",
+      text: "Car and bike with the household.",
+    },
+    {
+      slug: "/packers-and-movers-in-vile-parle",
+      anchor: "Vile Parle shifting with self-packing to save",
+      text: "Budget moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-andheri",
+      anchor: "Andheri West weekend house shifting",
+      text: "Video surveys and two-day moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-cotton-green",
+      anchor: "Vacating port quarters near Cotton Green",
+      text: "Staff and port quarters.",
+    },
   ],
   related: ["/warehouse-and-storage", "/home-shifting-services", "/packing-and-unpacking-services", "/tempo-service-in-mumbai"],
   updated: "2026-12-01",

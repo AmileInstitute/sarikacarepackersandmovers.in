@@ -193,6 +193,36 @@ export const lowerParel: AreaPageContent = {
       anchor: "Lalbaug movers who know the festival calendar",
       text: "The best and worst months to move.",
     },
+    {
+      slug: "/packers-and-movers-in-bandra",
+      anchor: "Bandra Reclamation and Kalanagar shifting",
+      text: "Carpentry and hill lanes.",
+    },
+    {
+      slug: "/packers-and-movers-in-khar-road",
+      anchor: "Khar movers who clear away the packing waste",
+      text: "Same-day unpacking.",
+    },
+    {
+      slug: "/packers-and-movers-in-santacruz",
+      anchor: "Santacruz relocation with the company car",
+      text: "Car and bike with the household.",
+    },
+    {
+      slug: "/packers-and-movers-in-vile-parle",
+      anchor: "Cutting the moving bill in Vile Parle",
+      text: "Budget moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-andheri",
+      anchor: "Andheri MIDC and Chakala relocations",
+      text: "Video surveys and two-day moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-currey-road",
+      anchor: "Mill-land tower moves near Currey Road",
+      text: "Will it fit? Lift and door sizes.",
+    },
   ],
   related: ["/home-shifting-services", "/office-relocation-services", "/warehouse-and-storage"],
   updated: "2026-12-01",

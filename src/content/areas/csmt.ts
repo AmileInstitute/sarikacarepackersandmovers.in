@@ -321,6 +321,36 @@ export const csmt: AreaPageContent = {
       anchor: "Mahim shifting for homes with pets",
       text: "Pets, potted plants and fish tanks.",
     },
+    {
+      slug: "/packers-and-movers-in-bandra",
+      anchor: "Bandra West movers with an in-house carpenter",
+      text: "Carpentry and hill lanes.",
+    },
+    {
+      slug: "/packers-and-movers-in-khar-road",
+      anchor: "Unpack-the-same-day movers in Khar West",
+      text: "Same-day unpacking.",
+    },
+    {
+      slug: "/packers-and-movers-in-santacruz",
+      anchor: "Santacruz family moves with a car on a carrier",
+      text: "Car and bike with the household.",
+    },
+    {
+      slug: "/packers-and-movers-in-vile-parle",
+      anchor: "Vile Parle East and West shifting on a budget",
+      text: "Budget moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-andheri",
+      anchor: "Lokhandwala and Versova house shifting",
+      text: "Video surveys and two-day moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-cotton-green",
+      anchor: "Cotton Green and Sewri side house shifting",
+      text: "Staff and port quarters.",
+    },
   ],
   related: ["/home-shifting-services", "/office-relocation-services", "/packing-and-unpacking-services", "/car-transport-services"],
   updated: "2026-12-01",

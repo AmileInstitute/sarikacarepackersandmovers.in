@@ -343,6 +343,41 @@ export const chinchpokli: AreaPageContent = {
       anchor: "Mahim moves for dog and cat owners",
       text: "Pets, potted plants and fish tanks.",
     },
+    {
+      slug: "/packers-and-movers-in-bandra",
+      anchor: "Mount Mary fair-week planning for Bandra moves",
+      text: "Carpentry and hill lanes.",
+    },
+    {
+      slug: "/packers-and-movers-in-khar-road",
+      anchor: "Khar tower move-ins with lift bookings",
+      text: "Same-day unpacking.",
+    },
+    {
+      slug: "/packers-and-movers-in-santacruz",
+      anchor: "Moving a bike from Santacruz to Pune",
+      text: "Car and bike with the household.",
+    },
+    {
+      slug: "/packers-and-movers-in-vile-parle",
+      anchor: "Itemised cheap quotes in Vile Parle",
+      text: "Budget moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-andheri",
+      anchor: "Andheri packers with a fixed written quote",
+      text: "Video surveys and two-day moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-currey-road",
+      anchor: "Currey Road tower shifting with furniture measured",
+      text: "Will it fit? Lift and door sizes.",
+    },
+    {
+      slug: "/packers-and-movers-in-cotton-green",
+      anchor: "Cotton Green moves planned from the vacating letter",
+      text: "Staff and port quarters.",
+    },
   ],
   related: ["/home-shifting-services", "/packing-and-unpacking-services", "/warehouse-and-storage", "/tempo-service-in-mumbai"],
   updated: "2026-12-01",

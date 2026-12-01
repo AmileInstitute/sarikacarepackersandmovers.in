@@ -341,6 +341,36 @@ export const churchgate: AreaPageContent = {
       anchor: "Moving a fish tank from Mahim",
       text: "Pets, potted plants and fish tanks.",
     },
+    {
+      slug: "/packers-and-movers-in-bandra",
+      anchor: "Hydraulic bed dismantling in Bandra",
+      text: "Carpentry and hill lanes.",
+    },
+    {
+      slug: "/packers-and-movers-in-khar-road",
+      anchor: "Khar movers who fill wardrobes on arrival",
+      text: "Same-day unpacking.",
+    },
+    {
+      slug: "/packers-and-movers-in-santacruz",
+      anchor: "Santacruz car transport with a condition report",
+      text: "Car and bike with the household.",
+    },
+    {
+      slug: "/packers-and-movers-in-vile-parle",
+      anchor: "Vile Parle moves by the right-size vehicle",
+      text: "Budget moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-andheri",
+      anchor: "Andheri moves surveyed in fifteen minutes",
+      text: "Video surveys and two-day moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-borivali",
+      anchor: "Borivali shifting before the Dahisar rush",
+      text: "Mira Road, Vasai and Virar.",
+    },
   ],
   related: ["/packing-and-unpacking-services", "/home-shifting-services", "/international-relocation-services", "/warehouse-and-storage"],
   updated: "2026-12-01",

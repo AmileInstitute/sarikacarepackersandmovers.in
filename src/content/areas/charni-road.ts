@@ -331,6 +331,36 @@ export const charniRoad: AreaPageContent = {
       anchor: "Mahim packers for homes with birds and pets",
       text: "Pets, potted plants and fish tanks.",
     },
+    {
+      slug: "/packers-and-movers-in-bandra",
+      anchor: "Bandra cottage moves with no lift",
+      text: "Carpentry and hill lanes.",
+    },
+    {
+      slug: "/packers-and-movers-in-khar-road",
+      anchor: "Khar Danda home shifting",
+      text: "Same-day unpacking.",
+    },
+    {
+      slug: "/packers-and-movers-in-santacruz",
+      anchor: "Santacruz moves with car and bike on one quote",
+      text: "Car and bike with the household.",
+    },
+    {
+      slug: "/packers-and-movers-in-vile-parle",
+      anchor: "Budget 1 BHK shifting in Vile Parle",
+      text: "Budget moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-andheri",
+      anchor: "Four Bungalows and DN Nagar moves",
+      text: "Video surveys and two-day moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-kandivali",
+      anchor: "Charkop and Poisar packers in Kandivali",
+      text: "Packing material explained.",
+    },
   ],
   related: ["/home-shifting-services", "/office-relocation-services", "/tempo-service-in-mumbai", "/warehouse-and-storage"],
   updated: "2026-12-01",

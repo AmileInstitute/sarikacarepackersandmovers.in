@@ -359,6 +359,36 @@ export const marineLines: AreaPageContent = {
       anchor: "Mahim shifting with pets, plants and fish",
       text: "Pets, potted plants and fish tanks.",
     },
+    {
+      slug: "/packers-and-movers-in-bandra",
+      anchor: "Bandra Bandstand flat shifting",
+      text: "Carpentry and hill lanes.",
+    },
+    {
+      slug: "/packers-and-movers-in-khar-road",
+      anchor: "Move-in day set-up service in Khar Road",
+      text: "Same-day unpacking.",
+    },
+    {
+      slug: "/packers-and-movers-in-santacruz",
+      anchor: "Santacruz movers for vehicle papers and pickup",
+      text: "Car and bike with the household.",
+    },
+    {
+      slug: "/packers-and-movers-in-vile-parle",
+      anchor: "Vile Parle packers who itemise every charge",
+      text: "Budget moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-andheri",
+      anchor: "Andheri East to West shifting",
+      text: "Video surveys and two-day moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-goregaon",
+      anchor: "Goregaon moves for two people working from home",
+      text: "Home offices and electronics.",
+    },
   ],
   related: ["/home-shifting-services", "/part-load-transport", "/tempo-service-in-mumbai", "/packing-and-unpacking-services"],
   updated: "2026-12-01",

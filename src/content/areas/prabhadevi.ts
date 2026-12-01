@@ -194,6 +194,36 @@ export const prabhadevi: AreaPageContent = {
       anchor: "Chinchpokli packers who plan around Ganpati and the monsoon",
       text: "The best and worst months to move.",
     },
+    {
+      slug: "/packers-and-movers-in-bandra",
+      anchor: "Bandra carpenter-led furniture moves",
+      text: "Carpentry and hill lanes.",
+    },
+    {
+      slug: "/packers-and-movers-in-khar-road",
+      anchor: "Khar Road homes unpacked by the packing crew",
+      text: "Same-day unpacking.",
+    },
+    {
+      slug: "/packers-and-movers-in-santacruz",
+      anchor: "Santacruz Juhu Tara Road vehicle and home moves",
+      text: "Car and bike with the household.",
+    },
+    {
+      slug: "/packers-and-movers-in-vile-parle",
+      anchor: "Vile Parle movers for first-time renters",
+      text: "Budget moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-andheri",
+      anchor: "Andheri West tower moves at dawn",
+      text: "Video surveys and two-day moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-currey-road",
+      anchor: "Currey Road moves where the lift is too small",
+      text: "Will it fit? Lift and door sizes.",
+    },
   ],
   related: ["/home-shifting-services", "/packing-and-unpacking-services", "/warehouse-and-storage"],
   updated: "2026-12-01",

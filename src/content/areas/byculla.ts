@@ -347,6 +347,41 @@ export const byculla: AreaPageContent = {
       anchor: "Mahim packers for balcony plants",
       text: "Pets, potted plants and fish tanks.",
     },
+    {
+      slug: "/packers-and-movers-in-bandra",
+      anchor: "TV mount and curtain rod refitting in Bandra",
+      text: "Carpentry and hill lanes.",
+    },
+    {
+      slug: "/packers-and-movers-in-khar-road",
+      anchor: "Khar packers who set up beds by night",
+      text: "Same-day unpacking.",
+    },
+    {
+      slug: "/packers-and-movers-in-santacruz",
+      anchor: "Santacruz West household and car moves",
+      text: "Car and bike with the household.",
+    },
+    {
+      slug: "/packers-and-movers-in-vile-parle",
+      anchor: "Weekday discounts on Vile Parle moves",
+      text: "Budget moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-andheri",
+      anchor: "Andheri East home shifting near Marol",
+      text: "Video surveys and two-day moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-cotton-green",
+      anchor: "Ghodapdeo and Cotton Green home shifting",
+      text: "Staff and port quarters.",
+    },
+    {
+      slug: "/packers-and-movers-in-currey-road",
+      anchor: "Currey Road packers for oversized sofas",
+      text: "Will it fit? Lift and door sizes.",
+    },
   ],
   related: ["/home-shifting-services", "/packing-and-unpacking-services", "/bike-transport-services", "/warehouse-and-storage"],
   updated: "2026-12-01",

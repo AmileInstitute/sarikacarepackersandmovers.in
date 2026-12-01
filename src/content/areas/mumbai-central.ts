@@ -352,6 +352,41 @@ export const mumbaiCentral: AreaPageContent = {
       anchor: "Mahim homes moving with plants and pets",
       text: "Pets, potted plants and fish tanks.",
     },
+    {
+      slug: "/packers-and-movers-in-bandra",
+      anchor: "Bandra shifting with wardrobes refitted the same day",
+      text: "Carpentry and hill lanes.",
+    },
+    {
+      slug: "/packers-and-movers-in-khar-road",
+      anchor: "Khar unpacking after a long move",
+      text: "Same-day unpacking.",
+    },
+    {
+      slug: "/packers-and-movers-in-santacruz",
+      anchor: "Santacruz car and home to another city",
+      text: "Car and bike with the household.",
+    },
+    {
+      slug: "/packers-and-movers-in-vile-parle",
+      anchor: "Shared-truck savings for Vile Parle moves",
+      text: "Budget moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-andheri",
+      anchor: "Andheri moves quoted on WhatsApp",
+      text: "Video surveys and two-day moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-borivali",
+      anchor: "Borivali East moves along the National Park",
+      text: "Mira Road, Vasai and Virar.",
+    },
+    {
+      slug: "/packers-and-movers-in-kandivali",
+      anchor: "Kandivali home shifting with proper foam and film",
+      text: "Packing material explained.",
+    },
   ],
   related: ["/full-truck-load-transport", "/part-load-transport", "/home-shifting-services", "/car-transport-services"],
   updated: "2026-12-01",

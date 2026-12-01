@@ -311,6 +311,36 @@ export const grantRoad: AreaPageContent = {
       anchor: "Aquarium and plant moves in Mahim",
       text: "Pets, potted plants and fish tanks.",
     },
+    {
+      slug: "/packers-and-movers-in-bandra",
+      anchor: "Bandra modular furniture moves",
+      text: "Carpentry and hill lanes.",
+    },
+    {
+      slug: "/packers-and-movers-in-khar-road",
+      anchor: "Khar West shifting into rebuilt towers",
+      text: "Same-day unpacking.",
+    },
+    {
+      slug: "/packers-and-movers-in-santacruz",
+      anchor: "Two-wheeler packing for a Santacruz move",
+      text: "Car and bike with the household.",
+    },
+    {
+      slug: "/packers-and-movers-in-vile-parle",
+      anchor: "Vile Parle tempo moves for small homes",
+      text: "Budget moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-andheri",
+      anchor: "Weekend pack-and-move for Andheri families",
+      text: "Video surveys and two-day moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-malad",
+      anchor: "Malad moves with the school bag packed separately",
+      text: "Moving with children.",
+    },
   ],
   related: ["/home-shifting-services", "/packing-and-unpacking-services", "/tempo-service-in-mumbai", "/international-relocation-services"],
   updated: "2026-12-01",
