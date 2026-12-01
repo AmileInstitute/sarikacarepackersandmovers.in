@@ -213,7 +213,8 @@ export const csmt: AreaPageContent = {
         ],
       },
       after: [
-        "Moving into the area instead of out? The same notes apply in reverse. Families moving from Fort into the newer towers further up the Central line can read our guide to [packers and movers in Byculla for moves into new towers](/packers-and-movers-in-byculla), and anyone heading to the Lalbaug side will find festival-season timing on our page for [packers and movers in Chinchpokli and Lalbaug](/packers-and-movers-in-chinchpokli).",
+        "Moving into the area instead of out? The same notes apply in reverse. Families moving from Fort into the newer towers further up the Central line can read our guide to [packers and movers in Byculla for moves into new towers](/packers-and-movers-in-byculla), and anyone heading to the Lalbaug side will find festival-season timing on our page for [packers and movers in Chinchpokli and Lalbaug](/packers-and-movers-in-chinchpokli). Leaving an old Dongri building for redevelopment? See [transit-flat moves and storage around Sandhurst Road](/packers-and-movers-in-sandhurst-road).",
+        "Heading west instead? The Western line side has its own pages: [Churchgate packers and movers for sea-facing flats and fine art](/packers-and-movers-in-churchgate), [Marine Lines shifting when a joint family moves into two homes](/packers-and-movers-in-marine-lines), [Girgaon and Charni Road movers for wadi lanes and heavy safes](/packers-and-movers-in-charni-road), [Tardeo and Grant Road shifting with AC and fridge preparation](/packers-and-movers-in-grant-road) and [Mumbai Central packers for interstate moves by truck or rail](/packers-and-movers-in-mumbai-central).",
       ],
     },
   ],
@@ -270,7 +271,57 @@ export const csmt: AreaPageContent = {
       anchor: "Packers and movers in Chinchpokli and Lalbaug, planned around Ganeshotsav",
       text: "Festival-season road closures, mill-land towers and moves out to Thane or Navi Mumbai.",
     },
+    {
+      slug: "/packers-and-movers-in-churchgate",
+      anchor: "Packers and movers near Churchgate station for Oval and Marine Drive homes",
+      text: "Crated paintings, insured moves and lease handovers.",
+    },
+    {
+      slug: "/packers-and-movers-in-marine-lines",
+      anchor: "Packers and movers in Marine Lines for multi-drop family moves",
+      text: "Colour-coded splits and old pagdi buildings.",
+    },
+    {
+      slug: "/packers-and-movers-in-charni-road",
+      anchor: "Charni Road packers and movers for Opera House jewellery offices",
+      text: "Safes, coded cartons and after-hours moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-grant-road",
+      anchor: "Packers and movers in Tardeo for tall towers and appliance-heavy flats",
+      text: "Lift checks, AC removal and fridge rest times.",
+    },
+    {
+      slug: "/packers-and-movers-in-mumbai-central",
+      anchor: "Mumbai Central movers for transfers to Gujarat, Rajasthan and Delhi",
+      text: "Truck, shared truck or rail, and the interstate papers.",
+    },
+    {
+      slug: "/packers-and-movers-in-lower-parel",
+      anchor: "HR-ready relocation quotes in Lower Parel",
+      text: "Job transfers, GST invoices and mill-compound offices.",
+    },
+    {
+      slug: "/packers-and-movers-in-prabhadevi",
+      anchor: "Packers in Prabhadevi for marble consoles and big sofas",
+      text: "Glass, marble, chandeliers and temple-day planning.",
+    },
+    {
+      slug: "/packers-and-movers-in-dadar",
+      anchor: "Tempo moves for 1 RK homes in Dadar",
+      text: "Loading hours, crowd days and 1 RK tempo moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-matunga",
+      anchor: "Movers in Matunga for veenas, records and book walls",
+      text: "Parents' moves, downsizing and book collections.",
+    },
+    {
+      slug: "/packers-and-movers-in-mahim",
+      anchor: "Mahim shifting for homes with pets",
+      text: "Pets, potted plants and fish tanks.",
+    },
   ],
   related: ["/home-shifting-services", "/office-relocation-services", "/packing-and-unpacking-services", "/car-transport-services"],
-  updated: "2026-11-30",
+  updated: "2026-12-01",
 };

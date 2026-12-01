@@ -203,6 +203,7 @@ export const sandhurstRoad: AreaPageContent = {
       },
       after: [
         "Moving within South Mumbai to an older building instead? Read our notes on [movers and packers near CST station for Fort flats and offices](/packers-and-movers-in-csmt), or, for the Lalbaug side, [Chinchpokli packers and movers for mill-land tower moves](/packers-and-movers-in-chinchpokli).",
+        "Or towards the sea side: [packers and movers in Cuffe Parade and Churchgate for leased flats](/packers-and-movers-in-churchgate), [two-address moves from Marine Lines for growing families](/packers-and-movers-in-marine-lines), [Khetwadi and Girgaon house shifting by shuttle vehicle](/packers-and-movers-in-charni-road), [Nana Chowk and Grant Road movers for appliances and towers](/packers-and-movers-in-grant-road) and [interstate packers and movers from Mumbai Central](/packers-and-movers-in-mumbai-central).",
       ],
     },
   ],
@@ -260,10 +261,60 @@ export const sandhurstRoad: AreaPageContent = {
     },
     {
       slug: "/packers-and-movers-in-chinchpokli",
-      anchor: "Chinchpokli packers and movers for mill-land tower moves",
+      anchor: "Packers and movers in Chinchpokli for mill-land towers and festival dates",
       text: "Two stations north. Ganeshotsav timing, Lalbaug crowds and moves out to the suburbs.",
+    },
+    {
+      slug: "/packers-and-movers-in-churchgate",
+      anchor: "Churchgate shifting for company-leased apartments",
+      text: "Handover photos and red-tagged landlord furniture.",
+    },
+    {
+      slug: "/packers-and-movers-in-marine-lines",
+      anchor: "Marine Lines movers for families splitting into two flats",
+      text: "Colour labels and two drops on one truck.",
+    },
+    {
+      slug: "/packers-and-movers-in-charni-road",
+      anchor: "Thakurdwar and Charni Road movers for the devghar and heirlooms",
+      text: "Shrine packing, safes and narrow lanes.",
+    },
+    {
+      slug: "/packers-and-movers-in-grant-road",
+      anchor: "Gamdevi and Grant Road packers and movers for older buildings",
+      text: "Fridges down the stairs and AC wiring checks.",
+    },
+    {
+      slug: "/packers-and-movers-in-mumbai-central",
+      anchor: "Packers and movers from Mumbai Central to north India",
+      text: "Long-trip packing and the papers for state borders.",
+    },
+    {
+      slug: "/packers-and-movers-in-lower-parel",
+      anchor: "Lower Parel job-transfer shifting with a GST bill",
+      text: "Job transfers, GST invoices and mill-compound offices.",
+    },
+    {
+      slug: "/packers-and-movers-in-prabhadevi",
+      anchor: "Worli Sea Face and Prabhadevi tower moves",
+      text: "Glass, marble, chandeliers and temple-day planning.",
+    },
+    {
+      slug: "/packers-and-movers-in-dadar",
+      anchor: "Night and dawn shifting in crowded Dadar",
+      text: "Loading hours, crowd days and 1 RK tempo moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-matunga",
+      anchor: "Matunga movers for old buildings without lifts",
+      text: "Parents' moves, downsizing and book collections.",
+    },
+    {
+      slug: "/packers-and-movers-in-mahim",
+      anchor: "Mahim Causeway house shifting with animals at home",
+      text: "Pets, potted plants and fish tanks.",
     },
   ],
   related: ["/warehouse-and-storage", "/home-shifting-services", "/packing-and-unpacking-services", "/tempo-service-in-mumbai"],
-  updated: "2026-11-30",
+  updated: "2026-12-01",
 };

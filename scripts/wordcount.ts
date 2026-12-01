@@ -15,5 +15,10 @@ const walk = (v: unknown, prose = false): number => {
 };
 for (const dir of dirs) for (const f of readdirSync(dir).filter((f) => f.endsWith(".ts") && !["types.ts", "rich.ts", "index.ts"].includes(f))) {
   const mod = await import(new URL(f, dir).href);
-  for (const v of Object.values(mod)) if (v && typeof v === "object" && "sections" in (v as object)) console.log(f.padEnd(28), "total", walk(v), " prose", walk(v, true));
+  for (const v of Object.values(mod))
+    if (v && typeof v === "object" && "sections" in (v as object)) {
+      // "main" = prose without the Nearby block, which grows with every new area page.
+      const nearby = "nearby" in (v as object) ? walk((v as { nearby: unknown }).nearby, true) : 0;
+      console.log(f.padEnd(28), "total", walk(v), " prose", walk(v, true), " main", walk(v, true) - nearby);
+    }
 }

@@ -29,7 +29,8 @@
 | Blog (index + 1 post) | 2 | 0 | 2 |
 | Legal | 4 | 4 | 0 |
 | **Total (Neha parity)** | **60** | **18** | **29 (+13 on hold)** |
-| Client location pages (§5.3A, Neha से बाहर) | 3 अभी तक | 3 (Masjid Bunder, Sandhurst Road, Chinchpokli) | client और list भेजेगा |
+| Client location pages (§5.3A, Neha से बाहर) | 3 | 3 (Masjid Bunder, Sandhurst Road, Chinchpokli) | 0 |
+| Client location list (§5.3B, 2026-12-01) | 47 नए (11 Neha §5.3 rows वाले ही pages हैं) | 10 (B1 – B10: Churchgate → Mumbai Central, फिर Prabhadevi, Lower Parel, Matunga, Dadar, Mahim) | 37 (अगला batch B11 – B15 से, ~800 words format) |
 | Extra gap pages (section 6, optional) | 1 service (International Relocation), Gallery, 11 routes, 15+ areas, 12+ blogs | 2 (International, Gallery) | TBD |
 
 ---
@@ -132,7 +133,10 @@ Columns: **Primary KW** = title/H1 का main target। **Secondary KW** = meta
 Client ने (WhatsApp screenshot, 2026-11-30) बताया: **route pages ("Mumbai to X") नहीं चाहिए, सिर्फ़ simple location pages चाहिए।** पहला batch Central line के 5 stations (CSMT → Masjid → Sandhurst Road → Byculla → Chinchpokli) है; client बाकी locations बाद में भेजेगा। हर नया location page इसी तरीके से बनेगा।
 
 **Location page rules (हर नए area page पर):**
-- **Words:** 1,800 – 2,000 "prose" words (FAQ + nearby cards समेत, tables/charts के बाहर)। गिनो: `node --experimental-strip-types --no-warnings --import ./scripts/ts-resolve.mjs scripts/wordcount.ts` (services + areas दोनों गिनता है)।
+- **Words:** 1,800 – 2,000 **"main"** words (FAQ समेत; tables/charts और "Packers and Movers Near X" block के बाहर)। गिनो: `node --experimental-strip-types --no-warnings --import ./scripts/ts-resolve.mjs scripts/wordcount.ts` (services + areas दोनों; columns: total, prose, main)। 2026-12-01 से "main" गिनते हैं क्योंकि Nearby block हर नए page के साथ बढ़ता है (पहले batch में "prose" में nearby शामिल था)।
+- **Uniqueness + links check (2026-12-01):** हर batch के बाद 5-word shingle overlap, हर page से बाकी हर area page का body + nearby link, और duplicate anchors check करो (script दोबारा लिखना पड़े तो: areaPages से text निकालो, nearby skip करो, pairwise overlap; anchors `[text](/packers-and-movers-in-…)` + `nearby[].anchor`)। दूसरे batch तक max overlap 4.4%।
+- **Short format (2026-12-01, client: "next 5 aur banao 800 words me"):** B6 से pages ~800 "main" words के हैं (790 – 870): 3 – 4 sections, 1 table और/या 1 chart या steps, **6 FAQs** (40 – 60 words)। बाकी rules (angle, uniqueness, schema, long-tail anchors) वही। पुराने 10 pages 1,800+ के ही रहेंगे जब तक client न बोले।
+- **Scaling note / linking (2026-12-01 से बदला):** 15 pages पर "हर page body में बाकी सबको link करे" छोड़ दिया (800 words में 14 body links spam लगते)। अब: **Nearby cards में हर page बाकी सारे area pages को** (site-wide unique anchors), और **body में सिर्फ़ 2 – 3 पास वाले pages**। 25 – 30 pages के बाद Nearby cards भी "same line के ±5 stations + zone hub" में बदलने हैं (client / SEO decision)।
 - **Uniqueness:** हर area page बाकी area pages से कम से कम 80% unique (5-word shingles से check किया: पहले batch में max 3.5% overlap)। हर page का अपना **angle**, अपना H2 order, अपनी tables/charts; सिर्फ़ नाम बदलकर copy नहीं।
 - **Snippet answers:** "In short" box और हर FAQ answer 40 – 60 words में सीधा जवाब। FAQ 7 – 8, local queries पर (spelling variants भी: "Masjid Bandra", "Chinchpokhli")।
 - **Internal linking:** हर page बाकी सारे area pages को कम से कम 2 बार link करता है (body में 1 contextual link + नीचे "Packers and Movers Near X" card), हर बार **अलग long-tail anchor** ("packers and movers in Byculla for society tower move-ins", कभी bare "Byculla" या "click here" नहीं)। Service pages को भी long-tail anchors से link करो। Route pages का link नहीं।
@@ -147,6 +151,68 @@ Client ने (WhatsApp screenshot, 2026-11-30) बताया: **route pages (
 | A3 | Sandhurst Road | packers and movers in sandhurst road | redevelopment / transit-flat moves + storage, Dongri old buildings & lofts, Chor Bazaar single items | dongri, bhendi bazaar, umarkhadi, redevelopment shifting, transit flat shifting | `/packers-and-movers-in-sandhurst-road` | ✅ 2026-11-30 (1,812 words) |
 | A4 | Byculla | packers and movers in byculla | chawl → tower moves, society move-in rules, moving elderly parents, Mazgaon heavy furniture | byculla east/west, mazgaon, agripada, society shifting rules, home shifting in byculla | `/packers-and-movers-in-byculla` | ✅ 2026-11-30 (1,850 words) |
 | A5 | Chinchpokli (client ने "Chinchpokhli" लिखा) | packers and movers in chinchpokli | Ganeshotsav / month-by-month moving calendar, monsoon moves, mill chawls, moves to Thane / Navi Mumbai / Kalyan | chinchpokhli, lalbaug, kalachowki, best time to shift, chinchpokli to thane | `/packers-and-movers-in-chinchpokli` | ✅ 2026-11-30 (1,815 words) |
+
+### 5.3B Client की location list: future pages (2026-12-01)
+
+Client ने 2026-12-01 को 3 screenshots भेजे ("Service By Locations" list)। **अभी सिर्फ़ list save की है, कोई page नहीं बना।** हर page §5.3A के rules से बनेगा (1,800 – 2,000 words, हर page का अपना angle, ≥ 80% unique, long-tail internal links, वही schema)।
+
+**पहले से बने (2026-11-30, §5.3A):** ✅ CSMT `/packers-and-movers-in-csmt` · ✅ Masjid Bunder `/packers-and-movers-in-masjid-bunder` · ✅ Sandhurst Road `/packers-and-movers-in-sandhurst-road` · ✅ Byculla `/packers-and-movers-in-byculla` · ✅ Chinchpokli `/packers-and-movers-in-chinchpokli`। इनको दोबारा नहीं बनाना।
+
+**ध्यान:**
+- Screenshots में Borivali और Chinchpokhli के बीच का हिस्सा नहीं आया। उस बीच और locations हो सकती हैं (जैसे CSMT, Masjid, Sandhurst Road, Byculla, जो बन चुके हैं); client से बाकी list माँगनी है।
+- **Neha overlap** column = यही page §5.3 की Neha table में भी है। वो एक ही page है, दो बार नहीं बनाना। बनने पर दोनों rows में ✅ करना।
+- Client की spelling अलग थी: "Santracruz" → Santacruz, "Cottan Green" → Cotton Green, "Chinchpokhli" → Chinchpokli, "Seawood" → Seawoods। Variants FAQ / secondary KW में डालने हैं।
+- Mansarovar और Khandeshwar Neha की Kamothe page (#33) के sub-localities हैं; client ने इन्हें अलग pages माँगा है, Kamothe client की list में नहीं है।
+
+| # | Location | Line / zone | Primary KW | Neha overlap | Proposed URL | Status |
+|---|---|---|---|---|---|---|
+| B1 | Churchgate | Western | packers and movers in churchgate | — | `/packers-and-movers-in-churchgate` | ✅ 2026-12-01 (1,866 words; angle: art/antiques crating, photo inventory + insurance, leased-flat handover) |
+| B2 | Marine Lines | Western | packers and movers in marine lines | — | `/packers-and-movers-in-marine-lines` | ✅ 2026-12-01 (1,892 words; angle: joint family split into 2 – 3 addresses, colour labels, pagdi buildings, furnished rentals) |
+| B3 | Charni Road | Western | packers and movers in charni road | — | `/packers-and-movers-in-charni-road` | ✅ 2026-12-01 (1,804 words; angle: Girgaon wadi shuttle loading, safes by weight, Opera House jewellery offices, devghar) |
+| B4 | Grant Road | Western | packers and movers in grant road | — | `/packers-and-movers-in-grant-road` | ✅ 2026-12-01 (1,821 words; angle: fridge/AC/washing machine/TV prep, Tardeo tower lifts, Lamington Road shops) |
+| B5 | Mumbai Central | Western | packers and movers in mumbai central | — | `/packers-and-movers-in-mumbai-central` | ✅ 2026-12-01 (1,809 words; angle: out-of-state, full truck vs part load vs rail, long-haul packing, papers) |
+| B6 | Prabhadevi | Western | packers and movers in prabhadevi | — | `/packers-and-movers-in-prabhadevi` | ✅ 2026-12-01 (short, 791 words; angle: glass/marble tops, chandeliers, designer sofas in sea-facing towers, Tuesday Siddhivinayak crowd) |
+| B7 | Lower Parel | Western | packers and movers in lower parel | — | `/packers-and-movers-in-lower-parel` | ✅ 2026-12-01 (short, 818 words; angle: company-paid job transfers, itemised GST invoice, weekend moves, mill-compound offices) |
+| B8 | Matunga | Western / Central | packers and movers in matunga | — | `/packers-and-movers-in-matunga` | ✅ 2026-12-01 (short, 829 words; angle: elderly parents' moves, downsizing a 3 BHK, books and instruments) |
+| B9 | Dadar | Western / Central | packers and movers in dadar | — | `/packers-and-movers-in-dadar` | ✅ 2026-12-01 (short, 867 words; angle: loading hours around markets/station, crowd days (6 Dec, Shivaji Park), 1 RK / PG tempo moves) |
+| B10 | Mahim | Western | packers and movers in mahim | — | `/packers-and-movers-in-mahim` | ✅ 2026-12-01 (short, 871 words; angle: pets, potted plants, aquariums, short moves to Bandra) |
+| B11 | Bandra | Western | packers and movers in bandra | #18 | `/packers-and-movers-in-bandra` | ⬜ |
+| B12 | Khar Road | Western | packers and movers in khar | — | `/packers-and-movers-in-khar-road` | ⬜ |
+| B13 | Santacruz | Western | packers and movers in santacruz | #19 | `/packers-and-movers-in-santacruz` | ⬜ |
+| B14 | Vile Parle | Western | packers and movers in vile parle | — | `/packers-and-movers-in-vile-parle` | ⬜ |
+| B15 | Andheri | Western | packers and movers in andheri | #17 | `/packers-and-movers-in-andheri` | ⬜ |
+| B16 | Goregaon | Western | packers and movers in goregaon | #21 | `/packers-and-movers-in-goregaon` | ⬜ |
+| B17 | Malad | Western | packers and movers in malad | §6B gap list | `/packers-and-movers-in-malad` | ⬜ |
+| B18 | Kandivali | Western | packers and movers in kandivali | §6B gap list | `/packers-and-movers-in-kandivali` | ⬜ |
+| B19 | Borivali | Western | packers and movers in borivali | §6B gap list | `/packers-and-movers-in-borivali` | ⬜ |
+| B20 | Currey Road | Central | packers and movers in currey road | — | `/packers-and-movers-in-currey-road` | ⬜ |
+| B21 | GTB Nagar | Harbour | packers and movers in gtb nagar | — | `/packers-and-movers-in-gtb-nagar` | ⬜ |
+| B22 | Cotton Green | Harbour | packers and movers in cotton green | — | `/packers-and-movers-in-cotton-green` | ⬜ |
+| B23 | Kings Circle | Harbour | packers and movers in kings circle | — | `/packers-and-movers-in-kings-circle` | ⬜ |
+| B24 | Sion | Central | packers and movers in sion | — | `/packers-and-movers-in-sion` | ⬜ |
+| B25 | Kurla | Central / Harbour | packers and movers in kurla | §6B gap list | `/packers-and-movers-in-kurla` | ⬜ |
+| B26 | Vidyavihar | Central | packers and movers in vidyavihar | — | `/packers-and-movers-in-vidyavihar` | ⬜ |
+| B27 | Ghatkopar | Central | packers and movers in ghatkopar | §6B gap list | `/packers-and-movers-in-ghatkopar` | ⬜ |
+| B28 | Vikhroli | Central | packers and movers in vikhroli | — | `/packers-and-movers-in-vikhroli` | ⬜ |
+| B29 | Kanjur Marg | Central | packers and movers in kanjurmarg | — | `/packers-and-movers-in-kanjurmarg` | ⬜ |
+| B30 | Bhandup | Central | packers and movers in bhandup | #23 | `/packers-and-movers-in-bhandup` | ⬜ |
+| B31 | Nahur | Central | packers and movers in nahur | — | `/packers-and-movers-in-nahur` | ⬜ |
+| B32 | Mulund | Central | packers and movers in mulund | §6B gap list | `/packers-and-movers-in-mulund` | ⬜ |
+| B33 | Thane | Central / Thane | packers and movers in thane | #36 | `/packers-and-movers-in-thane` | ⬜ |
+| B34 | Chembur | Harbour | packers and movers in chembur | #22 | `/packers-and-movers-in-chembur` | ⬜ |
+| B35 | Govandi | Harbour | packers and movers in govandi | — | `/packers-and-movers-in-govandi` | ⬜ |
+| B36 | Mankhurd | Harbour | packers and movers in mankhurd | — | `/packers-and-movers-in-mankhurd` | ⬜ |
+| B37 | Vashi | Navi Mumbai | packers and movers in vashi | §6B gap list | `/packers-and-movers-in-vashi` | ⬜ |
+| B38 | Jui Nagar | Navi Mumbai | packers and movers in juinagar | — | `/packers-and-movers-in-juinagar` | ⬜ |
+| B39 | Nerul | Navi Mumbai | packers and movers in nerul | #30 | `/packers-and-movers-in-nerul` | ⬜ |
+| B40 | CBD Belapur | Navi Mumbai | packers and movers in cbd belapur | #31 | `/packers-and-movers-in-belapur` | ⬜ |
+| B41 | Kharghar | Navi Mumbai | packers and movers in kharghar | #32 | `/packers-and-movers-in-kharghar` | ⬜ |
+| B42 | Seawoods (client: "Seawood") | Navi Mumbai | packers and movers in seawoods | Neha की Nerul page में sub-locality | `/packers-and-movers-in-seawoods` | ⬜ |
+| B43 | Mansarovar | Navi Mumbai | packers and movers in mansarovar | Neha Kamothe (#33) में sub-locality | `/packers-and-movers-in-mansarovar` | ⬜ |
+| B44 | Khandeshwar | Navi Mumbai | packers and movers in khandeshwar | Neha Kamothe (#33) में sub-locality | `/packers-and-movers-in-khandeshwar` | ⬜ |
+| B45 | Panvel | Navi Mumbai | packers and movers in panvel | #34 | `/packers-and-movers-in-panvel` | ⬜ |
+| B46 | Karjat | Raigad (Central line) | packers and movers in karjat | — | `/packers-and-movers-in-karjat` | ⬜ |
+| B47 | Khopoli | Raigad (Central line) | packers and movers in khopoli | — | `/packers-and-movers-in-khopoli` | ⬜ |
 
 ### 5.4 Intercity: hub + 12 routes (13)
 
@@ -247,6 +313,7 @@ Client ने (WhatsApp screenshot, 2026-11-30) बताया: **route pages (
 - [ ] Email (अभी site पर कोई email नहीं दिखाया), GST number, team size, social profile links (`site.socials` में URL डालते ही home + footer पर icon दिखेगा; तब तक icons hidden हैं)
 - [ ] Legal pages के numbers (`src/content/legal.ts` → `policy`): quote validity 15 दिन, damage report 48 घंटे, reschedule notice 48 घंटे, full refund 72 घंटे पहले, 24–72 घंटे में 25% कटौती, refund 7 working days, storage notice 7 दिन, enquiry data 12 महीने। ये defaults हैं, Sarika से confirm करवाने हैं।
 - [ ] **Service pages के numbers / claims (2026-11-30, सब indicative लिखे हैं):** हर service page का price table (car / bike route rates, office per workstation, packing-only, storage per month, part load ₹/kg + minimum, FTL per km), transit days, booking notice chart, cost-split charts। Claims जो confirm करने हैं: storage (minimum ~1 हफ़्ता, 1–2 दिन notice पर access, insurance on request, facility visit, pallets/racks), office (confidential files के लिए अलग locked vehicle, Monday support crew), tempo (loader per person, waiting per hour, mini tempo/pickup open body + tarpaulin, own fleet, payment after delivery, GST bill), car (SUV +10–20%, car closed truck में household के साथ, authority letter से handover, WhatsApp पर condition photos), bike (premium bike crating, multiple bikes पर कम rate, ramp वाली pickup), FTL (FASTag, tolls at actual, GST invoice, storage near office), international (sea + air दोनों, video/in-person survey, wooden crating, split air/sea shipment)।
+- [ ] **Location pages batch 2 (2026-12-01) के numbers / claims, सब indicative:** crating per piece (painting ₹800 – ₹3,500, mirror ₹1,500 – ₹4,000, marble ₹2,000 – ₹6,000), extra drop on same truck ₹1,500 – ₹4,000 और split-move bands (Marine Lines), shuttle loading ₹1,500 – ₹3,500 (2 BHK), safe moving by weight (₹2,500 से ₹18,000, + ₹500 – ₹1,500 per floor), AC remove + refit via technician ₹1,200 – ₹2,500 per unit, single appliance by tempo ₹1,500 – ₹3,000, short-stay moves ₹2,500 – ₹9,000। Claims: rope lowering (client के gallery video में है), technician arrange करना, transit insurance, photo inventory on WhatsApp, rail parcel की सलाह।
 - [ ] Service area: Neha वाले 25 areas ही, या अलग / ज़्यादा?
 - [ ] Real photos (crew, truck, packing), real customer reviews, price bands
 - [ ] Brand tone final: suggested direction section 8 में है
@@ -295,6 +362,12 @@ Client ने (WhatsApp screenshot, 2026-11-30) बताया: **route pages (
 - **Run:** `npm run dev` (preview config `.claude/launch.json` में है), `npm run build`। **ध्यान:** इस drive पर dev server कभी-कभी `globals.css` के edits नहीं उठाता (पुरानी CSS serve करता रहता है); CSS बदलकर फर्क न दिखे तो dev server restart करो।
 
 ## 10. Change log
+
+- **2026-12-01 (4):** **Location pages batch 3 बने (§5.3B B6 – B10), client के कहने पर ~800 words format में:** Prabhadevi (791), Lower Parel (818), Matunga (829), Dadar (867), Mahim (871 main words), हर page पर 6 FAQs (40 – 60 words), 1 – 2 tables / chart / steps, वही schema। Angles rows में लिखे हैं। Routes `src/app/packers-and-movers-in-{prabhadevi,lower-parel,matunga,dadar,mahim}`, registry + home `areaZones` में 5 नए chips। **Linking बदला (§5.3A scaling note):** हर नए page पर 14 Nearby cards (बाकी सारे area pages), body में 2 – 3 पास वाले pages; पुराने 10 pages में 5 नए Nearby cards (body में नहीं)। 120 नए anchors, site-wide कोई duplicate नहीं। Uniqueness: 15 pages में max overlap 4.6%। Checks: lint + build pass (41 static routes), local prod पर 5 pages 200 + full JSON-LD, 36 internal link targets सब 200, home / sitemap / llms.txt में नए pages, 375px पर no horizontal scroll। Hero photos अभी भी दूसरे pages वाले placeholders। Prices वही standard bands जो बाकी area pages पर हैं (1 RK ₹4,000 – 7,000, 2 BHK ₹9,000 – 15,000 वगैरह); कोई नया price नहीं जोड़ा। Mahim title छोटा किया (≤ 60 chars)।
+
+- **2026-12-01 (3):** **Location pages batch 2 बने (§5.3B B1 – B5):** Churchgate, Marine Lines, Charni Road, Grant Road, Mumbai Central। पहले batch जैसा ही template / rules: 1,804 – 1,892 main words, 7 – 8 FAQs (40 – 60 words), 2 – 3 tables + 1 chart, हर page का अलग angle (row में लिखा है), schema WebPage + Place + Service + MovingCompany + BreadcrumbList + FAQPage। Mumbai Central page route page नहीं है (client ने मना किया था): सिर्फ़ truck / part load / rail comparison, कोई per-city section नहीं; rates FTL और part-load pages से match। **Linking:** अब 10 area pages हैं, हर page बाकी 9 को body में 1 बार + Nearby cards में (9 cards) अलग long-tail anchors से link करता है; पुराने 5 pages में 5 नए cards + 1 body paragraph जोड़ा, उनका `updated` 2026-12-01। पहले batch की 4 पुरानी गलतियाँ भी fix कीं: CSMT body में Sandhurst Road का link नहीं था, और 3 pages पर nearby anchor body anchor जैसा ही था। Home `areaZones` (Mumbai) में 5 नए chips। `AreaPage` का Nearby intro अब "Central line" नहीं बोलता (Western line pages के लिए गलत था)। `scripts/wordcount.ts` में "main" column (nearby के बिना)। Uniqueness: 10 pages में max 5-word overlap 4.4%। Checks: lint pass, production build pass (सब 10 area pages static), local prod server पर सारे 10 pages 200, 29 internal link targets सब 200, sitemap / llms.txt / home में नए pages, 375px पर कोई horizontal scroll नहीं। Hero photos अभी भी Unsplash placeholders (दूसरे pages वाली ही), असली photos आने पर बदलनी हैं। Numbers client से confirm करने हैं: §7।
+
+- **2026-12-01 (2):** Client की "Service By Locations" list (3 screenshots) §5.3B में save की: 47 नए location pages (Western: Churchgate → Borivali, Central / Harbour: Currey Road → Thane, Navi Mumbai: Chembur → Panvel, और Karjat, Khopoli), सब ⬜। **कोई page नहीं बना।** पहले से बने 5 (CSMT, Masjid Bunder, Sandhurst Road, Byculla, Chinchpokli) §5.3B के ऊपर ✅ लिखे हैं। 11 pages Neha की §5.3 table वाले ही हैं (overlap column)। Screenshots में Borivali और Chinchpokhli के बीच का हिस्सा missing है, client से पूछना है।
 
 - **2026-12-01:** **Gallery पर client के 3 असली videos लगे** (WhatsApp से मिले): (1) lobby में numbered packed furniture (0:24, Home shifting), (2) पूरा flat packed, truck का इंतज़ार (1:33, Packing), (3) rope से ऊपर की floor पर सामान चढ़ाना (0:30, Loading; video में client का अपना burned-in caption "Rassi Se Saman Chadhana" है)। Videos `public/videos/` में H.264 MP4 + faststart (22.5 MB से 11.5 MB), poster frames `src/content/gallery/video-*.webp`। Photo wall के नीचे नया section "Filmed on the Job by Our Crew" (`GalleryVideos.tsx`): poster + play button, tap करने पर ही `<video>` load होता है (page के साथ कोई video byte नहीं आता), एक बार में एक ही video चलता है; phone पर swipe row, 768px से 3 columns। "Send photos" invite अब videos के नीचे (photos या clips)। Hero chip: "2 photos | 3 videos"। Title / description / intro में videos जोड़े, `gallery.updated` 2026-12-01। Schema: हर video का `VideoObject` (duration, uploadDate, thumbnail, contentUrl) `ImageGallery` में; sitemap में `<video:video>` entries (`LivePage.videos`); llms-full.txt में Videos section। **नया video जोड़ना:** `src/content/gallery/index.ts` के ऊपर steps लिखे हैं। **Client से पूछना:** video 2 (flat) की audio काफ़ी loud है, शायद गाना है; copyrighted गाना हो तो mute करके लगाना है। 375 / 768 / desktop पर check किया (no horizontal scroll), तीनों videos चलते हैं, lint + types pass।
 

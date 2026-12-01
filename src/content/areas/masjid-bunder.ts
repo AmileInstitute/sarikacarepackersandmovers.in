@@ -219,6 +219,7 @@ export const masjidBunder: AreaPageContent = {
       },
       after: [
         "Families from the area who are moving into a newer building nearby often end up a few stations up the line. Our guides to [packers and movers in Byculla for society tower move-ins](/packers-and-movers-in-byculla) and [home shifting in Sandhurst Road for redevelopment and transit moves](/packers-and-movers-in-sandhurst-road) cover those moves.",
+        "Shifting towards the Western line? See [Churchgate home shifting with photo inventory and insurance](/packers-and-movers-in-churchgate), [Kalbadevi packers and movers for splitting one home into two](/packers-and-movers-in-marine-lines), [Opera House and Girgaon packers for safes and coded cartons](/packers-and-movers-in-charni-road), [Lamington Road and Grant Road movers for electronics stock](/packers-and-movers-in-grant-road) and [Bellasis Road and Mumbai Central movers for shifting to another state](/packers-and-movers-in-mumbai-central).",
       ],
     },
   ],
@@ -266,7 +267,7 @@ export const masjidBunder: AreaPageContent = {
     },
     {
       slug: "/packers-and-movers-in-sandhurst-road",
-      anchor: "Home shifting in Sandhurst Road for redevelopment and transit moves",
+      anchor: "Sandhurst Road and Dongri movers for redevelopment and transit homes",
       text: "One station north. Dongri, Bhendi Bazaar and two-step moves through transit homes.",
     },
     {
@@ -279,7 +280,57 @@ export const masjidBunder: AreaPageContent = {
       anchor: "House shifting in Chinchpokli around the Ganeshotsav season",
       text: "Which months to avoid, mill-land towers and moves out to Thane and Navi Mumbai.",
     },
+    {
+      slug: "/packers-and-movers-in-churchgate",
+      anchor: "Marine Drive packers and movers for antiques and art collections",
+      text: "Crates, photos and insurance cover.",
+    },
+    {
+      slug: "/packers-and-movers-in-marine-lines",
+      anchor: "Chira Bazaar and Kalbadevi movers for pagdi flats",
+      text: "Sorting days, shared stairs and split moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-charni-road",
+      anchor: "Safe shifting and wadi-lane moves in Charni Road",
+      text: "Shuttle loading from Girgaon lanes.",
+    },
+    {
+      slug: "/packers-and-movers-in-grant-road",
+      anchor: "Lamington Road shop shifting and Grant Road home moves",
+      text: "Electronics stock and appliance preparation.",
+    },
+    {
+      slug: "/packers-and-movers-in-mumbai-central",
+      anchor: "Mumbai Central house shifting to other states",
+      text: "Comparing a full truck, a shared truck and rail.",
+    },
+    {
+      slug: "/packers-and-movers-in-lower-parel",
+      anchor: "Kamala Mills and Phoenix Mills office movers",
+      text: "Job transfers, GST invoices and mill-compound offices.",
+    },
+    {
+      slug: "/packers-and-movers-in-prabhadevi",
+      anchor: "Siddhivinayak-area movers for premium flats",
+      text: "Glass, marble, chandeliers and temple-day planning.",
+    },
+    {
+      slug: "/packers-and-movers-in-dadar",
+      anchor: "Movers near Shivaji Park and Hindmata",
+      text: "Loading hours, crowd days and 1 RK tempo moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-matunga",
+      anchor: "Matunga packers for families moving parents closer",
+      text: "Parents' moves, downsizing and book collections.",
+    },
+    {
+      slug: "/packers-and-movers-in-mahim",
+      anchor: "Plant and aquarium shifting in Mahim",
+      text: "Pets, potted plants and fish tanks.",
+    },
   ],
   related: ["/office-relocation-services", "/full-truck-load-transport", "/tempo-service-in-mumbai", "/warehouse-and-storage"],
-  updated: "2026-11-30",
+  updated: "2026-12-01",
 };

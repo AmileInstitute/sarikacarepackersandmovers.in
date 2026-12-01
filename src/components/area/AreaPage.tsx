@@ -80,8 +80,8 @@ function Nearby({ p }: { p: AreaPageContent }) {
             Packers and Movers Near {p.place.name}
           </h2>
           <p data-reveal style={{ ["--d" as string]: "120ms" }} className="mt-4 max-w-[46rem] text-[15px] leading-relaxed">
-            The same crew covers the stations either side of {p.place.name} on the Central line. Each page below
-            deals with the buildings, lanes and timings of that neighbourhood.
+            The same crew covers {p.place.name} and the neighbourhoods around it in South and central Mumbai.
+            Each page below deals with the buildings, lanes and timings of that neighbourhood.
           </p>
           <ul className="mt-8 grid gap-3 sm:grid-cols-2">
             {items.map((n, i) => (

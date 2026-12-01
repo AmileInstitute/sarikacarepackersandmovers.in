@@ -240,6 +240,7 @@ export const byculla: AreaPageContent = {
       },
       after: [
         "Coming from further south? Fort and the station side have their own building rules, covered on our page for [packers and movers in Mumbai CST, Fort and Ballard Estate](/packers-and-movers-in-csmt). For a family business with a shop in the market lanes as well as a home, see [packers and movers in Masjid Bunder for homes above shops](/packers-and-movers-in-masjid-bunder).",
+        "Further west, our pages on [Nariman Point and Churchgate packers for valuable collections](/packers-and-movers-in-churchgate), [Marine Lines movers for furnished rentals near the hospitals](/packers-and-movers-in-marine-lines), [Charni Road packers and movers for Girgaon's heritage lanes](/packers-and-movers-in-charni-road), [Grant Road movers for washing machines, TVs and computers](/packers-and-movers-in-grant-road) and [Mumbai Central packers and movers for long-distance moves](/packers-and-movers-in-mumbai-central) cover their own neighbourhoods.",
       ],
     },
   ],
@@ -288,7 +289,7 @@ export const byculla: AreaPageContent = {
     },
     {
       slug: "/packers-and-movers-in-masjid-bunder",
-      anchor: "Packers and movers in Masjid Bunder for homes above shops",
+      anchor: "Masjid Bunder movers for families living above their shops",
       text: "Market lanes, handcart relays and stock moves before the shutters open.",
     },
     {
@@ -296,7 +297,57 @@ export const byculla: AreaPageContent = {
       anchor: "Packers and movers in Mumbai CST, Fort and Ballard Estate",
       text: "Heritage buildings, cage lifts and office moves over a weekend.",
     },
+    {
+      slug: "/packers-and-movers-in-churchgate",
+      anchor: "Churchgate packers and movers for Art Deco flats on Marine Drive",
+      text: "Crated art and photo inventories.",
+    },
+    {
+      slug: "/packers-and-movers-in-marine-lines",
+      anchor: "Packers and movers in Marine Lines for short-stay hospital staff",
+      text: "Furnished flats and split family moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-charni-road",
+      anchor: "Girgaon movers for shuttle loading from narrow wadis",
+      text: "Lane-bound homes and heavy safes.",
+    },
+    {
+      slug: "/packers-and-movers-in-grant-road",
+      anchor: "AC, fridge and TV movers in Grant Road and Tardeo",
+      text: "Appliance preparation and tower lifts.",
+    },
+    {
+      slug: "/packers-and-movers-in-mumbai-central",
+      anchor: "Out-of-state packers and movers near Mumbai Central station",
+      text: "Full truck, shared truck or rail parcel.",
+    },
+    {
+      slug: "/packers-and-movers-in-lower-parel",
+      anchor: "Parel movers for new joiners and leaving employees",
+      text: "Job transfers, GST invoices and mill-compound offices.",
+    },
+    {
+      slug: "/packers-and-movers-in-prabhadevi",
+      anchor: "Prabhadevi shifting for glass dining tables",
+      text: "Glass, marble, chandeliers and temple-day planning.",
+    },
+    {
+      slug: "/packers-and-movers-in-dadar",
+      anchor: "Students' and paying guests' shifting in Dadar",
+      text: "Loading hours, crowd days and 1 RK tempo moves.",
+    },
+    {
+      slug: "/packers-and-movers-in-matunga",
+      anchor: "King's Circle and Hindu Colony family moves",
+      text: "Parents' moves, downsizing and book collections.",
+    },
+    {
+      slug: "/packers-and-movers-in-mahim",
+      anchor: "Mahim packers for balcony plants",
+      text: "Pets, potted plants and fish tanks.",
+    },
   ],
   related: ["/home-shifting-services", "/packing-and-unpacking-services", "/bike-transport-services", "/warehouse-and-storage"],
-  updated: "2026-11-30",
+  updated: "2026-12-01",
 };
