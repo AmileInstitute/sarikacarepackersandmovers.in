@@ -125,6 +125,7 @@ export const curreyRoad: AreaPageContent = {
     { slug: "/packers-and-movers-in-kings-circle", anchor: "Kings Circle moves with sewing machines and tuition desks", text: "Home businesses." },
     { slug: "/packers-and-movers-in-matunga", anchor: "Matunga flats packed for parents", text: "Parents' moves." },
     { slug: "/packers-and-movers-in-sandhurst-road", anchor: "Sandhurst Road redevelopment storage", text: "Transit flats and storage." },
+    { slug: "/packers-and-movers-in-vidyavihar", anchor: "Neelkanth Kingdom and Kirol Road shifting", text: "Townships and shared flats." },
   ],
   related: ["/home-shifting-services", "/packing-and-unpacking-services", "/warehouse-and-storage"],
   updated: "2026-12-01",

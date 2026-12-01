@@ -117,6 +117,7 @@ export const kurla: AreaPageContent = {
     },
   ],
   nearby: [
+    { slug: "/packers-and-movers-in-vidyavihar", anchor: "Vidyavihar shared-flat and hostel room moves", text: "Shared flats, hostels and townships." },
     { slug: "/packers-and-movers-in-sion", anchor: "Sion packers who can start tomorrow", text: "Urgent moves." },
     { slug: "/packers-and-movers-in-gtb-nagar", anchor: "Moving back into a redeveloped GTB Nagar tower", text: "Short moves without a truck." },
     { slug: "/packers-and-movers-in-kings-circle", anchor: "Home kitchen and catering equipment moves at Kings Circle", text: "Home businesses." },

@@ -238,6 +238,11 @@ export const santacruz: AreaPageContent = {
       anchor: "Kurla packers who carry ID",
       text: "Safe, checked moves.",
     },
+    {
+      slug: "/packers-and-movers-in-vidyavihar",
+      anchor: "Vidyavihar small-load and shared-flat movers",
+      text: "Shared flats and part loads.",
+    },
   ],
   related: ["/car-transport-services", "/bike-transport-services", "/home-shifting-services"],
   updated: "2026-12-01",

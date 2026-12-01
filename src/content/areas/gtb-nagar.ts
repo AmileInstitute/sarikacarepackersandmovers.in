@@ -118,6 +118,7 @@ export const gtbNagar: AreaPageContent = {
     { slug: "/packers-and-movers-in-sion", anchor: "Sion movers for emergency and last-minute moves", text: "Urgent moves." },
     { slug: "/packers-and-movers-in-kings-circle", anchor: "Gandhi Market area moves for home businesses", text: "Home businesses." },
     { slug: "/packers-and-movers-in-kurla", anchor: "Kurla West house shifting with a checked crew", text: "Safe, checked moves." },
+    { slug: "/packers-and-movers-in-vidyavihar", anchor: "Vidyavihar West gated-township shifting", text: "Shared flats and society rules." },
     { slug: "/packers-and-movers-in-cotton-green", anchor: "Kalachowki quarters shifting before handover", text: "Staff quarters." },
     { slug: "/packers-and-movers-in-matunga", anchor: "Matunga moves to a smaller flat", text: "Downsizing." },
     { slug: "/packers-and-movers-in-dadar", anchor: "Dadar shifting for students and single rooms", text: "Small moves." },

@@ -34,6 +34,7 @@ import { cottonGreen } from "./cotton-green";
 import { kingsCircle } from "./kings-circle";
 import { sion } from "./sion";
 import { kurla } from "./kurla";
+import { vidyavihar } from "./vidyavihar";
 import type { AreaPageContent } from "./types";
 
 export const areaPages: AreaPageContent[] = [
@@ -67,4 +68,5 @@ export const areaPages: AreaPageContent[] = [
   kingsCircle,
   sion,
   kurla,
+  vidyavihar,
 ];

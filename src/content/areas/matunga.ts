@@ -241,6 +241,11 @@ export const matunga: AreaPageContent = {
       anchor: "Kurla East shifting with numbered cartons",
       text: "Safe, checked moves.",
     },
+    {
+      slug: "/packers-and-movers-in-vidyavihar",
+      anchor: "Vidyavihar movers for students and shared flats",
+      text: "Shared flats and vacation storage.",
+    },
   ],
   related: ["/home-shifting-services", "/packing-and-unpacking-services", "/warehouse-and-storage"],
   updated: "2026-12-01",

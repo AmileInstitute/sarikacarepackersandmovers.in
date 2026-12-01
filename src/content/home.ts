@@ -156,6 +156,7 @@ export const areaZones = [
       ["Kandivali", "/packers-and-movers-in-kandivali"],
       ["Borivali", "/packers-and-movers-in-borivali"],
       ["Kurla", "/packers-and-movers-in-kurla"],
+      ["Vidyavihar", "/packers-and-movers-in-vidyavihar"],
       ["Sion", "/packers-and-movers-in-sion"],
       ["GTB Nagar", "/packers-and-movers-in-gtb-nagar"],
       ["Kings Circle", "/packers-and-movers-in-kings-circle"],

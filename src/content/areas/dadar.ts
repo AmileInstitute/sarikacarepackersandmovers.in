@@ -265,6 +265,11 @@ export const dadar: AreaPageContent = {
       anchor: "Cotton Green staff quarters shifting",
       text: "Staff and port quarters.",
     },
+    {
+      slug: "/packers-and-movers-in-vidyavihar",
+      anchor: "Kohinoor City and Vidyavihar society move-ins",
+      text: "Shared flats and gated societies.",
+    },
   ],
   related: ["/home-shifting-services", "/tempo-service-in-mumbai", "/packing-and-unpacking-services"],
   updated: "2026-12-01",

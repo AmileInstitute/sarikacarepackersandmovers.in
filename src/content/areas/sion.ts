@@ -128,6 +128,7 @@ export const sion: AreaPageContent = {
     { slug: "/packers-and-movers-in-gtb-nagar", anchor: "GTB Nagar packers charging by the hour", text: "Short moves without a truck." },
     { slug: "/packers-and-movers-in-kings-circle", anchor: "Tuition class and tailoring shop moves in Kings Circle", text: "Home businesses." },
     { slug: "/packers-and-movers-in-kurla", anchor: "Trusted packers and movers in Kurla East", text: "Safe, checked moves." },
+    { slug: "/packers-and-movers-in-vidyavihar", anchor: "Somaiya campus and Vidyavihar East student moves", text: "Shared flats and storage." },
     { slug: "/packers-and-movers-in-matunga", anchor: "Matunga parents' home set up room by room", text: "Parents' moves." },
     { slug: "/packers-and-movers-in-dadar", anchor: "Naigaon 1 RK shifting from Dadar", text: "Small moves." },
     { slug: "/packers-and-movers-in-mahim", anchor: "Mahim to Bandra short moves with pets", text: "Pets and plants." },

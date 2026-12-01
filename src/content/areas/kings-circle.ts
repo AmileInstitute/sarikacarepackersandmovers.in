@@ -120,6 +120,7 @@ export const kingsCircle: AreaPageContent = {
     { slug: "/packers-and-movers-in-sion", anchor: "Sion Fort and Pratiksha Nagar quick moves", text: "Urgent moves." },
     { slug: "/packers-and-movers-in-gtb-nagar", anchor: "GTB Nagar moves across the same compound", text: "Short moves without a truck." },
     { slug: "/packers-and-movers-in-kurla", anchor: "Kurla packers with sealed cartons and a valuables list", text: "Safe, checked moves." },
+    { slug: "/packers-and-movers-in-vidyavihar", anchor: "Rajawadi and Vidyavihar home and hostel moves", text: "Shared flats and part loads." },
     { slug: "/packers-and-movers-in-cotton-green", anchor: "Port quarters handover moves in Cotton Green", text: "Staff quarters." },
     { slug: "/packers-and-movers-in-dadar", anchor: "Hindmata and Dadar East house shifting", text: "Timing and small moves." },
     { slug: "/packers-and-movers-in-mahim", anchor: "Mahim moves with birds and balcony pots", text: "Pets and plants." },

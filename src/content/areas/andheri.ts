@@ -250,6 +250,11 @@ export const andheri: AreaPageContent = {
       anchor: "Kurla moves with an inventory signed twice",
       text: "Safe, checked moves.",
     },
+    {
+      slug: "/packers-and-movers-in-vidyavihar",
+      anchor: "Vidyavihar packers with vacation storage for students",
+      text: "Shared flats, hostels and storage.",
+    },
   ],
   related: ["/home-shifting-services", "/office-relocation-services", "/packing-and-unpacking-services"],
   updated: "2026-12-01",
