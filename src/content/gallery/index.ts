@@ -9,10 +9,21 @@
  *
  * Width, height and the blur placeholder come from the static import, so the
  * wall lays out without any layout shift whatever the photo's shape.
+ *
+ * To add a video:
+ * 1. Compress it to H.264 MP4 with the moov atom at the front (ffmpeg:
+ *    -c:v libx264 -crf 27 -preset slow -c:a aac -b:a 96k -movflags +faststart)
+ *    and save it in public/videos/ with a descriptive file name.
+ * 2. Save one good frame from it in this folder as video-<name>.webp (the
+ *    poster; same size as the video), import it below and add an entry to
+ *    `galleryVideos` (newest first). Bump `gallery.updated`.
  */
 import type { StaticImageData } from "next/image";
 import bikeWrapped from "./bike-wrapped-in-stretch-film.webp";
 import cruiserPacked from "./cruiser-bike-packed-for-transport.webp";
+import posterFlatPacked from "./video-flat-packed-ready-to-load.webp";
+import posterHoist from "./video-furniture-hoisted-by-rope.webp";
+import posterLobby from "./video-packed-furniture-numbered-in-lobby.webp";
 
 export type GalleryCategory = "Bike transport" | "Car transport" | "Home shifting" | "Office relocation" | "Packing" | "Loading";
 
@@ -28,17 +39,40 @@ export type GalleryPhoto = {
   service?: { label: string; href: string };
 };
 
+export type GalleryVideo = {
+  id: string;
+  /** Public path of the MP4 in public/videos/. */
+  src: string;
+  /** A frame from the video, same size as the video (gives the card its shape). */
+  poster: StaticImageData;
+  /** Length in whole seconds. */
+  duration: number;
+  /** Describes what the video shows, for search engines (VideoObject description). */
+  alt: string;
+  title: string;
+  caption: string;
+  category: GalleryCategory;
+  service?: { label: string; href: string };
+  /** Date the video went up on the site, YYYY-MM-DD. */
+  uploaded: string;
+};
+
 export const gallery = {
   slug: "/gallery",
-  metaTitle: "Gallery: Real Packing & Moving Photos | Sarika Care",
+  metaTitle: "Gallery: Packing & Moving Photos and Videos | Sarika Care",
   description:
-    "Photos from real Sarika Care jobs: bikes wrapped in foam, corrugated sheet and stretch film, ready for transport. No stock images. Call 80803 45301.",
-  eyebrow: "Photos from our jobs",
+    "Real photos and videos from Sarika Care jobs: a flat packed for loading, numbered furniture, a rope hoist and bikes wrapped for transport. Call 80803 45301.",
+  eyebrow: "Photos and videos from our jobs",
   h1: "Our Packing and Moving Gallery",
   intro:
-    "Every photo here was taken on a Sarika Care job, at the customer's gate or the loading point. No stock pictures, no staging. This is how your things leave with us.",
-  /** Last real content change (new photos, new copy). */
-  updated: "2026-11-30",
+    "Every photo and video here was shot on a Sarika Care job, at the customer's home, in the building lobby or at the loading point. No stock pictures, no staging. This is how your things leave with us.",
+  /** Last real content change (new photos, new videos, new copy). */
+  updated: "2026-12-01",
+  videos: {
+    eyebrow: "On video",
+    title: "Filmed on the Job by Our Crew",
+    intro: "Short clips our crew shot on the day of the move. Tap one to play it here, with sound.",
+  },
   layers: {
     eyebrow: "What you are looking at",
     title: "Four Layers on Every Bike We Move",
@@ -87,6 +121,53 @@ export const galleryPhotos: GalleryPhoto[] = [
     service: { label: "Bike transport", href: "/bike-transport-services" },
   },
 ];
+
+export const galleryVideos: GalleryVideo[] = [
+  {
+    id: "packed-furniture-numbered-in-lobby",
+    src: "/videos/packed-furniture-numbered-in-lobby.mp4",
+    poster: posterLobby,
+    duration: 24,
+    alt: "Crew member walks past furniture wrapped in white foam sheet and stretch film in a residential building lobby, each piece labelled by hand with its name and number",
+    title: "Packed furniture lined up in the lobby",
+    caption:
+      "A household brought down to the building lobby before loading. Every piece is in foam sheet and stretch film, and the label on the wrap says what it is (sofa, mandir), the job code and its own number, so each piece can be counted on and off the truck.",
+    category: "Home shifting",
+    service: { label: "Home shifting", href: "/home-shifting-services" },
+    uploaded: "2026-12-01",
+  },
+  {
+    id: "flat-packed-ready-to-load",
+    src: "/videos/flat-packed-ready-to-load.mp4",
+    poster: posterFlatPacked,
+    duration: 93,
+    alt: "Inside a flat, furniture wrapped in red and blue sheet and stretch film, soft items in blue quilted covers, bags and taped cartons stacked by the wall",
+    title: "A whole flat, packed and waiting for the truck",
+    caption:
+      "A walk through a flat just before loading. Wardrobe panels and appliances in coloured sheet and stretch film, soft items in quilted covers, cartons taped and stacked against the wall.",
+    category: "Packing",
+    service: { label: "Packing service", href: "/packing-and-unpacking-services" },
+    uploaded: "2026-12-01",
+  },
+  {
+    id: "furniture-hoisted-by-rope",
+    src: "/videos/furniture-hoisted-by-rope.mp4",
+    poster: posterHoist,
+    duration: 30,
+    alt: "A large padded piece of furniture tied with rope being pulled up the outside of a five-storey building, with crew on the roof and balconies guiding it",
+    title: "Hoisted by rope to an upper floor",
+    caption:
+      "When a piece will not go up the stairs or fit in the lift, it goes up the outside. It is padded and tied, pulled from the roof, and guided past each balcony by crew on the floors below. We only do this with the building's permission.",
+    category: "Loading",
+    service: { label: "Home shifting", href: "/home-shifting-services" },
+    uploaded: "2026-12-01",
+  },
+];
+
+/** "1:33" */
+export const formatDuration = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+/** "PT1M33S" (schema.org / ISO 8601) */
+export const isoDuration = (s: number) => `PT${s >= 60 ? `${Math.floor(s / 60)}M` : ""}${s % 60}S`;
 
 /** Categories that actually have photos, in the order they first appear. */
 export const galleryCategories = [...new Set(galleryPhotos.map((p) => p.category))];

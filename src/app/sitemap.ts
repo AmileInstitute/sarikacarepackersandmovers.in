@@ -11,5 +11,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: absoluteUrl(p.path),
     lastModified: p.updated,
     ...(p.images?.length ? { images: p.images } : {}),
+    ...(p.videos?.length ? { videos: p.videos } : {}),
   }));
 }

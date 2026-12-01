@@ -9,9 +9,10 @@
  *   trusting `<lastmod>` when it changes without real content changes.
  * - Dates are plain `YYYY-MM-DD` (IST calendar date of the change).
  */
+import type { MetadataRoute } from "next";
 import { areaPages } from "./areas";
 import { about, contact } from "./company";
-import { gallery, galleryPhotos } from "./gallery";
+import { gallery, galleryPhotos, galleryVideos } from "./gallery";
 import { lastUpdated, legalDocs } from "./legal";
 import { servicePages } from "./services";
 import { richToPlain } from "./services/rich";
@@ -31,6 +32,8 @@ export type LivePage = {
   updated: string;
   /** Optional absolute image URLs for the image sitemap (use real Sarika photos only). */
   images?: string[];
+  /** Optional video entries for the video sitemap (real Sarika videos only). */
+  videos?: MetadataRoute.Sitemap[number]["videos"];
 };
 
 const legal = (doc: (typeof legalDocs)[keyof typeof legalDocs]): LivePage => ({
@@ -67,10 +70,20 @@ export const livePages: LivePage[] = [
   {
     path: gallery.slug,
     title: gallery.h1,
-    summary: "Real photos from Sarika Care jobs, starting with motorcycles packed in foam, corrugated sheet and stretch film for transport.",
+    summary:
+      "Real photos and videos from Sarika Care jobs: a flat packed for loading, numbered furniture in a building lobby, a rope hoist to an upper floor and motorcycles packed for transport.",
     section: "core",
     updated: gallery.updated,
     images: galleryPhotos.map((p) => `${site.url}${p.image.src}`),
+    videos: galleryVideos.map((v) => ({
+      title: v.title,
+      description: v.caption,
+      thumbnail_loc: `${site.url}${v.poster.src}`,
+      content_loc: `${site.url}${v.src}`,
+      duration: v.duration,
+      publication_date: `${v.uploaded}T00:00:00+05:30`,
+      family_friendly: "yes" as const,
+    })),
   },
   // Services hub + one page per service (content in src/content/services/).
   ...servicePages.map(

@@ -8,7 +8,7 @@ import { faqs, guide, hero, pricing, routes, services, steps, why, areaZones } f
 import { type Block, type LegalDoc, legalDocs } from "./legal";
 import { absoluteUrl, isLive, livePages, type PageSection, siteUpdated } from "./pages";
 import { areaPages } from "./areas";
-import { gallery, galleryPhotos } from "./gallery";
+import { formatDuration, gallery, galleryPhotos, galleryVideos } from "./gallery";
 import { servicePages } from "./services";
 import { richToMarkdown } from "./services/rich";
 import type { ServicePageContent } from "./services/types";
@@ -221,6 +221,14 @@ function galleryText() {
     "## Photos",
     "",
     ...galleryPhotos.flatMap((p) => [`### ${p.title}`, "", `${p.caption} (${p.category}. Photo: ${absoluteUrl(p.image.src)})`, ""]),
+    `## Videos: ${gallery.videos.title}`,
+    "",
+    ...galleryVideos.flatMap((v) => [
+      `### ${v.title}`,
+      "",
+      `${v.caption} (${v.category}, ${formatDuration(v.duration)}. Video: ${absoluteUrl(v.src)})`,
+      "",
+    ]),
     `## ${gallery.layers.title}`,
     "",
     gallery.layers.intro,

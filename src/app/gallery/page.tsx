@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowDown, ArrowRight, Camera, ChevronRight } from "lucide-react";
+import { ArrowDown, ArrowRight, Camera, ChevronRight, Play } from "lucide-react";
+import { GalleryVideos } from "@/components/gallery/GalleryVideos";
 import { GalleryWall } from "@/components/gallery/GalleryWall";
 import { CtaBanner } from "@/components/home/CtaBanner";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { WhatsappIcon } from "@/components/ui/icons";
-import { gallery, galleryCategories, galleryPhotos } from "@/content/gallery";
+import { gallery, galleryCategories, galleryPhotos, galleryVideos, isoDuration } from "@/content/gallery";
 import { breadcrumbNode, businessId, businessNode, graph, websiteId } from "@/content/schema";
 import { site, whatsappLink } from "@/content/site";
 
@@ -34,17 +35,33 @@ const jsonLd = graph(
     inLanguage: "en-IN",
     isPartOf: { "@id": websiteId },
     about: { "@id": businessId },
-    associatedMedia: galleryPhotos.map((p) => ({
-      "@type": "ImageObject",
-      contentUrl: `${site.url}${p.image.src}`,
-      name: p.title,
-      caption: p.caption,
-      description: p.alt,
-      width: p.image.width,
-      height: p.image.height,
-      creator: { "@id": businessId },
-      copyrightHolder: { "@id": businessId },
-    })),
+    associatedMedia: [
+      ...galleryVideos.map((v) => ({
+        "@type": "VideoObject",
+        "@id": `${site.url}${slug}#video-${v.id}`,
+        name: v.title,
+        description: v.caption,
+        thumbnailUrl: `${site.url}${v.poster.src}`,
+        contentUrl: `${site.url}${v.src}`,
+        uploadDate: `${v.uploaded}T00:00:00+05:30`,
+        duration: isoDuration(v.duration),
+        width: v.poster.width,
+        height: v.poster.height,
+        creator: { "@id": businessId },
+        copyrightHolder: { "@id": businessId },
+      })),
+      ...galleryPhotos.map((p) => ({
+        "@type": "ImageObject",
+        contentUrl: `${site.url}${p.image.src}`,
+        name: p.title,
+        caption: p.caption,
+        description: p.alt,
+        width: p.image.width,
+        height: p.image.height,
+        creator: { "@id": businessId },
+        copyrightHolder: { "@id": businessId },
+      })),
+    ],
   },
   businessNode,
   breadcrumbNode([{ name: "Gallery", href: slug }]),
@@ -123,7 +140,9 @@ export default function GalleryPage() {
               </span>
               <span className="flex flex-col gap-1.5">
                 <span className="glass-dark inline-flex w-fit items-center gap-1.5 rounded-full px-3 py-1 text-xs font-medium">
-                  <Camera className="size-3.5" /> {galleryPhotos.length} real photos
+                  <Camera className="size-3.5" /> {galleryPhotos.length} photos
+                  <span aria-hidden className="mx-0.5 h-3 w-px bg-white/30" />
+                  <Play className="size-3 fill-current" /> {galleryVideos.length} videos
                 </span>
                 <span className="inline-flex items-center gap-1.5 text-[14px] font-medium text-white">
                   See the wall
@@ -136,7 +155,7 @@ export default function GalleryPage() {
       </section>
 
       {/* The wall */}
-      <section id="wall" aria-labelledby="wall-title" className="wrap scroll-mt-28 py-16 md:py-24">
+      <section id="wall" aria-labelledby="wall-title" className="wrap scroll-mt-28 pb-12 pt-16 md:pb-16 md:pt-24">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div>
             <p data-reveal className="eyebrow">
@@ -153,20 +172,41 @@ export default function GalleryPage() {
         <div data-reveal="fade" style={{ ["--d" as string]: "200ms" }} className="mt-8">
           <GalleryWall photos={galleryPhotos} categories={galleryCategories} />
         </div>
+      </section>
 
-        {/* Invite: customers' own photos */}
+      {/* Videos */}
+      <section id="videos" aria-labelledby="videos-title" className="wrap scroll-mt-28 pb-16 md:pb-24">
+        <div className="flex flex-col justify-between gap-4 border-t border-line pt-14 md:pt-20 lg:flex-row lg:items-end">
+          <div>
+            <p data-reveal className="eyebrow">
+              {gallery.videos.eyebrow}
+            </p>
+            <h2 id="videos-title" data-reveal style={{ ["--d" as string]: "80ms" }} className="h-section mt-3 max-w-[32rem]">
+              {gallery.videos.title}
+            </h2>
+            <p data-reveal style={{ ["--d" as string]: "140ms" }} className="mt-3 max-w-[34rem] text-[15px] leading-relaxed">
+              {gallery.videos.intro}
+            </p>
+          </div>
+        </div>
+        <div className="mt-8 md:mt-10">
+          <GalleryVideos videos={galleryVideos} />
+        </div>
+
+        {/* Invite: customers' own photos and videos */}
         <div
           data-reveal
-          className="mt-10 flex flex-col items-start justify-between gap-5 rounded-[22px] border border-line p-6 sm:flex-row sm:items-center md:mt-12 md:px-8"
+          className="mt-12 flex flex-col items-start justify-between gap-5 rounded-[22px] border border-line p-6 sm:flex-row sm:items-center md:mt-16 md:px-8"
         >
           <div className="flex items-start gap-4">
             <span className="grid size-11 shrink-0 place-items-center rounded-2xl bg-panel text-ink">
               <Camera className="size-5" strokeWidth={1.75} />
             </span>
             <div>
-              <p className="font-medium text-heading">New photos go up after our moves.</p>
+              <p className="font-medium text-heading">New photos and videos go up after our moves.</p>
               <p className="mt-1 text-[14px] leading-relaxed">
-                Moved with Sarika Care? Send us your photos on WhatsApp and we may add them here, with your permission.
+                Moved with Sarika Care? Send us your photos or clips on WhatsApp and we may add them here, with your
+                permission.
               </p>
             </div>
           </div>
