@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "headers": {
+    "link": "</_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/packers-and-movers-in-kurla/layout,_N_T_/packers-and-movers-in-kurla/page,_N_T_/packers-and-movers-in-kurla"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/packers-and-movers-in-kurla/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 49152,
+    "slots": {
+      "children": {
+        "hints": 49216,
+        "slots": {
+          "children": {
+            "hints": 49312,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/daaef22ce74bacba33f5c7d10e89ef8a8f3aff599b073d0e4958ff97f44a532e/$/packers-and-movers-in-kurla",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/packers-and-movers-in-kurla/page"
+    },
+    "isFallback": false
+  }
+}

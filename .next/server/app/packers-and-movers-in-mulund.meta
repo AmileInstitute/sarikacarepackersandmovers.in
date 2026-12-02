@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "headers": {
+    "link": "</_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/packers-and-movers-in-mulund/layout,_N_T_/packers-and-movers-in-mulund/page,_N_T_/packers-and-movers-in-mulund"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/packers-and-movers-in-mulund/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 49152,
+    "slots": {
+      "children": {
+        "hints": 49216,
+        "slots": {
+          "children": {
+            "hints": 49312,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/ce6fd40c6a0c68a5269ab37c87537643b9875cc19030f4bb96e731c166bf19ad/$/packers-and-movers-in-mulund",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/packers-and-movers-in-mulund/page"
+    },
+    "isFallback": false
+  }
+}

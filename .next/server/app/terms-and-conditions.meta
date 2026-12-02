@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "headers": {
+    "link": "</_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/terms-and-conditions/layout,_N_T_/terms-and-conditions/page,_N_T_/terms-and-conditions"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/terms-and-conditions/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 49152,
+    "slots": {
+      "children": {
+        "hints": 49216,
+        "slots": {
+          "children": {
+            "hints": 49312,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/187eb0d686ec18224a2825add0cc1a169debdb5ebb2699b6c5a368bcfc3c3937/$/terms-and-conditions",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/terms-and-conditions/page"
+    },
+    "isFallback": false
+  }
+}

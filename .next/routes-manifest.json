@@ -1,0 +1,649 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.sarikacarepackersandmovers.in"
+        }
+      ],
+      "destination": "https://sarikacarepackersandmovers.in/:path*",
+      "statusCode": 301,
+      "regex": "^(?!/_next)(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/:path*",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+        }
+      ],
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+    },
+    {
+      "source": "/:file(llms.txt|llms-full.txt)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ],
+      "regex": "^(?:/(llms.txt|llms-full.txt))(?:/)?$"
+    }
+  ],
+  "onMatchHeaders": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/about-us",
+      "regex": "^/about\\-us(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/about\\-us(?:/)?$"
+    },
+    {
+      "page": "/areas-we-serve",
+      "regex": "^/areas\\-we\\-serve(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/areas\\-we\\-serve(?:/)?$"
+    },
+    {
+      "page": "/bike-transport-services",
+      "regex": "^/bike\\-transport\\-services(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/bike\\-transport\\-services(?:/)?$"
+    },
+    {
+      "page": "/cancellation-refund-policy",
+      "regex": "^/cancellation\\-refund\\-policy(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/cancellation\\-refund\\-policy(?:/)?$"
+    },
+    {
+      "page": "/car-transport-services",
+      "regex": "^/car\\-transport\\-services(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/car\\-transport\\-services(?:/)?$"
+    },
+    {
+      "page": "/contact-us",
+      "regex": "^/contact\\-us(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/contact\\-us(?:/)?$"
+    },
+    {
+      "page": "/disclaimer",
+      "regex": "^/disclaimer(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/disclaimer(?:/)?$"
+    },
+    {
+      "page": "/full-truck-load-transport",
+      "regex": "^/full\\-truck\\-load\\-transport(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/full\\-truck\\-load\\-transport(?:/)?$"
+    },
+    {
+      "page": "/gallery",
+      "regex": "^/gallery(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/gallery(?:/)?$"
+    },
+    {
+      "page": "/home-shifting-services",
+      "regex": "^/home\\-shifting\\-services(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/home\\-shifting\\-services(?:/)?$"
+    },
+    {
+      "page": "/icon.png",
+      "regex": "^/icon\\.png(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/icon\\.png(?:/)?$"
+    },
+    {
+      "page": "/international-relocation-services",
+      "regex": "^/international\\-relocation\\-services(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/international\\-relocation\\-services(?:/)?$"
+    },
+    {
+      "page": "/llms-full.txt",
+      "regex": "^/llms\\-full\\.txt(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/llms\\-full\\.txt(?:/)?$"
+    },
+    {
+      "page": "/llms.txt",
+      "regex": "^/llms\\.txt(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/llms\\.txt(?:/)?$"
+    },
+    {
+      "page": "/office-relocation-services",
+      "regex": "^/office\\-relocation\\-services(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/office\\-relocation\\-services(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-airoli",
+      "regex": "^/packers\\-and\\-movers\\-in\\-airoli(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-airoli(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-andheri",
+      "regex": "^/packers\\-and\\-movers\\-in\\-andheri(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-andheri(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-badlapur",
+      "regex": "^/packers\\-and\\-movers\\-in\\-badlapur(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-badlapur(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-bandra",
+      "regex": "^/packers\\-and\\-movers\\-in\\-bandra(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-bandra(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-belapur",
+      "regex": "^/packers\\-and\\-movers\\-in\\-belapur(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-belapur(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-bhandup",
+      "regex": "^/packers\\-and\\-movers\\-in\\-bhandup(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-bhandup(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-borivali",
+      "regex": "^/packers\\-and\\-movers\\-in\\-borivali(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-borivali(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-byculla",
+      "regex": "^/packers\\-and\\-movers\\-in\\-byculla(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-byculla(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-charni-road",
+      "regex": "^/packers\\-and\\-movers\\-in\\-charni\\-road(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-charni\\-road(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-chembur",
+      "regex": "^/packers\\-and\\-movers\\-in\\-chembur(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-chembur(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-chinchpokli",
+      "regex": "^/packers\\-and\\-movers\\-in\\-chinchpokli(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-chinchpokli(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-churchgate",
+      "regex": "^/packers\\-and\\-movers\\-in\\-churchgate(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-churchgate(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-cotton-green",
+      "regex": "^/packers\\-and\\-movers\\-in\\-cotton\\-green(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-cotton\\-green(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-csmt",
+      "regex": "^/packers\\-and\\-movers\\-in\\-csmt(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-csmt(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-currey-road",
+      "regex": "^/packers\\-and\\-movers\\-in\\-currey\\-road(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-currey\\-road(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-dadar",
+      "regex": "^/packers\\-and\\-movers\\-in\\-dadar(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-dadar(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-dombivli",
+      "regex": "^/packers\\-and\\-movers\\-in\\-dombivli(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-dombivli(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-ghansoli",
+      "regex": "^/packers\\-and\\-movers\\-in\\-ghansoli(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-ghansoli(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-ghatkopar",
+      "regex": "^/packers\\-and\\-movers\\-in\\-ghatkopar(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-ghatkopar(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-goregaon",
+      "regex": "^/packers\\-and\\-movers\\-in\\-goregaon(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-goregaon(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-govandi",
+      "regex": "^/packers\\-and\\-movers\\-in\\-govandi(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-govandi(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-grant-road",
+      "regex": "^/packers\\-and\\-movers\\-in\\-grant\\-road(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-grant\\-road(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-gtb-nagar",
+      "regex": "^/packers\\-and\\-movers\\-in\\-gtb\\-nagar(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-gtb\\-nagar(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-jogeshwari",
+      "regex": "^/packers\\-and\\-movers\\-in\\-jogeshwari(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-jogeshwari(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-juinagar",
+      "regex": "^/packers\\-and\\-movers\\-in\\-juinagar(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-juinagar(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-kalamboli",
+      "regex": "^/packers\\-and\\-movers\\-in\\-kalamboli(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-kalamboli(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-kalyan",
+      "regex": "^/packers\\-and\\-movers\\-in\\-kalyan(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-kalyan(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-kalyan-east",
+      "regex": "^/packers\\-and\\-movers\\-in\\-kalyan\\-east(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-kalyan\\-east(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-kalyan-west",
+      "regex": "^/packers\\-and\\-movers\\-in\\-kalyan\\-west(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-kalyan\\-west(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-kamothe",
+      "regex": "^/packers\\-and\\-movers\\-in\\-kamothe(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-kamothe(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-kandivali",
+      "regex": "^/packers\\-and\\-movers\\-in\\-kandivali(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-kandivali(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-kanjurmarg",
+      "regex": "^/packers\\-and\\-movers\\-in\\-kanjurmarg(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-kanjurmarg(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-karjat",
+      "regex": "^/packers\\-and\\-movers\\-in\\-karjat(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-karjat(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-khandeshwar",
+      "regex": "^/packers\\-and\\-movers\\-in\\-khandeshwar(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-khandeshwar(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-khar-road",
+      "regex": "^/packers\\-and\\-movers\\-in\\-khar\\-road(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-khar\\-road(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-kharghar",
+      "regex": "^/packers\\-and\\-movers\\-in\\-kharghar(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-kharghar(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-khopoli",
+      "regex": "^/packers\\-and\\-movers\\-in\\-khopoli(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-khopoli(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-kings-circle",
+      "regex": "^/packers\\-and\\-movers\\-in\\-kings\\-circle(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-kings\\-circle(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-kopar-khairane",
+      "regex": "^/packers\\-and\\-movers\\-in\\-kopar\\-khairane(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-kopar\\-khairane(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-kurla",
+      "regex": "^/packers\\-and\\-movers\\-in\\-kurla(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-kurla(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-lower-parel",
+      "regex": "^/packers\\-and\\-movers\\-in\\-lower\\-parel(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-lower\\-parel(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-mahim",
+      "regex": "^/packers\\-and\\-movers\\-in\\-mahim(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-mahim(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-malad",
+      "regex": "^/packers\\-and\\-movers\\-in\\-malad(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-malad(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-mankhurd",
+      "regex": "^/packers\\-and\\-movers\\-in\\-mankhurd(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-mankhurd(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-mansarovar",
+      "regex": "^/packers\\-and\\-movers\\-in\\-mansarovar(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-mansarovar(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-marine-lines",
+      "regex": "^/packers\\-and\\-movers\\-in\\-marine\\-lines(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-marine\\-lines(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-masjid-bunder",
+      "regex": "^/packers\\-and\\-movers\\-in\\-masjid\\-bunder(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-masjid\\-bunder(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-matunga",
+      "regex": "^/packers\\-and\\-movers\\-in\\-matunga(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-matunga(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-mulund",
+      "regex": "^/packers\\-and\\-movers\\-in\\-mulund(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-mulund(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-mumbai-central",
+      "regex": "^/packers\\-and\\-movers\\-in\\-mumbai\\-central(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-mumbai\\-central(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-nahur",
+      "regex": "^/packers\\-and\\-movers\\-in\\-nahur(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-nahur(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-nerul",
+      "regex": "^/packers\\-and\\-movers\\-in\\-nerul(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-nerul(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-panvel",
+      "regex": "^/packers\\-and\\-movers\\-in\\-panvel(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-panvel(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-prabhadevi",
+      "regex": "^/packers\\-and\\-movers\\-in\\-prabhadevi(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-prabhadevi(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-sandhurst-road",
+      "regex": "^/packers\\-and\\-movers\\-in\\-sandhurst\\-road(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-sandhurst\\-road(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-santacruz",
+      "regex": "^/packers\\-and\\-movers\\-in\\-santacruz(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-santacruz(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-seawoods",
+      "regex": "^/packers\\-and\\-movers\\-in\\-seawoods(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-seawoods(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-sion",
+      "regex": "^/packers\\-and\\-movers\\-in\\-sion(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-sion(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-thane",
+      "regex": "^/packers\\-and\\-movers\\-in\\-thane(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-thane(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-ulwe",
+      "regex": "^/packers\\-and\\-movers\\-in\\-ulwe(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-ulwe(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-vashi",
+      "regex": "^/packers\\-and\\-movers\\-in\\-vashi(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-vashi(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-vidyavihar",
+      "regex": "^/packers\\-and\\-movers\\-in\\-vidyavihar(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-vidyavihar(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-vikhroli",
+      "regex": "^/packers\\-and\\-movers\\-in\\-vikhroli(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-vikhroli(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-vile-parle",
+      "regex": "^/packers\\-and\\-movers\\-in\\-vile\\-parle(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-vile\\-parle(?:/)?$"
+    },
+    {
+      "page": "/packers-and-movers-in-wadala",
+      "regex": "^/packers\\-and\\-movers\\-in\\-wadala(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packers\\-and\\-movers\\-in\\-wadala(?:/)?$"
+    },
+    {
+      "page": "/packing-and-unpacking-services",
+      "regex": "^/packing\\-and\\-unpacking\\-services(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/packing\\-and\\-unpacking\\-services(?:/)?$"
+    },
+    {
+      "page": "/part-load-transport",
+      "regex": "^/part\\-load\\-transport(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/part\\-load\\-transport(?:/)?$"
+    },
+    {
+      "page": "/privacy-policy",
+      "regex": "^/privacy\\-policy(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/privacy\\-policy(?:/)?$"
+    },
+    {
+      "page": "/robots.txt",
+      "regex": "^/robots\\.txt(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/robots\\.txt(?:/)?$"
+    },
+    {
+      "page": "/services",
+      "regex": "^/services(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/services(?:/)?$"
+    },
+    {
+      "page": "/sitemap.xml",
+      "regex": "^/sitemap\\.xml(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/sitemap\\.xml(?:/)?$"
+    },
+    {
+      "page": "/tempo-service-in-mumbai",
+      "regex": "^/tempo\\-service\\-in\\-mumbai(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/tempo\\-service\\-in\\-mumbai(?:/)?$"
+    },
+    {
+      "page": "/terms-and-conditions",
+      "regex": "^/terms\\-and\\-conditions(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/terms\\-and\\-conditions(?:/)?$"
+    },
+    {
+      "page": "/warehouse-and-storage",
+      "regex": "^/warehouse\\-and\\-storage(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/warehouse\\-and\\-storage(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": true,
+    "dynamicRSCPrerender": true
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  },
+  "ppr": {
+    "chain": {
+      "headers": {
+        "next-resume": "1"
+      }
+    }
+  }
+}

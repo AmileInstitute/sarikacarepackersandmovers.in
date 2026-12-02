@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "headers": {
+    "link": "</_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/warehouse-and-storage/layout,_N_T_/warehouse-and-storage/page,_N_T_/warehouse-and-storage"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/warehouse-and-storage/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 49152,
+    "slots": {
+      "children": {
+        "hints": 49216,
+        "slots": {
+          "children": {
+            "hints": 49312,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/074b8875e4268ee8af8595920d30d042fd643eaebec7d6f48e26e4c08a2e6160/$/warehouse-and-storage",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/warehouse-and-storage/page"
+    },
+    "isFallback": false
+  }
+}

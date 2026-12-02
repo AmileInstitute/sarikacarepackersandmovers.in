@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "headers": {
+    "link": "</_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/tempo-service-in-mumbai/layout,_N_T_/tempo-service-in-mumbai/page,_N_T_/tempo-service-in-mumbai"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/tempo-service-in-mumbai/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 49152,
+    "slots": {
+      "children": {
+        "hints": 49216,
+        "slots": {
+          "children": {
+            "hints": 49312,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/ce0bdf299db82d49605d5c2d298f2950c2e4a75d9414330cde617fc62e45ff9d/$/tempo-service-in-mumbai",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/tempo-service-in-mumbai/page"
+    },
+    "isFallback": false
+  }
+}

@@ -1,0 +1,35 @@
+User-Agent: *
+Allow: /
+
+User-Agent: Googlebot
+User-Agent: Googlebot-Image
+User-Agent: Bingbot
+User-Agent: Slurp
+User-Agent: DuckDuckBot
+User-Agent: YandexBot
+User-Agent: Applebot
+User-Agent: Google-Extended
+User-Agent: Applebot-Extended
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: GPTBot
+User-Agent: ClaudeBot
+User-Agent: Claude-SearchBot
+User-Agent: Claude-User
+User-Agent: anthropic-ai
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+User-Agent: MicrosoftPreview
+User-Agent: meta-externalagent
+User-Agent: meta-externalfetcher
+User-Agent: FacebookBot
+User-Agent: Amazonbot
+User-Agent: MistralAI-User
+User-Agent: DuckAssistBot
+User-Agent: cohere-ai
+User-Agent: YouBot
+User-Agent: CCBot
+Allow: /
+
+Host: https://sarikacarepackersandmovers.in
+Sitemap: https://sarikacarepackersandmovers.in/sitemap.xml

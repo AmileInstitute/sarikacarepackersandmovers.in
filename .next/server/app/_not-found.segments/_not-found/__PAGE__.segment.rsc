@@ -1,0 +1,32 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/13awzy4day157.js"
+4:"/_next/static/chunks/29aylst7zcgr-.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:I[97367,["$3","$4"],"OutletBoundary"]
+c:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$3","$4"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3","$4"],"$12"]
+14:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+9:300
+9:C
+f:X
+f:C
+a:[["children",{"s":"__PAGE__","h":49314,"d":{"r":["$","$2","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":"$f","s":"$9"}}]]
+1:[["children",{"s":"/_not-found","h":49218,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+16:X
+16:C
+19:X
+19:C
+0:{"t":{"t":{"s":"","h":49170,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Packers and Movers in Mumbai & Navi Mumbai | Sarika Care"}],["$","meta","1",{"name":"description","content":"Sarika Care packers and movers, Roadpali, Kalamboli: home shifting, office relocation, packing, car and bike transport across Mumbai, Navi Mumbai and Thane. Call 80803 45301."}],["$","meta","2",{"name":"application-name","content":"Sarika Care Packers & Movers"}],["$","meta","3",{"name":"geo.region","content":"IN-MH"}],["$","meta","4",{"name":"geo.placename","content":"Kalamboli, Navi Mumbai, Maharashtra"}],["$","meta","5",{"property":"og:title","content":"Packers and Movers in Mumbai & Navi Mumbai | Sarika Care"}],["$","meta","6",{"property":"og:description","content":"Sarika Care packers and movers, Roadpali, Kalamboli: home shifting, office relocation, packing, car and bike transport across Mumbai, Navi Mumbai and Thane. Call 80803 45301."}],["$","meta","7",{"property":"og:url","content":"https://sarikacarepackersandmovers.in"}],["$","meta","8",{"property":"og:site_name","content":"Sarika Care Packers & Movers"}],["$","meta","9",{"property":"og:locale","content":"en_IN"}],["$","meta","10",{"property":"og:image","content":"https://sarikacarepackersandmovers.in/brand/og-logo.png"}],["$","meta","11",{"property":"og:image:type","content":"image/png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"Sarika Care Packers & Movers logo"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"Packers and Movers in Mumbai & Navi Mumbai | Sarika Care"}],["$","meta","18",{"name":"twitter:description","content":"Sarika Care packers and movers, Roadpali, Kalamboli: home shifting, office relocation, packing, car and bike transport across Mumbai, Navi Mumbai and Thane. Call 80803 45301."}],["$","meta","19",{"name":"twitter:image","content":"https://sarikacarepackersandmovers.in/brand/og-logo.png"}],["$","link","20",{"rel":"icon","href":"/icon.png?icon.21b3a9n4k58_0.png","sizes":"512x512","type":"image/png"}],["$","$L14","21",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":"$16","s":"$9"}},"a":"$@17","u":"$@18","b":"avQKSqlT_jIeZdKttEaAg","r":"$19"}
+d:null
+18:false
+17:null
+7:"$undefined"
+15:"$undefined"
+e:"$undefined"
