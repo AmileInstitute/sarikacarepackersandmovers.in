@@ -29,8 +29,20 @@ export const metadata: Metadata = {
     locale: "en_IN",
     siteName: site.name,
     url: "/",
+    images: [
+      {
+        url: "/brand/og-logo.png",
+        width: 1200,
+        height: 630,
+        type: "image/png",
+        alt: `${site.name} logo`,
+      },
+    ],
   },
-  twitter: { card: "summary_large_image" },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/brand/og-logo.png"],
+  },
   other: {
     "geo.region": "IN-MH",
     "geo.placename": "Kalamboli, Navi Mumbai, Maharashtra",

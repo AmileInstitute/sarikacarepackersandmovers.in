@@ -20,10 +20,15 @@
  */
 import type { StaticImageData } from "next/image";
 import bikeWrapped from "./bike-wrapped-in-stretch-film.webp";
+import closedTruckLoaded from "./closed-container-truck-loaded-household-goods.webp";
 import cruiserPacked from "./cruiser-bike-packed-for-transport.webp";
+import furnitureStaged from "./furniture-packed-corrugated-sheet-staged-for-loading.webp";
+import fridgeWrapped from "./refrigerator-wrapped-blue-blanket-stretch-film.webp";
+import royalEnfieldWrapped from "./royal-enfield-wrapped-corrugated-sheet-film.webp";
 import posterFlatPacked from "./video-flat-packed-ready-to-load.webp";
 import posterHoist from "./video-furniture-hoisted-by-rope.webp";
 import posterLobby from "./video-packed-furniture-numbered-in-lobby.webp";
+import woodenFurnitureIndoors from "./wooden-furniture-packed-corrugated-wrap-indoors.webp";
 
 export type GalleryCategory = "Bike transport" | "Car transport" | "Home shifting" | "Office relocation" | "Packing" | "Loading";
 
@@ -61,13 +66,13 @@ export const gallery = {
   slug: "/gallery",
   metaTitle: "Gallery: Packing & Moving Photos and Videos | Sarika Care",
   description:
-    "Real photos and videos from Sarika Care jobs: a flat packed for loading, numbered furniture, a rope hoist and bikes wrapped for transport. Call 80803 45301.",
+    "Real photos and videos from Sarika Care jobs: loaded container trucks, packed furniture, appliances, a rope hoist and bikes wrapped to move. Call 80803 45301.",
   eyebrow: "Photos and videos from our jobs",
   h1: "Our Packing and Moving Gallery",
   intro:
     "Every photo and video here was shot on a Sarika Care job, at the customer's home, in the building lobby or at the loading point. No stock pictures, no staging. This is how your things leave with us.",
   /** Last real content change (new photos, new videos, new copy). */
-  updated: "2026-12-01",
+  updated: "2026-12-02",
   videos: {
     eyebrow: "On video",
     title: "Filmed on the Job by Our Crew",
@@ -77,7 +82,7 @@ export const gallery = {
     eyebrow: "What you are looking at",
     title: "Four Layers on Every Bike We Move",
     intro:
-      "Both bikes on this wall were packed the same way. Each layer has its own job, and the tyres stay bare so the bike can be wheeled up the ramp and strapped upright.",
+      "Every bike on this wall is packed the same way. Each layer has its own job, and the tyres stay bare so the bike can be wheeled up the ramp and strapped upright.",
     steps: [
       {
         title: "Foam on the weak spots",
@@ -100,6 +105,56 @@ export const gallery = {
 } as const;
 
 export const galleryPhotos: GalleryPhoto[] = [
+  {
+    id: "closed-container-truck-loaded-household-goods",
+    image: closedTruckLoaded,
+    alt: "Inside a closed container truck packed for shifting: mattresses and wardrobe boards wrapped on the left, taped cartons and stacked chairs in the centre, and a wrapped scooter secured on the right",
+    title: "Closed container truck loaded and braced",
+    caption:
+      "Wrapped bed boards and mattresses stand upright along the left wall, taped cartons and chairs sit low in the centre, and the blue quilted cover and wrapped scooter are strapped on the right before the doors lock.",
+    category: "Loading",
+    service: { label: "Home shifting", href: "/home-shifting-services" },
+  },
+  {
+    id: "refrigerator-wrapped-blue-blanket-stretch-film",
+    image: fridgeWrapped,
+    alt: "Tall refrigerator inside a flat wrapped from top to bottom in a thick blue quilted moving blanket and sealed in clear stretch film",
+    title: "Fridge in quilted blanket and stretch film",
+    caption:
+      "Appliances with painted doors get a thick blue quilted cover held tight with stretch film, protecting corners and door seals through stairways, lifts and truck loading.",
+    category: "Packing",
+    service: { label: "Packing service", href: "/packing-and-unpacking-services" },
+  },
+  {
+    id: "royal-enfield-wrapped-corrugated-sheet-film",
+    image: royalEnfieldWrapped,
+    alt: "Cruiser motorcycle with spoked wheels packed in a building parking bay, tank, seat and headlamp wrapped in corrugated sheet, stretch film and yellow tape",
+    title: "Bullet wrapped in corrugated sheet and film",
+    caption:
+      "Fuel tank, side boxes, mudguard and headlamp padded in corrugated cardboard and wrapped tight with stretch film and yellow tape. Tyres stay clear so the bike rolls cleanly onto the carrier.",
+    category: "Bike transport",
+    service: { label: "Bike transport", href: "/bike-transport-services" },
+  },
+  {
+    id: "furniture-packed-corrugated-sheet-staged-for-loading",
+    image: furnitureStaged,
+    alt: "Tall wardrobe panels, tufted headboard, chairs and household furniture wrapped in corrugated cardboard sheet, red strapping cord and stretch film staged outside a building for loading",
+    title: "Household furniture staged outside for loading",
+    caption:
+      "Cupboard panels, bed frames and chairs wrapped indoors in corrugated sheet, bound with strapping cord and clear film, then lined up outside the building ready to go onto the truck.",
+    category: "Home shifting",
+    service: { label: "Home shifting", href: "/home-shifting-services" },
+  },
+  {
+    id: "wooden-furniture-packed-corrugated-wrap-indoors",
+    image: woodenFurnitureIndoors,
+    alt: "Living room furniture, tables, cabinets and long wooden panels wrapped tightly in corrugated cardboard sheets and clear stretch film inside a flat before loading",
+    title: "Furniture wrapped indoors before carrying down",
+    caption:
+      "Every table, cabinet and flat panel is wrapped room by room in thick corrugated sheet and stretch film before it leaves the flat, so corners do not chip against doorframes or lift walls.",
+    category: "Packing",
+    service: { label: "Packing service", href: "/packing-and-unpacking-services" },
+  },
   {
     id: "bike-wrapped-in-stretch-film",
     image: bikeWrapped,

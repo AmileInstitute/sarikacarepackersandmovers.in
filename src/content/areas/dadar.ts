@@ -270,6 +270,11 @@ export const dadar: AreaPageContent = {
       anchor: "Kohinoor City and Vidyavihar society move-ins",
       text: "Shared flats and gated societies.",
     },
+    {
+      slug: "/packers-and-movers-in-wadala",
+      anchor: "Wadala Bhakti Park towers and CGS Antop Hill quarters from Dadar",
+      text: "East across TT Circle.",
+    },
   ],
   related: ["/home-shifting-services", "/tempo-service-in-mumbai", "/packing-and-unpacking-services"],
   updated: "2026-12-01",

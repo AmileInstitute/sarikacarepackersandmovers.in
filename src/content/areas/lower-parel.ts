@@ -223,6 +223,11 @@ export const lowerParel: AreaPageContent = {
       anchor: "Mill-land tower moves near Currey Road",
       text: "Will it fit? Lift and door sizes.",
     },
+    {
+      slug: "/packers-and-movers-in-wadala",
+      anchor: "Wadala New Cuffe Parade and Five Gardens moves from Lower Parel",
+      text: "East across Parel.",
+    },
   ],
   related: ["/home-shifting-services", "/office-relocation-services", "/warehouse-and-storage"],
   updated: "2026-12-01",

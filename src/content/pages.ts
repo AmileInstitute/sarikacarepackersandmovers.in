@@ -11,6 +11,7 @@
  */
 import type { MetadataRoute } from "next";
 import { areaPages } from "./areas";
+import { areasHub } from "./areas/hub";
 import { about, contact } from "./company";
 import { gallery, galleryPhotos, galleryVideos } from "./gallery";
 import { lastUpdated, legalDocs } from "./legal";
@@ -96,7 +97,14 @@ export const livePages: LivePage[] = [
       updated: p.updated,
     }),
   ),
-  // Locality pages (content in src/content/areas/).
+  // Areas hub + locality pages (content in src/content/areas/).
+  {
+    path: areasHub.slug,
+    title: areasHub.metaTitle.replace(/\s*\|\s*Sarika Care$/, ""),
+    summary: richToPlain(areasHub.summary).split(/(?<=\.)\s/)[0],
+    section: "area",
+    updated: areasHub.updated,
+  },
   ...areaPages.map(
     (p): LivePage => ({
       path: p.slug,

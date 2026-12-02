@@ -255,6 +255,26 @@ export const andheri: AreaPageContent = {
       anchor: "Vidyavihar packers with vacation storage for students",
       text: "Shared flats, hostels and storage.",
     },
+    {
+      slug: "/packers-and-movers-in-vikhroli",
+      anchor: "Vikhroli to Andheri moves across JVLR",
+      text: "Townships, Tagore Nagar and offices.",
+    },
+    {
+      slug: "/packers-and-movers-in-kanjurmarg",
+      anchor: "Kanjurmarg Powai-edge and Runwal tower moves",
+      text: "New high-rises and storage.",
+    },
+    {
+      slug: "/packers-and-movers-in-bhandup",
+      anchor: "Bhandup LBS Marg towers and industrial estate shifting",
+      text: "Towers, hill lanes and galas.",
+    },
+    {
+      slug: "/packers-and-movers-in-jogeshwari",
+      anchor: "Jogeshwari Behram Baug furniture and Meghwadi hill shuttles from Andheri",
+      text: "Next station north.",
+    },
   ],
   related: ["/home-shifting-services", "/office-relocation-services", "/packing-and-unpacking-services"],
   updated: "2026-12-01",

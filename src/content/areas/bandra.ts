@@ -229,6 +229,11 @@ export const bandra: AreaPageContent = {
       anchor: "Short-notice house shifting in Sion",
       text: "Urgent moves.",
     },
+    {
+      slug: "/packers-and-movers-in-jogeshwari",
+      anchor: "Jogeshwari S.V. Road showrooms and Meghwadi moves from Bandra",
+      text: "Up Western Express.",
+    },
   ],
   related: ["/home-shifting-services", "/packing-and-unpacking-services", "/tempo-service-in-mumbai"],
   updated: "2026-12-01",

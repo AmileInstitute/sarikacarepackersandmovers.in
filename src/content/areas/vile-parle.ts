@@ -250,6 +250,11 @@ export const vileParle: AreaPageContent = {
       anchor: "Borivali West house shifting to Vasai",
       text: "Mira Road, Vasai and Virar.",
     },
+    {
+      slug: "/packers-and-movers-in-jogeshwari",
+      anchor: "Jogeshwari Shyam Nagar flats and Behram Baug from Vile Parle",
+      text: "Western Express north.",
+    },
   ],
   related: ["/tempo-service-in-mumbai", "/part-load-transport", "/home-shifting-services"],
   updated: "2026-12-01",

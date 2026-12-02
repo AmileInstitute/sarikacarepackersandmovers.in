@@ -10,6 +10,11 @@ import { site } from "@/content/site";
 
 export const areaMetadata = (p: AreaPageContent) => serviceMetadata(p);
 
+const areaTrail = (p: AreaPageContent) =>
+  isLive("/areas-we-serve")
+    ? [{ name: "Areas we serve", href: "/areas-we-serve" }, { name: p.name, href: p.slug }]
+    : [{ name: p.name, href: p.slug }];
+
 /** WebPage + Service (areaServed = this place) + Place + business + breadcrumb + FAQ. */
 function areaJsonLd(p: AreaPageContent) {
   const url = `${site.url}${p.slug}`;
@@ -60,7 +65,7 @@ function areaJsonLd(p: AreaPageContent) {
       },
     },
     businessNode,
-    { ...breadcrumbNode([{ name: p.name, href: p.slug }]), "@id": `${url}#breadcrumb` },
+    { ...breadcrumbNode(areaTrail(p)), "@id": `${url}#breadcrumb` },
     faqNode(p.faqs.map((f) => ({ q: f.q, a: richToPlain(f.a) }))),
   );
 }
@@ -108,7 +113,7 @@ export function AreaPage({ p }: { p: AreaPageContent }) {
   return (
     <ServicePage
       p={p}
-      trail={[{ name: p.name, href: p.slug }]}
+      trail={areaTrail(p)}
       jsonLd={areaJsonLd(p)}
       beforeRelated={<Nearby p={p} />}
     />

@@ -24,6 +24,7 @@ import { prabhadevi } from "./prabhadevi";
 import { sandhurstRoad } from "./sandhurst-road";
 import { santacruz } from "./santacruz";
 import { vileParle } from "./vile-parle";
+import { jogeshwari } from "./jogeshwari";
 import { goregaon } from "./goregaon";
 import { malad } from "./malad";
 import { kandivali } from "./kandivali";
@@ -35,6 +36,39 @@ import { kingsCircle } from "./kings-circle";
 import { sion } from "./sion";
 import { kurla } from "./kurla";
 import { vidyavihar } from "./vidyavihar";
+import { ghatkopar } from "./ghatkopar";
+import { vikhroli } from "./vikhroli";
+import { kanjurmarg } from "./kanjurmarg";
+import { bhandup } from "./bhandup";
+import { nahur } from "./nahur";
+import { mulund } from "./mulund";
+import { thane } from "./thane";
+import { chembur } from "./chembur";
+import { govandi } from "./govandi";
+import { mankhurd } from "./mankhurd";
+import { wadala } from "./wadala";
+import { kalamboli } from "./kalamboli";
+import { vashi } from "./vashi";
+import { airoli } from "./airoli";
+import { ghansoli } from "./ghansoli";
+import { koparKhairane } from "./kopar-khairane";
+import { juinagar } from "./juinagar";
+import { nerul } from "./nerul";
+import { seawoods } from "./seawoods";
+import { belapur } from "./belapur";
+import { kharghar } from "./kharghar";
+import { kamothe } from "./kamothe";
+import { mansarovar } from "./mansarovar";
+import { khandeshwar } from "./khandeshwar";
+import { panvel } from "./panvel";
+import { ulwe } from "./ulwe";
+import { karjat } from "./karjat";
+import { khopoli } from "./khopoli";
+import { kalyan } from "./kalyan";
+import { kalyanWest } from "./kalyan-west";
+import { kalyanEast } from "./kalyan-east";
+import { dombivli } from "./dombivli";
+import { badlapur } from "./badlapur";
 import type { AreaPageContent } from "./types";
 
 export const areaPages: AreaPageContent[] = [
@@ -58,6 +92,7 @@ export const areaPages: AreaPageContent[] = [
   santacruz,
   vileParle,
   andheri,
+  jogeshwari,
   goregaon,
   malad,
   kandivali,
@@ -69,4 +104,37 @@ export const areaPages: AreaPageContent[] = [
   sion,
   kurla,
   vidyavihar,
+  ghatkopar,
+  vikhroli,
+  kanjurmarg,
+  bhandup,
+  nahur,
+  mulund,
+  thane,
+  chembur,
+  govandi,
+  mankhurd,
+  wadala,
+  kalamboli,
+  vashi,
+  airoli,
+  ghansoli,
+  koparKhairane,
+  juinagar,
+  nerul,
+  seawoods,
+  belapur,
+  kharghar,
+  kamothe,
+  mansarovar,
+  khandeshwar,
+  panvel,
+  ulwe,
+  karjat,
+  khopoli,
+  kalyan,
+  kalyanWest,
+  kalyanEast,
+  dombivli,
+  badlapur,
 ];

@@ -119,6 +119,8 @@ export const cottonGreen: AreaPageContent = {
     { slug: "/packers-and-movers-in-gtb-nagar", anchor: "Shifting within a GTB Nagar colony by trolley", text: "Short moves without a truck." },
     { slug: "/packers-and-movers-in-sion", anchor: "Same-day shifting from Sion", text: "Urgent moves." },
     { slug: "/packers-and-movers-in-dadar", anchor: "Dadar moves around Chaitya Bhoomi crowds", text: "Timing and small moves." },
+    { slug: "/packers-and-movers-in-mankhurd", anchor: "Mankhurd Trombay quarters and Kalamboli storage moves", text: "Gateway to Navi Mumbai & Pune." },
+    { slug: "/packers-and-movers-in-wadala", anchor: "Wadala East towers and Sewri Atal Setu corridor from Cotton Green", text: "Harbour line north." },
   ],
   related: ["/home-shifting-services", "/warehouse-and-storage", "/packing-and-unpacking-services"],
   updated: "2026-12-01",

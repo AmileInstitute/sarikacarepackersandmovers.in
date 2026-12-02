@@ -382,6 +382,11 @@ export const byculla: AreaPageContent = {
       anchor: "Currey Road packers for oversized sofas",
       text: "Will it fit? Lift and door sizes.",
     },
+    {
+      slug: "/packers-and-movers-in-wadala",
+      anchor: "Wadala Antop Hill CGS transfers and Bhakti Park from Byculla",
+      text: "Eastern Freeway north.",
+    },
   ],
   related: ["/home-shifting-services", "/packing-and-unpacking-services", "/bike-transport-services", "/warehouse-and-storage"],
   updated: "2026-12-01",

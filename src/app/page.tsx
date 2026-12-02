@@ -16,8 +16,42 @@ import { isLive } from "@/content/pages";
 import { businessNode, faqNode, graph, websiteNode } from "@/content/schema";
 import { site } from "@/content/site";
 
+const homeTitle = "Packers and Movers in Mumbai & Navi Mumbai | Sarika Care";
+const homeDescription =
+  "Sarika Care packers and movers, Roadpali, Kalamboli: home shifting, office relocation, packing, car and bike transport across Mumbai, Navi Mumbai and Thane. Call 80803 45301.";
+
 export const metadata: Metadata = {
+  title: { absolute: homeTitle },
+  description: homeDescription,
   alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    locale: "en_IN",
+    siteName: site.name,
+    url: "/",
+    title: homeTitle,
+    description: homeDescription,
+    images: [
+      {
+        url: "/brand/og-logo.png",
+        width: 1200,
+        height: 630,
+        type: "image/png",
+        alt: `${site.name} logo`,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: homeTitle,
+    description: homeDescription,
+    images: [
+      {
+        url: "/brand/og-logo.png",
+        alt: `${site.name} logo`,
+      },
+    ],
+  },
 };
 
 const jsonLd = graph(

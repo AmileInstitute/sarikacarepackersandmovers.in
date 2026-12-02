@@ -8,6 +8,7 @@ import { faqs, guide, hero, pricing, routes, services, steps, why, areaZones } f
 import { type Block, type LegalDoc, legalDocs } from "./legal";
 import { absoluteUrl, isLive, livePages, type PageSection, siteUpdated } from "./pages";
 import { areaPages } from "./areas";
+import { areasHub } from "./areas/hub";
 import { formatDuration, gallery, galleryPhotos, galleryVideos } from "./gallery";
 import { servicePages } from "./services";
 import { richToMarkdown } from "./services/rich";
@@ -292,6 +293,7 @@ export function buildLlmsFullTxt() {
     contactText(),
     galleryText(),
     ...servicePages.map(serviceText),
+    serviceText(areasHub),
     ...areaPages.map(serviceText),
     ...Object.values(legalDocs).map(legalText),
   ];

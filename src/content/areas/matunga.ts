@@ -246,6 +246,11 @@ export const matunga: AreaPageContent = {
       anchor: "Vidyavihar movers for students and shared flats",
       text: "Shared flats and vacation storage.",
     },
+    {
+      slug: "/packers-and-movers-in-wadala",
+      anchor: "Wadala Five Gardens lanes and Bhakti Park complexes from Matunga",
+      text: "Adjacent east sector.",
+    },
   ],
   related: ["/home-shifting-services", "/packing-and-unpacking-services", "/warehouse-and-storage"],
   updated: "2026-12-01",

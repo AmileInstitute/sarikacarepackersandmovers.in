@@ -243,6 +243,16 @@ export const santacruz: AreaPageContent = {
       anchor: "Vidyavihar small-load and shared-flat movers",
       text: "Shared flats and part loads.",
     },
+    {
+      slug: "/packers-and-movers-in-chembur",
+      anchor: "Chembur to Santacruz house shifting via SCLR",
+      text: "Solid-wood homes and Freeway links.",
+    },
+    {
+      slug: "/packers-and-movers-in-jogeshwari",
+      anchor: "Jogeshwari Majas terraces and Patel Estate via WEH from Santacruz",
+      text: "North Western Suburbs.",
+    },
   ],
   related: ["/car-transport-services", "/bike-transport-services", "/home-shifting-services"],
   updated: "2026-12-01",

@@ -129,6 +129,8 @@ export const kandivali: AreaPageContent = {
     { slug: "/packers-and-movers-in-bandra", anchor: "Bandra packers who take apart built-in furniture", text: "Carpentry and hill lanes." },
     { slug: "/packers-and-movers-in-prabhadevi", anchor: "Marble and glass crating in Prabhadevi", text: "Delicate pieces." },
     { slug: "/packers-and-movers-in-mumbai-central", anchor: "Out-of-state shifting options from Mumbai Central", text: "Long-distance moves." },
+    { slug: "/packers-and-movers-in-nahur", anchor: "Nahur GMLR tower and balcony planter moves", text: "Quiet lobbies and kitchens." },
+    { slug: "/packers-and-movers-in-thane", anchor: "Thane to Kandivali moves via Ghodbunder Road", text: "Townships and Wagle offices." },
   ],
   related: ["/packing-and-unpacking-services", "/home-shifting-services", "/tempo-service-in-mumbai"],
   updated: "2026-12-01",
