@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "headers": {
+    "link": "</_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/packers-and-movers-in-malad/layout,_N_T_/packers-and-movers-in-malad/page,_N_T_/packers-and-movers-in-malad"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/packers-and-movers-in-malad/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 49152,
+    "slots": {
+      "children": {
+        "hints": 49216,
+        "slots": {
+          "children": {
+            "hints": 49312,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/7300804561370c7b02940805830b7bed8cdf944a8d45e075b10303220f764bf0/$/packers-and-movers-in-malad",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/packers-and-movers-in-malad/page"
+    },
+    "isFallback": false
+  }
+}

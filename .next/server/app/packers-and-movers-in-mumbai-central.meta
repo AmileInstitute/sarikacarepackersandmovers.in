@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "headers": {
+    "link": "</_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/packers-and-movers-in-mumbai-central/layout,_N_T_/packers-and-movers-in-mumbai-central/page,_N_T_/packers-and-movers-in-mumbai-central"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/packers-and-movers-in-mumbai-central/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 49152,
+    "slots": {
+      "children": {
+        "hints": 49216,
+        "slots": {
+          "children": {
+            "hints": 49312,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/9da1a3c040abd9ebcdaca8931fdfec696177d39faa85962b41aa1e3c099ef756/$/packers-and-movers-in-mumbai-central",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/packers-and-movers-in-mumbai-central/page"
+    },
+    "isFallback": false
+  }
+}

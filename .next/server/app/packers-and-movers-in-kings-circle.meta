@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "headers": {
+    "link": "</_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/packers-and-movers-in-kings-circle/layout,_N_T_/packers-and-movers-in-kings-circle/page,_N_T_/packers-and-movers-in-kings-circle"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/packers-and-movers-in-kings-circle/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 49152,
+    "slots": {
+      "children": {
+        "hints": 49216,
+        "slots": {
+          "children": {
+            "hints": 49312,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/1c8db4609c497c6d1b8a1cb2ff2202c279e1f45e99fc4a028a4e0d9f9828962e/$/packers-and-movers-in-kings-circle",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/packers-and-movers-in-kings-circle/page"
+    },
+    "isFallback": false
+  }
+}

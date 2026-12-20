@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "headers": {
+    "link": "</_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/full-truck-load-transport/layout,_N_T_/full-truck-load-transport/page,_N_T_/full-truck-load-transport"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/full-truck-load-transport/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 49152,
+    "slots": {
+      "children": {
+        "hints": 49216,
+        "slots": {
+          "children": {
+            "hints": 49312,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/01fc3fc5adecf3ff44edfc67bd6a236e6f408bd80588bd079508abdf28272fda/$/full-truck-load-transport",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/full-truck-load-transport/page"
+    },
+    "isFallback": false
+  }
+}

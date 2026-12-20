@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "headers": {
+    "link": "</_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/office-relocation-services/layout,_N_T_/office-relocation-services/page,_N_T_/office-relocation-services"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/office-relocation-services/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 49152,
+    "slots": {
+      "children": {
+        "hints": 49216,
+        "slots": {
+          "children": {
+            "hints": 49312,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/0c790b913c91b5c117d341929ffaffe1bd8eeb4b6cfce9cdf49a8d30d0f04221/$/office-relocation-services",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/office-relocation-services/page"
+    },
+    "isFallback": false
+  }
+}

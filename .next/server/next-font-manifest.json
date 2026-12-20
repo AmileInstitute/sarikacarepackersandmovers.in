@@ -1,0 +1,265 @@
+{
+  "app": {
+    "[project]/src/app/_not-found/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/about-us/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/areas-we-serve/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/bike-transport-services/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/cancellation-refund-policy/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/car-transport-services/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/contact-us/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/disclaimer/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/full-truck-load-transport/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/gallery/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/home-shifting-services/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/international-relocation-services/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/office-relocation-services/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-airoli/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-andheri/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-badlapur/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-bandra/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-belapur/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-bhandup/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-borivali/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-byculla/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-charni-road/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-chembur/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-chinchpokli/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-churchgate/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-cotton-green/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-csmt/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-currey-road/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-dadar/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-dombivli/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-ghansoli/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-ghatkopar/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-goregaon/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-govandi/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-grant-road/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-gtb-nagar/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-jogeshwari/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-juinagar/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-kalamboli/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-kalyan-east/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-kalyan-west/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-kalyan/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-kamothe/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-kandivali/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-kanjurmarg/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-karjat/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-khandeshwar/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-khar-road/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-kharghar/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-khopoli/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-kings-circle/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-kopar-khairane/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-kurla/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-lower-parel/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-mahim/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-malad/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-mankhurd/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-mansarovar/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-marine-lines/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-masjid-bunder/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-matunga/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-mulund/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-mumbai-central/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-nahur/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-nerul/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-panvel/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-prabhadevi/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-sandhurst-road/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-santacruz/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-seawoods/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-sion/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-thane/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-ulwe/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-vashi/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-vidyavihar/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-vikhroli/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-vile-parle/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packers-and-movers-in-wadala/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/packing-and-unpacking-services/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/part-load-transport/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/privacy-policy/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/services/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/tempo-service-in-mumbai/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/terms-and-conditions/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ],
+    "[project]/src/app/warehouse-and-storage/page": [
+      "static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

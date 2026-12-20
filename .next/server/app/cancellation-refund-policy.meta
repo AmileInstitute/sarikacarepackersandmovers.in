@@ -1,0 +1,37 @@
+{
+  "status": 200,
+  "headers": {
+    "link": "</_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/cancellation-refund-policy/layout,_N_T_/cancellation-refund-policy/page,_N_T_/cancellation-refund-policy"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/_index",
+    "/cancellation-refund-policy/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 49152,
+    "slots": {
+      "children": {
+        "hints": 49216,
+        "slots": {
+          "children": {
+            "hints": 49312,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/941fa4cf40a67591c6b8e1f750d1d84032122a4d86e0cf4385f4c6b8b0b7678a/$/cancellation-refund-policy",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/cancellation-refund-policy/page"
+    },
+    "isFallback": false
+  }
+}
