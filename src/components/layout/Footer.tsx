@@ -175,9 +175,22 @@ export function Footer() {
         </div>
 
         <div className={`${inner} flex flex-col items-center justify-between gap-4 border-t border-white/10 py-6 text-[13px] text-white/50 md:flex-row`}>
-          <p>
-            © {year} {site.name}. All rights reserved.
-          </p>
+          <div className="flex flex-col items-center gap-1 text-center md:items-start md:text-left">
+            <p>
+              © {year} {site.name}. All rights reserved.
+            </p>
+            <p className="text-[12.5px] text-white/45">
+              Designed and Developed by{" "}
+              <a
+                href="https://www.marketingpulse.in/web-design-development"
+                target="_blank"
+                rel="noopener"
+                className="text-white/75 underline decoration-white/25 underline-offset-4 transition-colors hover:text-white hover:decoration-white"
+              >
+                Marketing Pulse
+              </a>
+            </p>
+          </div>
           <ul className="flex flex-wrap justify-center gap-x-6 gap-y-2">
             {footerNav.legal.map((l) => (
               <li key={l.href}>
